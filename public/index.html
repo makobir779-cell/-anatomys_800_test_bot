@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#111827" />
+  <title>Anatomiya Quiz</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="./data.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <button class="icon-button" id="themeBtn" aria-label="Mavzuni almashtirish">☾</button>
+      <div class="brand">
+        <span class="brand-mark">A</span>
+        <div>
+          <strong>Anatomiya</strong>
+          <small>Nazorat testlari</small>
+        </div>
+      </div>
+      <button class="icon-button" id="menuBtn" aria-label="Menyu">•••</button>
+    </header>
+
+    <section class="hero" id="homeScreen">
+      <div class="hero-copy">
+        <span class="eyebrow">1-kurs • stomatologiya</span>
+        <h1>Bilimingni <span>sinab ko‘r</span></h1>
+        <p>Umurtqa, suyaklar, bo‘g‘imlar va mushaklar bo‘yicha tayyorlangan test to‘plami.</p>
+      </div>
+
+      <div class="stats-grid">
+        <article><strong id="questionCount">800</strong><span>Savollar</span></article>
+        <article><strong id="categoryCount">10</strong><span>Bo‘lim</span></article>
+        <article><strong>∞</strong><span>Takrorlash</span></article>
+      </div>
+
+      <div class="mode-card">
+        <div class="mode-head">
+          <h2>Test rejimi</h2>
+          <span>Tanlang</span>
+        </div>
+        <button class="mode-option active" data-mode="mixed">
+          <span class="mode-icon">◎</span>
+          <span><strong>Aralash test</strong><small>Savollar tasodifiy tartibda</small></span>
+          <span class="check">✓</span>
+        </button>
+        <button class="mode-option" data-mode="sequential">
+          <span class="mode-icon">≡</span>
+          <span><strong>Tartibli test</strong><small>Boshlang‘ichdan oxirigacha</small></span>
+          <span class="check">✓</span>
+        </button>
+      </div>
+
+      <button class="primary-button" id="startBtn">
+        <span>800 savolli testni boshlash</span><b>→</b>
+      </button>
+    </section>
+
+    <section class="quiz-screen hidden" id="quizScreen">
+      <div class="progress-row">
+        <button class="icon-button" id="closeQuiz" aria-label="Orqaga">←</button>
+        <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+        <strong id="progressText">1/800</strong>
+      </div>
+
+      <article class="question-card">
+        <span class="question-tag" id="questionTag">Anatomiya</span>
+        <h2 id="questionText">Savol yuklanmoqda...</h2>
+        <div class="options" id="options"></div>
+        <div class="answer-feedback hidden" id="answerFeedback" role="status"></div>
+      </article>
+
+      <button class="primary-button hidden" id="nextBtn"><span>Keyingi savol</span><b>→</b></button>
+    </section>
+
+    <section class="result-screen hidden" id="resultScreen">
+      <div class="result-ring"><div><strong id="resultPercent">0%</strong><span>natija</span></div></div>
+      <h2 id="resultTitle">Ajoyib!</h2>
+      <p id="resultText">Test natijasi tayyor.</p>
+      <div class="result-stats">
+        <article><strong id="correctCount">0</strong><span>To‘g‘ri</span></article>
+        <article><strong id="wrongCount">0</strong><span>Xato</span></article>
+        <article><strong id="totalCount">800</strong><span>Jami</span></article>
+      </div>
+      <button class="primary-button" id="retryBtn"><span>Qayta topshirish</span><b>↻</b></button>
+      <button class="secondary-button" id="homeBtn">Bosh sahifa</button>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" id="bottomNav">
+    <button class="nav-item active"><span>⌂</span><small>Bosh sahifa</small></button>
+    <button class="nav-item"><span>▦</span><small>Bo‘limlar</small></button>
+    <button class="nav-item"><span>◎</span><small>Natija</small></button>
+  </nav>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+  </script>
+  <script src="./app.js"></script>
+</body>
+</html>

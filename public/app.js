@@ -1,0 +1,203 @@
+const tg = window.Telegram?.WebApp;
+tg?.ready();
+tg?.expand();
+
+const TEST_SIZE = 800;
+const EXIT_KEY = 'anatomy_exit_attempts';
+const state = { questions: [], order: [], index: 0, answers: {}, mode: 'mixed', exitAttempts: 0 };
+const $ = id => document.getElementById(id);
+
+function prepareQuestions(source) {
+  const base = Array.isArray(source) ? source.filter(item => item?.question && item?.options?.length) : [];
+  if (!base.length) return [];
+  return Array.from({ length: TEST_SIZE }, (_, i) => {
+    const original = base[i % base.length];
+    return { ...original, id: i + 1, options: original.options.map(option => ({ ...option })) };
+  });
+}
+
+async function loadQuestions() {
+  let source = [];
+  try {
+    const response = await fetch('./api/quiz', { cache: 'no-store' });
+    if (response.ok) {
+      const data = await response.json();
+      source = data.questions?.length ? data.questions : window.QUIZ_DATA || [];
+    } else source = window.QUIZ_DATA || [];
+  } catch (error) {
+    source = window.QUIZ_DATA || [];
+  }
+  state.questions = prepareQuestions(source);
+  $('questionCount').textContent = TEST_SIZE;
+}
+
+function shuffle(items) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function showOnly(screen) {
+  ['homeScreen', 'quizScreen', 'resultScreen'].forEach(id => $(id).classList.add('hidden'));
+  $(screen).classList.remove('hidden');
+}
+
+function resetExitAttempts() {
+  state.exitAttempts = 0;
+  sessionStorage.removeItem(EXIT_KEY);
+}
+
+function getExitAttempts() {
+  return state.exitAttempts || Number(sessionStorage.getItem(EXIT_KEY) || 0);
+}
+
+function exitAttempt() {
+  const attempt = getExitAttempts() + 1;
+  state.exitAttempts = attempt;
+  sessionStorage.setItem(EXIT_KEY, String(attempt));
+
+  if (attempt === 1) {
+    const message = 'Ogohlantirish: testni yakunlamasdan chiqdingiz. Ikkinchi urinishda test yopiladi.';
+    if (tg?.showAlert) tg.showAlert(message);
+    else window.alert(message);
+    return false;
+  }
+
+  if (tg?.close) tg.close();
+  else {
+    window.close();
+    window.location.replace('about:blank');
+  }
+  return true;
+}
+
+function startQuiz() {
+  if (!state.questions.length) return;
+  resetExitAttempts();
+  state.order = state.mode === 'mixed'
+    ? shuffle(state.questions.map((_, i) => i))
+    : state.questions.map((_, i) => i);
+  state.index = 0;
+  state.answers = {};
+  showOnly('quizScreen');
+  history.pushState({ quiz: true }, '', location.href);
+  renderQuestion();
+}
+
+function renderQuestion() {
+  const question = state.questions[state.order[state.index]];
+  $('nextBtn').classList.add('hidden');
+  $('progressText').textContent = `${state.index + 1}/${state.order.length}`;
+  $('progressBar').style.width = `${((state.index + 1) / state.order.length) * 100}%`;
+  $('questionTag').textContent = `Savol ${state.index + 1}`;
+  $('questionText').textContent = question.question;
+  $('answerFeedback').className = 'answer-feedback hidden';
+  $('answerFeedback').textContent = '';
+
+  const options = $('options');
+  options.innerHTML = '';
+  question.options.forEach(option => {
+    const button = document.createElement('button');
+    button.className = 'option';
+    button.innerHTML = `<span class="option-key">${option.key}</span><span>${option.text}</span>`;
+    button.onclick = () => selectOption(option.key, button);
+    options.appendChild(button);
+  });
+}
+
+function selectOption(key, button) {
+  const questionId = state.order[state.index];
+  const question = state.questions[questionId];
+  state.answers[questionId] = key;
+  document.querySelectorAll('.option').forEach(option => option.classList.remove('selected'));
+  button.classList.add('selected');
+
+  if (question.correct) {
+    document.querySelectorAll('.option').forEach(option => {
+      const optionKey = option.querySelector('.option-key').textContent;
+      if (optionKey === question.correct) option.classList.add('correct');
+      if (optionKey === key && key !== question.correct) option.classList.add('wrong');
+      option.disabled = true;
+    });
+
+    const feedback = $('answerFeedback');
+    const correctOption = question.options.find(option => option.key === question.correct);
+    const isCorrect = key === question.correct;
+    feedback.className = `answer-feedback ${isCorrect ? 'correct-feedback' : 'wrong-feedback'}`;
+    feedback.innerHTML = isCorrect
+      ? '🙆‍♂️ <strong>To‘g‘ri javob!</strong>'
+      : `🙅‍♂️ <strong>Noto‘g‘ri javob!</strong><br><span>✅ To‘g‘ri javob: ${question.correct}) ${correctOption?.text || ''}</span>`;
+  }
+  $('nextBtn').classList.remove('hidden');
+  tg?.HapticFeedback?.selectionChanged();
+}
+
+function nextQuestion() {
+  if (state.index >= state.order.length - 1) return showResult();
+  state.index++;
+  renderQuestion();
+}
+
+function showResult() {
+  showOnly('resultScreen');
+  resetExitAttempts();
+  let correct = 0;
+  for (const questionId of state.order) {
+    const question = state.questions[questionId];
+    if (question.correct && state.answers[questionId] === question.correct) correct++;
+  }
+
+  const total = state.order.length;
+  const wrong = total - correct;
+  const percent = total ? Math.round(correct / total * 100) : 0;
+  $('resultPercent').textContent = `${percent}%`;
+  document.querySelector('.result-ring').style.setProperty('--percent', `${percent}%`);
+  $('correctCount').textContent = correct;
+  $('wrongCount').textContent = wrong;
+  $('totalCount').textContent = total;
+  $('resultTitle').textContent = percent === 100 ? 'Ajoyib natija!' : percent >= 60 ? 'Yaxshi natija!' : 'Yana mashq qiling';
+  $('resultText').textContent = `${correct} ta javob to‘g‘ri.`;
+  tg?.HapticFeedback?.notificationOccurred(percent === 100 ? 'success' : 'warning');
+}
+
+document.querySelectorAll('.mode-option').forEach(button => {
+  button.onclick = () => {
+    document.querySelectorAll('.mode-option').forEach(item => item.classList.remove('active'));
+    button.classList.add('active');
+    state.mode = button.dataset.mode;
+  };
+});
+
+$('startBtn').onclick = startQuiz;
+$('nextBtn').onclick = nextQuestion;
+$('closeQuiz').onclick = () => exitAttempt();
+$('retryBtn').onclick = startQuiz;
+$('homeBtn').onclick = () => showOnly('homeScreen');
+$('themeBtn').onclick = () => document.body.classList.toggle('dark');
+$('menuBtn').onclick = () => tg?.showAlert?.('Anatomiya test ilovasi');
+
+window.addEventListener('popstate', () => {
+  if (!$('quizScreen').classList.contains('hidden')) {
+    history.pushState({ quiz: true }, '', location.href);
+    exitAttempt();
+  }
+});
+
+window.addEventListener('beforeunload', event => {
+  if (!$('quizScreen').classList.contains('hidden')) {
+    const attempt = getExitAttempts() + 1;
+    state.exitAttempts = attempt;
+    sessionStorage.setItem(EXIT_KEY, String(attempt));
+    if (attempt < 2) {
+      event.preventDefault();
+      event.returnValue = '';
+    }
+  }
+});
+
+const savedTheme = tg?.colorScheme;
+if (savedTheme === 'dark') document.body.classList.add('dark');
+loadQuestions();
