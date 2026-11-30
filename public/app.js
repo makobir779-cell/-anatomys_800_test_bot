@@ -2,18 +2,19 @@ const tg = window.Telegram?.WebApp;
 tg?.ready();
 tg?.expand();
 
-const TEST_SIZE = 800;
 const EXIT_KEY = 'anatomy_exit_attempts';
-const state = { questions: [], order: [], index: 0, answers: {}, mode: 'mixed', exitAttempts: 0 };
+const state = { questions: [], order: [], index: 0, answers: {}, mode: 'mixed', exitAttempts: 0, participantName: '' };
 const $ = id => document.getElementById(id);
 
-function prepareQuestions(source) {
-  const base = Array.isArray(source) ? source.filter(item => item?.question && item?.options?.length) : [];
-  if (!base.length) return [];
-  return Array.from({ length: TEST_SIZE }, (_, i) => {
-    const original = base[i % base.length];
-    return { ...original, id: i + 1, options: original.options.map(option => ({ ...option })) };
-  });
+function uniqueQuestions(source) {
+  const seen = new Set();
+  return (Array.isArray(source) ? source : []).filter(item => {
+    if (!item?.question || !item?.options?.length) return false;
+    const key = item.question.trim().toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  }).map((item, i) => ({ ...item, id: i + 1, options: item.options.map(option => ({ ...option })) }));
 }
 
 async function loadQuestions() {
@@ -27,8 +28,21 @@ async function loadQuestions() {
   } catch (error) {
     source = window.QUIZ_DATA || [];
   }
-  state.questions = prepareQuestions(source);
-  $('questionCount').textContent = TEST_SIZE;
+  state.questions = uniqueQuestions(source);
+  $('questionCount').textContent = state.questions.length;
+  $('totalCount').textContent = state.questions.length;
+  $('progressText').textContent = state.questions.length ? `1/${state.questions.length}` : '0/0';
+}
+
+function getParticipantName() {
+  const telegramUser = tg?.initDataUnsafe?.user;
+  if (telegramUser) {
+    return [telegramUser.first_name, telegramUser.last_name].filter(Boolean).join(' ')
+      || telegramUser.username
+      || 'Telegram foydalanuvchisi';
+  }
+  const typedName = $('participantName')?.value.trim();
+  return typedName || '';
 }
 
 function shuffle(items) {
@@ -76,6 +90,13 @@ function exitAttempt() {
 
 function startQuiz() {
   if (!state.questions.length) return;
+  const name = getParticipantName();
+  if (!name) {
+    $('participantName').focus();
+    window.alert('Iltimos, ismingizni kiriting.');
+    return;
+  }
+  state.participantName = name;
   resetExitAttempts();
   state.order = state.mode === 'mixed'
     ? shuffle(state.questions.map((_, i) => i))
@@ -159,8 +180,21 @@ function showResult() {
   $('wrongCount').textContent = wrong;
   $('totalCount').textContent = total;
   $('resultTitle').textContent = percent === 100 ? 'Ajoyib natija!' : percent >= 60 ? 'Yaxshi natija!' : 'Yana mashq qiling';
-  $('resultText').textContent = `${correct} ta javob to‘g‘ri.`;
+  $('resultText').textContent = `${state.participantName}, ${correct} ta javob to‘g‘ri.`;
   tg?.HapticFeedback?.notificationOccurred(percent === 100 ? 'success' : 'warning');
+
+  if (tg?.sendData) {
+    tg.sendData(JSON.stringify({
+      type: 'quiz_result',
+      name: state.participantName,
+      telegramId: tg.initDataUnsafe?.user?.id || null,
+      username: tg.initDataUnsafe?.user?.username || null,
+      correct,
+      wrong,
+      total,
+      percent
+    }));
+  }
 }
 
 document.querySelectorAll('.mode-option').forEach(button => {

@@ -34,8 +34,13 @@
         <p>Umurtqa, suyaklar, bo‘g‘imlar va mushaklar bo‘yicha tayyorlangan test to‘plami.</p>
       </div>
 
+      <div class="name-card">
+        <label for="participantName">Ism va familiya</label>
+        <input id="participantName" type="text" autocomplete="name" maxlength="80" placeholder="Masalan: Akobir Karimov" />
+      </div>
+
       <div class="stats-grid">
-        <article><strong id="questionCount">800</strong><span>Savollar</span></article>
+        <article><strong id="questionCount">0</strong><span>Savollar</span></article>
         <article><strong id="categoryCount">10</strong><span>Bo‘lim</span></article>
         <article><strong>∞</strong><span>Takrorlash</span></article>
       </div>
@@ -58,7 +63,7 @@
       </div>
 
       <button class="primary-button" id="startBtn">
-        <span>800 savolli testni boshlash</span><b>→</b>
+        <span>Testni boshlash</span><b>→</b>
       </button>
     </section>
 
@@ -66,7 +71,7 @@
       <div class="progress-row">
         <button class="icon-button" id="closeQuiz" aria-label="Orqaga">←</button>
         <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
-        <strong id="progressText">1/800</strong>
+        <strong id="progressText">1/0</strong>
       </div>
 
       <article class="question-card">
@@ -86,7 +91,7 @@
       <div class="result-stats">
         <article><strong id="correctCount">0</strong><span>To‘g‘ri</span></article>
         <article><strong id="wrongCount">0</strong><span>Xato</span></article>
-        <article><strong id="totalCount">800</strong><span>Jami</span></article>
+        <article><strong id="totalCount">0</strong><span>Jami</span></article>
       </div>
       <button class="primary-button" id="retryBtn"><span>Qayta topshirish</span><b>↻</b></button>
       <button class="secondary-button" id="homeBtn">Bosh sahifa</button>
