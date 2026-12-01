@@ -7,13 +7,14 @@ function parseQuiz(text) {
     if (!lines.length) return null;
 
     const question = lines[0].replace(/^\d+[.)]\s*/, "").trim();
-    const options = [];
+    const options = []; 
     let correct = null;
 
     for (const line of lines.slice(1)) {
-      const answerMatch = line.match(/^(?:javob|answer)\s*[:=]\s*([A-F])$/i);
+      const answerMatch = line.match(/^(?:javob|answer)\s*[:=]\s*([A-F](?:\s*,\s*[A-F])*)$/i);
       if (answerMatch) {
-        correct = answerMatch[1].toUpperCase();
+        const keys = answerMatch[1].split(',').map(key => key.trim().toUpperCase()).filter(Boolean);
+        correct = keys.length > 1 ? keys.join(',') : keys[0];
         continue;
       }
       const match = line.match(/^([A-F])\)\s*(.+)$/i);

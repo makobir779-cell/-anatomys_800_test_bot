@@ -4,6 +4,7 @@ B) foramina sacralia anteriora
 C) foramen vertebrale
 D) atlas (C1)
 E) arcus vertebrae
+javob: E
 
 Umurtqa kanalini hosil qilishda qatnashadi — bu:
 A) foramina sacralia anteriora
@@ -11,6 +12,7 @@ B) vertebrae lumbales
 C) promontorium
 D) dens axis
 E) foramen vertebrale
+javob: E
 
 Ravoqdan orqaga yo‘naladi — bu:
 A) axis (C2)
@@ -18,6 +20,23 @@ B) foramen transversarium
 C) processus spinosus
 D) atlas (C1)
 E) arcus vertebrae
+javob: C
+
+Tanasi va odatiy qirrali o‘simtasi yo‘q — bu:
+A) foramen vertebrale
+B) processus spinosus
+C) fovea costalis
+D) vertebrae lumbales
+E) atlas (C1)
+javob: E
+
+Tishsimon o‘simtaga ega — bu:
+A) corpus vertebrae
+B) atlas (C1)
+C) foramen transversarium
+D) axis (C2)
+E) foramen vertebrale
+javob: D
 
 Atlasning aylanish o‘qi bo‘lib xizmat qiladi — bu:
 A) dens axis
@@ -25,10 +44,6596 @@ B) processus transversus
 C) os sacrum
 D) foramen transversarium
 E) foramen vertebrale
+javob: A
 
-Ko‘krak umurtqalari uchun xos — bu:
+Ko‘krak umurtqalariga xos — bu:
 A) fovea costalis
 B) corpus vertebrae
 C) vertebrae lumbales
 D) foramina sacralia anteriora
 E) foramen vertebrale
+javob: A
+
+Beshta dumg‘aza umurtqasining qo‘shilishidan hosil bo‘ladi — bu:
+A) foramina sacralia anteriora
+B) crista sacralis mediana
+C) os sacrum
+D) atlas (C1)
+E) processus spinosus
+javob: C
+
+Quyidagilardan qaysi biri bo‘yin umurtqalari tarkibiga kiradi?
+A) processus spinosus longus
+B) foramen vertebrale magnum triangulare
+C) fovea costalis
+D) arcus vertebrae
+E) foramen vertebrale
+javob: E
+
+Quyidagilardan qaysi biri ko‘krak umurtqalari tarkibiga kiradi?
+A) fovea costalis processus transversi
+B) foramina sacralia anteriora
+C) foramen vertebrale magnum triangulare
+D) os sacrum
+E) processus transversus
+javob: A
+
+Quyidagilardan qaysi biri bel umurtqalari tarkibiga kiradi?
+A) foramen transversarium
+B) foramen vertebrale magnum triangulare
+C) fovea costalis
+D) foramen vertebrale
+E) processus mamillaris
+javob: E
+
+Quyidagilardan qaysi biri dumg‘aza suyagi tarkibiga kiradi?
+A) corpus vertebrae
+B) dens axis
+C) processus mamillaris
+D) crista sacralis mediana
+E) arcus vertebrae
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: umurtqa tanasi, umurtqa teshigining oldida joylashadi?
+A) foramen transversarium
+B) dens axis
+C) corpus vertebrae
+D) processus spinosus
+E) foramen vertebrale
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: umurtqa ravog‘i, umurtqa teshigini orqadan chegaralaydi?
+A) dens axis
+B) axis (C2)
+C) processus spinosus
+D) foramina sacralia anteriora
+E) arcus vertebrae
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: birinchi bo‘yin umurtqasi, tanasi va odatiy qirrali o‘simtasi yo‘q?
+A) processus transversus
+B) axis (C2)
+C) foramina sacralia anteriora
+D) atlas (C1)
+E) dens axis
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: bel umurtqalari, tanasi yirik va qirrali o‘simtasi kalta-keng?
+A) vertebrae lumbales
+B) arcus vertebrae
+C) atlas (C1)
+D) processus transversus
+E) corpus vertebrae
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: dumg‘aza suyagi, beshta dumg‘aza umurtqasining qo‘shilishidan hosil bo‘ladi?
+A) foramina sacralia anteriora
+B) foramen vertebrale
+C) processus transversus
+D) foramen transversarium
+E) os sacrum
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: dumg‘aza burni, uning asosining oldingi chetida joylashadi?
+A) vertebrae lumbales
+B) foramina sacralia anteriora
+C) crista sacralis mediana
+D) promontorium
+E) processus transversus
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: umurtqa tanasi, umurtqa teshigining oldida joylashadi.
+A) vertebrae lumbales
+B) corpus vertebrae
+C) arcus vertebrae
+D) promontorium
+E) processus spinosus
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: umurtqa teshigi, umurtqa kanalini hosil qilishda qatnashadi.
+A) arcus vertebrae
+B) os sacrum
+C) foramen vertebrale
+D) crista sacralis mediana
+E) axis (C2)
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: qirrali o‘simta, ravoqdan orqaga yo‘naladi.
+A) atlas (C1)
+B) fovea costalis
+C) processus spinosus
+D) promontorium
+E) os sacrum
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: ko‘ndalang o‘simta, lateral tomonga yo‘naladi.
+A) foramina sacralia anteriora
+B) crista sacralis mediana
+C) processus transversus
+D) dens axis
+E) corpus vertebrae
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: birinchi bo‘yin umurtqasi, tanasi va odatiy qirrali o‘simtasi yo‘q.
+A) corpus vertebrae
+B) arcus vertebrae
+C) dens axis
+D) axis (C2)
+E) atlas (C1)
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: ikkinchi bo‘yin umurtqasi, tishsimon o‘simtaga ega.
+A) processus spinosus
+B) foramen transversarium
+C) axis (C2)
+D) crista sacralis mediana
+E) arcus vertebrae
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: axis tishi, atlasning aylanish o‘qi bo‘lib xizmat qiladi.
+A) fovea costalis
+B) axis (C2)
+C) dens axis
+D) processus transversus
+E) corpus vertebrae
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: qovurg‘a chuqurchasi, ko‘krak umurtqalariga xos.
+A) crista sacralis mediana
+B) axis (C2)
+C) dens axis
+D) fovea costalis
+E) arcus vertebrae
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: dumg‘aza suyagi, beshta dumg‘aza umurtqasining qo‘shilishidan hosil bo‘ladi.
+A) os sacrum
+B) axis (C2)
+C) foramen vertebrale
+D) crista sacralis mediana
+E) processus transversus
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: dumg‘aza burni, uning asosining oldingi chetida joylashadi.
+A) arcus vertebrae
+B) os sacrum
+C) processus transversus
+D) foramina sacralia anteriora
+E) promontorium
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: oldingi dumg‘aza teshiklari, chanoq yuzasida joylashadi.
+A) os sacrum
+B) foramina sacralia anteriora
+C) crista sacralis mediana
+D) axis (C2)
+E) processus transversus
+javob: B
+
+Ko‘rsating: o‘rta dumg‘aza qirrasi, orqa yuzada joylashadi.
+A) foramina sacralia anteriora
+B) fovea costalis
+C) processus spinosus
+D) dens axis
+E) crista sacralis mediana
+javob: E
+
+Ko‘rsating: umurtqa ravog‘i, umurtqa teshigini orqadan chegaralaydi.
+A) os sacrum
+B) fovea costalis
+C) axis (C2)
+D) dens axis
+E) arcus vertebrae
+javob: E
+
+Ko‘rsating: qirrali o‘simta, ravoqdan orqaga yo‘naladi.
+A) fovea costalis
+B) processus spinosus
+C) processus transversus
+D) arcus vertebrae
+E) promontorium
+javob: B
+
+Ko‘rsating: ko‘ndalang o‘simta teshigi, bo‘yin umurtqalariga xos.
+A) foramina sacralia anteriora
+B) foramen vertebrale
+C) foramen transversarium
+D) fovea costalis
+E) corpus vertebrae
+javob: C
+
+Ko‘rsating: ikkinchi bo‘yin umurtqasi, tishsimon o‘simtaga ega.
+A) axis (C2)
+B) promontorium
+C) foramen vertebrale
+D) foramen transversarium
+E) dens axis
+javob: A
+
+Ko‘rsating: axis tishi, atlasning aylanish o‘qi bo‘lib xizmat qiladi.
+A) promontorium
+B) foramen transversarium
+C) processus transversus
+D) dens axis
+E) foramina sacralia anteriora
+javob: D
+
+Ko‘rsating: qovurg‘a chuqurchasi, ko‘krak umurtqalariga xos.
+A) foramina sacralia anteriora
+B) axis (C2)
+C) processus transversus
+D) fovea costalis
+E) dens axis
+javob: D
+
+Ko‘rsating: bel umurtqalari, tanasi yirik va qirrali o‘simtasi kalta-keng.
+A) processus transversus
+B) vertebrae lumbales
+C) atlas (C1)
+D) foramina sacralia anteriora
+E) crista sacralis mediana
+javob: B
+
+Ko‘rsating: dumg‘aza burni, uning asosining oldingi chetida joylashadi.
+A) fovea costalis
+B) vertebrae lumbales
+C) foramina sacralia anteriora
+D) promontorium
+E) foramen transversarium
+javob: D
+
+Tog‘ayi yuqoridagi qovurg‘a tog‘ayiga qo‘shiladi — bu:
+A) angulus sterni
+B) angulus costae
+C) incisura jugularis
+D) costa spuria
+E) costa fluctuans
+javob: D
+
+Ko‘krak umurtqalari tanalari bilan bo‘g‘im hosil qiladi — bu:
+A) sulcus costae
+B) caput costae
+C) angulus costae
+D) processus xiphoideus
+E) costa fluctuans
+javob: B
+
+Ko‘krak umurtqasining ko‘ndalang o‘simtasi bilan birikadi — bu:
+A) angulus costae
+B) costa fluctuans
+C) tuberculum costae
+D) corpus sterni
+E) manubrium sterni
+javob: C
+
+Qovurg‘a ichki yuzasining pastki chetida joylashgan egat — bu:
+A) caput costae
+B) processus xiphoideus
+C) costa vera
+D) sulcus costae
+E) angulus sterni
+javob: D
+
+Qovurg‘a bo‘rtig‘idan lateral joylashgan qism — bu:
+A) sulcus costae
+B) incisura clavicularis
+C) angulus costae
+D) incisura jugularis
+E) processus xiphoideus
+javob: C
+
+To‘sh suyagining yuqori qismi — bu:
+A) costa vera
+B) processus xiphoideus
+C) sulcus costae
+D) manubrium sterni
+E) corpus sterni
+javob: D
+
+To‘sh suyagi dastasi bilan tanasi tutashgan joydagi burchak — bu:
+A) angulus costae
+B) costa spuria
+C) sulcus costae
+D) angulus sterni
+E) processus xiphoideus
+javob: D
+
+To‘sh suyagining pastki qismi — bu:
+A) angulus sterni
+B) processus xiphoideus
+C) tuberculum costae
+D) costa vera
+E) manubrium sterni
+javob: B
+
+To‘sh suyagi dastasining yuqori chetidagi o‘yma — bu:
+A) costa fluctuans
+B) caput costae
+C) sulcus costae
+D) incisura jugularis
+E) tuberculum costae
+javob: D
+
+Quyidagilardan qaysi biri tipik qovurg‘a tarkibiga kiradi?
+A) incisura jugularis
+B) costa II
+C) costa I
+D) collum costae
+E) costa XII
+javob: D
+
+Quyidagilardan qaysi biri to‘sh suyagi tarkibiga kiradi?
+A) costa XII
+B) costa VII
+C) extremitas anterior libera
+D) sulcus costae
+E) manubrium sterni
+javob: E
+
+Quyidagilardan qaysi biri haqiqiy qovurg‘alar tarkibiga kiradi?
+A) costa fluctuans
+B) angulus sterni
+C) angulus costae
+D) sulcus costae
+E) costa VII
+javob: E
+
+Quyidagilardan qaysi biri erkin qovurg‘alar tarkibiga kiradi?
+A) costa vera
+B) costa II
+C) extremitas anterior libera
+D) tuberculum costae
+E) sulcus costae
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: soxta qovurg‘a VIII–X, tog‘ayi yuqoridagi qovurg‘a tog‘ayiga qo‘shiladi?
+A) angulus costae
+B) caput costae
+C) corpus sterni
+D) tuberculum costae
+E) costa spuria
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: qovurg‘a boshi, ko‘krak umurtqalari tanalari bilan bo‘g‘im hosil qiladi?
+A) manubrium sterni
+B) tuberculum costae
+C) sulcus costae
+D) corpus sterni
+E) caput costae
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: to‘sh suyagi tanasi, o‘rta va eng uzun qismi?
+A) corpus sterni
+B) incisura clavicularis
+C) manubrium sterni
+D) costa vera
+E) sulcus costae
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: bo‘yinturuq o‘ymasi, dasta yuqori chetida?
+A) corpus sterni
+B) incisura jugularis
+C) angulus sterni
+D) incisura clavicularis
+E) sulcus costae
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: o‘mrov o‘ymasi, o‘mrov suyagi bilan birikish uchun.
+A) caput costae
+B) incisura clavicularis
+C) costa spuria
+D) angulus sterni
+E) incisura jugularis
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: haqiqiy qovurg‘a I–VII, to‘sh suyagiga o‘z tog‘ayi bilan birikadi.
+A) manubrium sterni
+B) incisura jugularis
+C) costa fluctuans
+D) costa spuria
+E) costa vera
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: soxta qovurg‘a VIII–X, tog‘ayi yuqoridagi qovurg‘a tog‘ayiga qo‘shiladi.
+A) angulus costae
+B) corpus sterni
+C) costa spuria
+D) manubrium sterni
+E) tuberculum costae
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: erkin qovurg‘a XI–XII, oldinda to‘sh suyagiga birikmaydi.
+A) incisura clavicularis
+B) tuberculum costae
+C) costa fluctuans
+D) manubrium sterni
+E) angulus costae
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: qovurg‘a egati, ichki yuzaning pastki chetida joylashadi.
+A) incisura jugularis
+B) sulcus costae
+C) costa spuria
+D) corpus sterni
+E) angulus sterni
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: to‘sh suyagi dastasi, uning yuqori qismi.
+A) incisura clavicularis
+B) manubrium sterni
+C) costa vera
+D) sulcus costae
+E) processus xiphoideus
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: to‘sh suyagi burchagi, dasta bilan tana tutashgan joyda.
+A) costa fluctuans
+B) costa spuria
+C) angulus sterni
+D) costa vera
+E) angulus costae
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: to‘sh suyagi tanasi, o‘rta va eng uzun qismi.
+A) sulcus costae
+B) costa fluctuans
+C) incisura clavicularis
+D) corpus sterni
+E) angulus costae
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: xanjarsimon o‘simta, to‘sh suyagining pastki qismi.
+A) costa vera
+B) sulcus costae
+C) manubrium sterni
+D) processus xiphoideus
+E) angulus costae
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bo‘yinturuq o‘ymasi, dasta yuqori chetida.
+A) angulus sterni
+B) sulcus costae
+C) incisura jugularis
+D) corpus sterni
+E) tuberculum costae
+javob: C
+
+Ko‘rsating: o‘mrov o‘ymasi, o‘mrov suyagi bilan birikish uchun.
+A) incisura clavicularis
+B) costa spuria
+C) tuberculum costae
+D) processus xiphoideus
+E) angulus costae
+javob: A
+
+Ko‘rsating: soxta qovurg‘a VIII–X, tog‘ayi yuqoridagi qovurg‘a tog‘ayiga qo‘shiladi.
+A) sulcus costae
+B) costa spuria
+C) angulus sterni
+D) incisura clavicularis
+E) corpus sterni
+javob: B
+
+Ko‘rsating: erkin qovurg‘a XI–XII, oldinda to‘sh suyagiga birikmaydi.
+A) sulcus costae
+B) costa spuria
+C) costa fluctuans
+D) manubrium sterni
+E) caput costae
+javob: C
+
+Ko‘rsating: qovurg‘a bo‘rtig‘i, ko‘krak umurtqasining ko‘ndalang o‘simtasi bilan birikadi.
+A) costa vera
+B) incisura clavicularis
+C) tuberculum costae
+D) caput costae
+E) angulus costae
+javob: C
+
+Ko‘rsating: qovurg‘a egati, ichki yuzaning pastki chetida joylashadi.
+A) manubrium sterni
+B) tuberculum costae
+C) costa vera
+D) incisura jugularis
+E) sulcus costae
+javob: E
+
+Ko‘rsating: qovurg‘a burchagi, bo‘rtig‘idan lateral joylashadi.
+A) costa vera
+B) manubrium sterni
+C) angulus costae
+D) incisura jugularis
+E) angulus sterni
+javob: C
+
+Ko‘rsating: bo‘yinturuq o‘ymasi, dasta yuqori chetida.
+A) incisura jugularis
+B) tuberculum costae
+C) caput costae
+D) processus xiphoideus
+E) incisura clavicularis
+javob: A
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: soxta qovurg‘a VIII–X, tog‘ayi yuqoridagi qovurg‘a tog‘ayiga qo‘shiladi.
+A) caput costae
+B) incisura clavicularis
+C) costa spuria
+D) tuberculum costae
+E) processus xiphoideus
+javob: C
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: qovurg‘a boshi, ko‘krak umurtqalari tanalari bilan bo‘g‘im hosil qiladi.
+A) costa vera
+B) manubrium sterni
+C) corpus sterni
+D) sulcus costae
+E) caput costae
+javob: E
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: qovurg‘a egati, ichki yuzaning pastki chetida joylashadi.
+A) incisura jugularis
+B) sulcus costae
+C) angulus sterni
+D) costa spuria
+E) tuberculum costae
+javob: B
+
+Yelka kamarining yassi uchburchak suyagi — bu:
+A) scapula
+B) fossa supraspinata
+C) sulcus nervi radialis
+D) processus coracoideus
+E) ulna
+javob: A
+
+Orqa yuzani qirra usti va qirra osti chuqurchalariga ajratadi — bu:
+A) ossa metacarpi
+B) caput radii
+C) spina scapulae
+D) tuberositas deltoidea
+E) scapula
+javob: C
+
+Kurak qirrasining lateral davomi — bu:
+A) ossa carpi
+B) acromion
+C) tuberositas deltoidea
+D) ulna
+E) radius
+javob: B
+
+Kurak suyagining oldinga yo‘nalgan o‘simtasi — bu:
+A) humerus
+B) scapula
+C) acromion
+D) ulna
+E) processus coracoideus
+javob: E
+
+Kurak qirrasidan yuqorida joylashgan chuqurcha — bu:
+A) collum chirurgicum
+B) scapula
+C) olecranon
+D) fossa supraspinata
+E) fossa infraspinata
+javob: D
+
+Kurak qirrasidan pastda joylashgan chuqurcha — bu:
+A) fossa infraspinata
+B) acromion
+C) humerus
+D) scapula
+E) ulna
+javob: A
+
+Yelka suyagida bo‘rtiklardan pastda joylashgan bo‘yin — bu:
+A) collum chirurgicum
+B) cavitas glenoidalis
+C) ossa carpi
+D) sulcus nervi radialis
+E) ulna
+javob: A
+
+Yelka suyagining lateral yuzasidagi g‘adir-budurlik — bu:
+A) clavicula
+B) collum chirurgicum
+C) fossa supraspinata
+D) fossa infraspinata
+E) tuberositas deltoidea
+javob: E
+
+Yelka suyagining orqa yuzasidagi egat — bu:
+A) tuberositas deltoidea
+B) ulna
+C) caput radii
+D) sulcus nervi radialis
+E) cavitas glenoidalis
+javob: D
+
+Anatomik holatda bilakning medial suyagi — bu:
+A) acromion
+B) tuberositas deltoidea
+C) ulna
+D) sulcus nervi radialis
+E) radius
+javob: C
+
+Tirsak suyagida tirsak uchini hosil qiladi — bu:
+A) tuberositas deltoidea
+B) processus coracoideus
+C) olecranon
+D) collum chirurgicum
+E) ossa carpi
+javob: C
+
+Ikki qatorda joylashgan sakkizta bilakuzuk suyagi — bu:
+A) tuberositas deltoidea
+B) ossa carpi
+C) processus coracoideus
+D) scapula
+E) olecranon
+javob: B
+
+Tuzilmani ko‘rsating: kaftning beshta suyagi.
+A) clavicula
+B) ossa metacarpi
+C) fossa infraspinata
+D) humerus
+E) fossa supraspinata
+javob: B
+
+Quyidagilardan qaysi biri yelka suyagining proksimal qismi tarkibiga kiradi?
+A) olecranon
+B) clavicula
+C) processus coronoideus
+D) tuberositas radii
+E) caput humeri
+javob: E
+
+Quyidagilardan qaysi biri tirsak suyagi tarkibiga kiradi?
+A) scapula
+B) caput humeri
+C) processus coracoideus
+D) collum chirurgicum
+E) processus coronoideus
+javob: E
+
+Quyidagilardan qaysi biri bilak suyagi tarkibiga kiradi?
+A) tuberositas radii
+B) processus coronoideus
+C) tuberositas deltoidea
+D) olecranon
+E) ossa carpi
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: akromion, kurak qirrasining lateral davomi?
+A) tuberositas deltoidea
+B) scapula
+C) collum chirurgicum
+D) cavitas glenoidalis
+E) acromion
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: kurakning bo‘g‘im chuqurchasi, yelka suyagi boshi bilan birikadi?
+A) tuberositas deltoidea
+B) humerus
+C) fossa supraspinata
+D) collum chirurgicum
+E) cavitas glenoidalis
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yelka suyagining xirurgik bo‘yni, bo‘rtiklardan pastda?
+A) ossa carpi
+B) collum chirurgicum
+C) scapula
+D) acromion
+E) clavicula
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: deltasimon g‘adir-budurlik, yelka suyagining lateral yuzasida?
+A) humerus
+B) olecranon
+C) tuberositas deltoidea
+D) caput radii
+E) radius
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: bilak nervi egati, yelka suyagining orqa yuzasida?
+A) tuberositas deltoidea
+B) radius
+C) sulcus nervi radialis
+D) cavitas glenoidalis
+E) ossa metacarpi
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: tirsak o‘simtasi, tirsak suyagida tirsak uchini hosil qiladi?
+A) scapula
+B) olecranon
+C) processus coracoideus
+D) spina scapulae
+E) collum chirurgicum
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: kaftning beshta suyagi.
+A) sulcus nervi radialis
+B) fossa supraspinata
+C) humerus
+D) ossa metacarpi
+E) ossa carpi
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: o‘mrov suyagi, to‘sh suyagi bilan akromion orasidagi S-simon suyak.
+A) scapula
+B) cavitas glenoidalis
+C) spina scapulae
+D) clavicula
+E) olecranon
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: kurak qirrasi, orqa yuzani qirra usti va qirra osti chuqurchalariga ajratadi.
+A) sulcus nervi radialis
+B) humerus
+C) cavitas glenoidalis
+D) spina scapulae
+E) radius
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: akromion, kurak qirrasining lateral davomi.
+A) ossa metacarpi
+B) clavicula
+C) acromion
+D) sulcus nervi radialis
+E) scapula
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: tumshuqsimon o‘simta, oldinga yo‘nalgan.
+A) processus coracoideus
+B) cavitas glenoidalis
+C) radius
+D) spina scapulae
+E) fossa infraspinata
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: qirra usti chuqurchasi, kurak qirrasidan yuqorida.
+A) ossa metacarpi
+B) fossa supraspinata
+C) ulna
+D) acromion
+E) humerus
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yelka suyagi, erkin yuqori qo‘l suyagi.
+A) humerus
+B) ossa carpi
+C) ulna
+D) radius
+E) olecranon
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: deltasimon g‘adir-budurlik, yelka suyagining lateral yuzasida.
+A) ossa carpi
+B) olecranon
+C) spina scapulae
+D) processus coracoideus
+E) tuberositas deltoidea
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bilak nervi egati, yelka suyagining orqa yuzasida.
+A) fossa supraspinata
+B) collum chirurgicum
+C) sulcus nervi radialis
+D) caput radii
+E) processus coracoideus
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: tirsak o‘simtasi, tirsak suyagida tirsak uchini hosil qiladi.
+A) scapula
+B) olecranon
+C) acromion
+D) clavicula
+E) ulna
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bilak suyagi, bilakning lateral suyagi.
+A) ossa metacarpi
+B) ossa carpi
+C) radius
+D) tuberositas deltoidea
+E) clavicula
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bilak suyagi boshi, proksimal uchida.
+A) ulna
+B) spina scapulae
+C) ossa metacarpi
+D) caput radii
+E) scapula
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bilakuzukning sakkizta suyagi, ikki qatorda.
+A) radius
+B) ossa carpi
+C) acromion
+D) scapula
+E) ossa metacarpi
+javob: B
+
+Ko‘rsating: kaftning beshta suyagi.
+A) ossa metacarpi
+B) sulcus nervi radialis
+C) fossa infraspinata
+D) caput radii
+E) acromion
+javob: A
+
+Ko‘rsating: kurak suyagi, yelka kamarining yassi uchburchak suyagi.
+A) ossa carpi
+B) acromion
+C) scapula
+D) cavitas glenoidalis
+E) tuberositas deltoidea
+javob: C
+
+Ko‘rsating: kurak qirrasi, orqa yuzani qirra usti va qirra osti chuqurchalariga ajratadi.
+A) spina scapulae
+B) radius
+C) collum chirurgicum
+D) fossa supraspinata
+E) tuberositas deltoidea
+javob: A
+
+Yonbosh, o‘tirg‘ich va qov suyaklaridan tuzilgan — bu:
+A) linea aspera
+B) trochanter major
+C) os coxae
+D) malleolus lateralis
+E) caput femoris
+javob: C
+
+Tuzilmani ko‘rsating: o‘tirg‘ich bo‘rtig‘i.
+A) crista iliaca
+B) tuber ischiadicum
+C) patella
+D) malleolus lateralis
+E) malleolus medialis
+javob: B
+
+Eng uzun naysimon suyak — bu:
+A) femur
+B) tibia
+C) calcaneus
+D) caput femoris
+E) os coxae
+javob: A
+
+Son suyagining bosh chuqurchasiga ega qismi — bu:
+A) caput femoris
+B) malleolus lateralis
+C) linea aspera
+D) fibula
+E) malleolus medialis
+javob: A
+
+Son suyagi proksimal uchida lateral joylashgan yirik do‘mboq — bu:
+A) linea aspera
+B) collum femoris
+C) fibula
+D) foramen obturatum
+E) trochanter major
+javob: E
+
+Quadriceps femoris payidagi sesamasimon suyak — bu:
+A) crista iliaca
+B) os coxae
+C) patella
+D) tuber ischiadicum
+E) calcaneus
+javob: C
+
+Boldirning lateral suyagi — bu:
+A) calcaneus
+B) malleolus medialis
+C) tuber ischiadicum
+D) malleolus lateralis
+E) fibula
+javob: E
+
+Kichik boldir suyagining distal uchidagi to‘piq — bu:
+A) acetabulum
+B) foramen obturatum
+C) talus
+D) caput femoris
+E) malleolus lateralis
+javob: E
+
+Yuklamani boldirdan oyoq panjasiga o‘tkazadi — bu:
+A) acetabulum
+B) femur
+C) talus
+D) foramen obturatum
+E) fibula
+javob: C
+
+Quyidagilardan qaysi biri chanoq suyagi tarkibiga kiradi?
+A) femur
+B) os ilium
+C) calcaneus
+D) condylus medialis
+E) patella
+javob: B
+
+Quyidagilardan qaysi biri son suyagining proksimal qismi tarkibiga kiradi?
+A) linea aspera
+B) trochanter major
+C) crista iliaca
+D) tibia
+E) fibula
+javob: B
+
+Quyidagilardan qaysi biri katta boldir suyagi tarkibiga kiradi?
+A) calcaneus
+B) linea aspera
+C) spina iliaca anterior superior
+D) malleolus medialis
+E) os pubis
+javob: D
+
+Quyidagilardan qaysi biri oyoq kafti oldi suyaklari tarkibiga kiradi?
+A) linea aspera
+B) malleolus lateralis
+C) os pubis
+D) os naviculare
+E) os ischii
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: quymich kosasi, son suyagi boshi bilan birikadi?
+A) tuber ischiadicum
+B) foramen obturatum
+C) crista iliaca
+D) calcaneus
+E) acetabulum
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yopqich teshik, qov va o‘tirg‘ich suyaklari bilan chegaralangan?
+A) os coxae
+B) fibula
+C) foramen obturatum
+D) caput femoris
+E) spina iliaca anterior superior
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yonbosh qirrasi, yonbosh suyagining yuqori cheti?
+A) spina iliaca anterior superior
+B) crista iliaca
+C) acetabulum
+D) collum femoris
+E) femur
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: o‘tirg‘ich bo‘rtig‘i?
+A) tuber ischiadicum
+B) fibula
+C) patella
+D) talus
+E) crista iliaca
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: son suyagi, eng uzun naysimon suyak?
+A) acetabulum
+B) fibula
+C) foramen obturatum
+D) femur
+E) calcaneus
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: son suyagi boshi, bosh chuqurchasiga ega?
+A) caput femoris
+B) tuber ischiadicum
+C) malleolus medialis
+D) acetabulum
+E) malleolus lateralis
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: son suyagi bo‘yni, bosh bilan ko‘stlar orasida?
+A) foramen obturatum
+B) tuber ischiadicum
+C) fibula
+D) collum femoris
+E) trochanter major
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: katta ko‘st, son suyagi proksimal uchida?
+A) talus
+B) malleolus lateralis
+C) femur
+D) trochanter major
+E) acetabulum
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: g‘adir-budur chiziq, son suyagi tanasining orqa yuzasida?
+A) malleolus lateralis
+B) malleolus medialis
+C) linea aspera
+D) talus
+E) spina iliaca anterior superior
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: katta boldir suyagi, boldirning medial suyagi?
+A) trochanter major
+B) calcaneus
+C) femur
+D) tibia
+E) patella
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: kichik boldir suyagi, boldirning lateral suyagi?
+A) tuber ischiadicum
+B) linea aspera
+C) os coxae
+D) fibula
+E) talus
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: oshiq suyagi, yuklamani boldirdan oyoq panjasiga o‘tkazadi?
+A) crista iliaca
+B) talus
+C) caput femoris
+D) foramen obturatum
+E) malleolus medialis
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: quymich kosasi, son suyagi boshi bilan birikadi.
+A) crista iliaca
+B) acetabulum
+C) trochanter major
+D) collum femoris
+E) talus
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: oldingi yuqori yonbosh o‘tkir o‘simtasi.
+A) spina iliaca anterior superior
+B) calcaneus
+C) linea aspera
+D) foramen obturatum
+E) os coxae
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: son suyagi, eng uzun naysimon suyak.
+A) fibula
+B) caput femoris
+C) femur
+D) tibia
+E) collum femoris
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: son suyagi bo‘yni, bosh bilan ko‘stlar orasida.
+A) malleolus lateralis
+B) collum femoris
+C) calcaneus
+D) talus
+E) spina iliaca anterior superior
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: katta ko‘st, son suyagi proksimal uchida.
+A) caput femoris
+B) spina iliaca anterior superior
+C) patella
+D) calcaneus
+E) trochanter major
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: katta boldir suyagi, boldirning medial suyagi.
+A) patella
+B) malleolus lateralis
+C) linea aspera
+D) foramen obturatum
+E) tibia
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: kichik boldir suyagi, boldirning lateral suyagi.
+A) os coxae
+B) trochanter major
+C) talus
+D) fibula
+E) malleolus medialis
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: lateral to‘piq, kichik boldir suyagiga tegishli.
+A) collum femoris
+B) malleolus lateralis
+C) foramen obturatum
+D) malleolus medialis
+E) os coxae
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: oshiq suyagi, yuklamani boldirdan oyoq panjasiga o‘tkazadi.
+A) spina iliaca anterior superior
+B) malleolus medialis
+C) tibia
+D) linea aspera
+E) talus
+javob: E
+
+Ko‘rsating: tovon suyagi, oyoq kafti oldi suyaklarining eng kattasi.
+A) calcaneus
+B) tibia
+C) linea aspera
+D) malleolus medialis
+E) talus
+javob: A
+
+Ko‘rsating: chanoq suyagi, yonbosh, o‘tirg‘ich va qov suyaklaridan tuzilgan.
+A) acetabulum
+B) patella
+C) os coxae
+D) linea aspera
+E) femur
+javob: C
+
+Ko‘rsating: yopqich teshik, qov va o‘tirg‘ich suyaklari bilan chegaralangan.
+A) linea aspera
+B) foramen obturatum
+C) tibia
+D) trochanter major
+E) acetabulum
+javob: B
+
+Kallaning orqa-pastki qismini hosil qiladi — bu:
+A) crista galli
+B) condylus occipitalis
+C) os occipitale
+D) os parietale
+E) concha nasalis superior
+javob: C
+
+Tuzilmani ko‘rsating: katta ensa teshigi.
+A) lamina cribrosa
+B) condylus occipitalis
+C) foramen magnum
+D) lamina perpendicularis
+E) margo supraorbitalis
+javob: C
+
+Atlas bilan bo‘g‘im hosil qiladi — bu:
+A) protuberantia occipitalis externa
+B) condylus occipitalis
+C) sulcus arteriae meningeae mediae
+D) margo supraorbitalis
+E) os ethmoidale
+javob: B
+
+Kalla qopqog‘ining juft suyagi — bu:
+A) os parietale
+B) os ethmoidale
+C) lamina perpendicularis
+D) protuberantia occipitalis externa
+E) concha nasalis superior
+javob: A
+
+Tepa suyagi ichki yuzasidagi arteriya egati — bu:
+A) os frontale
+B) os occipitale
+C) concha nasalis superior
+D) sulcus arteriae meningeae mediae
+E) crista galli
+javob: D
+
+Peshona suyagi ichidagi havo bo‘shlig‘i — bu:
+A) margo supraorbitalis
+B) protuberantia occipitalis externa
+C) crista galli
+D) sinus frontalis
+E) os frontale
+javob: D
+
+Burun bo‘shlig‘i va ko‘z kosasini hosil qilishda qatnashadi — bu:
+A) os ethmoidale
+B) crista galli
+C) sulcus arteriae meningeae mediae
+D) sinus frontalis
+E) os parietale
+javob: A
+
+Hid bilish tolalari uchun teshiklarga ega — bu:
+A) crista galli
+B) protuberantia occipitalis externa
+C) concha nasalis superior
+D) os frontale
+E) lamina cribrosa
+javob: E
+
+Burun to‘sig‘ining bir qismi — bu:
+A) os frontale
+B) concha nasalis superior
+C) lamina perpendicularis
+D) os ethmoidale
+E) margo supraorbitalis
+javob: C
+
+G‘alvir suyagiga tegishli yuqori burun chig‘anog‘i — bu:
+A) lamina perpendicularis
+B) sulcus arteriae meningeae mediae
+C) foramen magnum
+D) lamina cribrosa
+E) concha nasalis superior
+javob: E
+
+Quyidagilardan qaysi biri ensa suyagi tarkibiga kiradi?
+A) os frontale
+B) sulcus arteriae meningeae mediae
+C) lamina cribrosa
+D) condylus occipitalis
+E) os ethmoidale
+javob: D
+
+Quyidagilardan qaysi biri peshona suyagi tarkibiga kiradi?
+A) os occipitale
+B) glabella
+C) tuber parietale
+D) crista galli
+E) os parietale
+javob: D
+
+Quyidagilardan qaysi biri g‘alvir suyagi tarkibiga kiradi?
+A) os frontale
+B) tuber parietale
+C) glabella
+D) crista galli
+E) margo supraorbitalis
+javob: D
+
+Quyidagilardan qaysi biri tepa suyagi tarkibiga kiradi?
+A) foramen magnum
+B) os occipitale
+C) os ethmoidale
+D) margo sagittalis
+E) lamina perpendicularis
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ensa suyagi, kallaning orqa-pastki qismini hosil qiladi?
+A) foramen magnum
+B) os parietale
+C) sulcus arteriae meningeae mediae
+D) concha nasalis superior
+E) os occipitale
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ensa do‘ngligi, atlas bilan bo‘g‘im hosil qiladi?
+A) os occipitale
+B) foramen magnum
+C) concha nasalis superior
+D) crista galli
+E) condylus occipitalis
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: tashqi ensa do‘mbog‘i?
+A) protuberantia occipitalis externa
+B) os ethmoidale
+C) os parietale
+D) margo supraorbitalis
+E) lamina perpendicularis
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: tepa suyagi, kalla qopqog‘ining juft suyagi?
+A) os parietale
+B) crista galli
+C) condylus occipitalis
+D) protuberantia occipitalis externa
+E) lamina cribrosa
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: o‘rta miya pardasi arteriyasi egati, tepa suyagi ichki yuzasida?
+A) os occipitale
+B) sulcus arteriae meningeae mediae
+C) lamina cribrosa
+D) sinus frontalis
+E) os frontale
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: peshona bo‘shlig‘i, peshona suyagi ichida?
+A) os frontale
+B) sinus frontalis
+C) os occipitale
+D) sulcus arteriae meningeae mediae
+E) lamina perpendicularis
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ko‘z kosasi usti cheti?
+A) sulcus arteriae meningeae mediae
+B) os frontale
+C) crista galli
+D) os ethmoidale
+E) margo supraorbitalis
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: perpendikulyar plastinka, burun to‘sig‘ining bir qismi?
+A) margo supraorbitalis
+B) crista galli
+C) concha nasalis superior
+D) lamina perpendicularis
+E) protuberantia occipitalis externa
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yuqori burun chig‘anog‘i, g‘alvir suyagiga tegishli.
+A) sulcus arteriae meningeae mediae
+B) os occipitale
+C) crista galli
+D) os frontale
+E) concha nasalis superior
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: tepa suyagi, kalla qopqog‘ining juft suyagi.
+A) crista galli
+B) lamina perpendicularis
+C) concha nasalis superior
+D) foramen magnum
+E) os parietale
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: peshona bo‘shlig‘i, peshona suyagi ichida.
+A) os occipitale
+B) foramen magnum
+C) sinus frontalis
+D) os parietale
+E) condylus occipitalis
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: g‘alvir suyagi, burun bo‘shlig‘i va ko‘z kosasini hosil qilishda qatnashadi.
+A) os occipitale
+B) margo supraorbitalis
+C) protuberantia occipitalis externa
+D) os ethmoidale
+E) crista galli
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: perpendikulyar plastinka, burun to‘sig‘ining bir qismi.
+A) crista galli
+B) protuberantia occipitalis externa
+C) lamina cribrosa
+D) sinus frontalis
+E) lamina perpendicularis
+javob: C
+
+Ko‘rsating: yuqori burun chig‘anog‘i, g‘alvir suyagiga tegishli.
+A) os ethmoidale
+B) sinus frontalis
+C) concha nasalis superior
+D) os occipitale
+E) lamina cribrosa
+javob: E
+
+Ko‘rsating: katta ensa teshigi.
+A) sulcus arteriae meningeae mediae
+B) concha nasalis superior
+C) os frontale
+D) protuberantia occipitalis externa
+E) foramen magnum
+javob: C
+
+Ko‘rsating: ensa do‘ngligi, atlas bilan bo‘g‘im hosil qiladi.
+A) foramen magnum
+B) crista galli
+C) condylus occipitalis
+D) sulcus arteriae meningeae mediae
+E) lamina cribrosa
+javob: E
+
+Ko‘rsating: tepa suyagi, kalla qopqog‘ining juft suyagi.
+A) foramen magnum
+B) os occipitale
+C) sulcus arteriae meningeae mediae
+D) sinus frontalis
+E) os parietale
+javob: C
+
+Ko‘rsating: o‘rta miya pardasi arteriyasi egati, tepa suyagi ichki yuzasida.
+A) os occipitale
+B) lamina cribrosa
+C) sulcus arteriae meningeae mediae
+D) foramen magnum
+E) os ethmoidale
+javob: E
+
+Ko‘rsating: peshona suyagi, peshona va ko‘z kosasi tomining bir qismini hosil qiladi.
+A) protuberantia occipitalis externa
+B) os parietale
+C) lamina perpendicularis
+D) sinus frontalis
+E) os frontale
+javob: C
+
+Ko‘rsating: ko‘z kosasi usti cheti.
+A) os frontale
+B) lamina cribrosa
+C) margo supraorbitalis
+D) os occipitale
+E) os parietale
+javob: E
+
+Ko‘rsating: g‘alvir suyagi, burun bo‘shlig‘i va ko‘z kosasini hosil qilishda qatnashadi.
+A) condylus occipitalis
+B) os occipitale
+C) lamina cribrosa
+D) margo supraorbitalis
+E) os ethmoidale
+javob: A
+
+Ko‘rsating: perpendikulyar plastinka, burun to‘sig‘ining bir qismi.
+A) lamina perpendicularis
+B) foramen magnum
+C) margo supraorbitalis
+D) crista galli
+E) protuberantia occipitalis externa
+javob: E
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: katta ensa teshigi.
+A) lamina cribrosa
+B) concha nasalis superior
+C) protuberantia occipitalis externa
+D) sulcus arteriae meningeae mediae
+E) foramen magnum
+javob: C
+
+Kalla asosida joylashgan toq ponasimon suyak — bu:
+A) meatus acusticus internus
+B) canalis caroticus
+C) os sphenoidale
+D) fissura orbitalis superior
+E) sella turcica
+javob: D
+
+Turk egari ichidagi chuqurcha — bu:
+A) os temporale
+B) meatus acusticus externus
+C) processus styloideus
+D) fossa hypophysialis
+E) canalis facialis
+javob: B
+
+Ponasimon suyak kichik qanotidagi kanal — bu:
+A) meatus acusticus externus
+B) canalis opticus
+C) fissura orbitalis superior
+D) sella turcica
+E) processus pterygoideus
+javob: A
+
+Ponasimon suyakning katta va kichik qanotlari orasidagi yoriq — bu:
+A) fissura orbitalis superior
+B) processus mastoideus
+C) meatus acusticus externus
+D) fossa hypophysialis
+E) os sphenoidale
+javob: B
+
+Ponasimon suyak katta qanotidagi oval teshik — bu:
+A) canalis opticus
+B) foramen ovale
+C) processus mastoideus
+D) fossa hypophysialis
+E) meatus acusticus externus
+javob: C
+
+Kalla asosi va yon devorining juft suyagi — bu:
+A) foramen rotundum
+B) meatus acusticus internus
+C) os temporale
+D) processus mastoideus
+E) fossa hypophysialis
+javob: E
+
+Chakka suyagidagi so‘rg‘ichsimon o‘simta — bu:
+A) foramen rotundum
+B) foramen ovale
+C) sella turcica
+D) processus pterygoideus
+E) processus mastoideus
+javob: C
+
+Tuzilmani ko‘rsating: tashqi eshituv yo‘li.
+A) canalis opticus
+B) fissura orbitalis superior
+C) meatus acusticus externus
+D) sella turcica
+E) os sphenoidale
+javob: D
+
+Chakka suyagi piramidasidan o‘tuvchi yuz nervi kanali — bu:
+A) foramen stylomastoideum
+B) os temporale
+C) foramen rotundum
+D) canalis facialis
+E) processus mastoideus
+javob: B
+
+Yuz nervi kanalining chiqish joyi — bu:
+A) fissura orbitalis superior
+B) foramen stylomastoideum
+C) os sphenoidale
+D) meatus acusticus externus
+E) processus styloideus
+javob: E
+
+Quyidagilardan qaysi biri ponasimon suyak tarkibiga kiradi?
+A) processus mastoideus
+B) canalis facialis
+C) meatus acusticus externus
+D) processus styloideus
+E) ala major
+javob: E
+
+Quyidagilardan qaysi biri ponasimon suyak katta qanoti tarkibiga kiradi?
+A) processus mastoideus
+B) meatus acusticus externus
+C) processus styloideus
+D) canalis caroticus
+E) foramen spinosum
+javob: E
+
+Quyidagilardan qaysi biri chakka suyagi tarkibiga kiradi?
+A) canalis opticus
+B) sella turcica
+C) foramen rotundum
+D) ala major
+E) meatus acusticus externus
+javob: E
+
+Quyidagilardan qaysi biri chakka suyagi kanallari tarkibiga kiradi?
+A) sella turcica
+B) canalis opticus
+C) foramen ovale
+D) fossa hypophysialis
+E) canaliculus tympanicus
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ponasimon suyak, kalla asosida?
+A) canalis caroticus
+B) fossa hypophysialis
+C) foramen ovale
+D) os temporale
+E) os sphenoidale
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: turk egari, ponasimon suyak tanasida?
+A) canalis facialis
+B) foramen ovale
+C) fossa hypophysialis
+D) canalis caroticus
+E) sella turcica
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: gipofiz chuqurchasi, turk egari ichida?
+A) sella turcica
+B) canalis opticus
+C) fossa hypophysialis
+D) foramen rotundum
+E) canalis facialis
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ko‘ruv kanali, ponasimon suyak kichik qanotida?
+A) canalis opticus
+B) canalis facialis
+C) fissura orbitalis superior
+D) meatus acusticus internus
+E) processus mastoideus
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yumaloq teshik, katta qanotda?
+A) fissura orbitalis superior
+B) foramen rotundum
+C) sella turcica
+D) os sphenoidale
+E) os temporale
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: qanotsimon o‘simta, ponasimon suyakda?
+A) meatus acusticus externus
+B) foramen rotundum
+C) canalis facialis
+D) processus pterygoideus
+E) sella turcica
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: chakka suyagi, kalla asosi va yon devorining juft suyagi?
+A) canalis caroticus
+B) os temporale
+C) canalis opticus
+D) processus pterygoideus
+E) processus styloideus
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: bigizsimon o‘simta, chakka suyagida?
+A) processus styloideus
+B) canalis opticus
+C) meatus acusticus externus
+D) canalis facialis
+E) processus mastoideus
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: tashqi eshituv yo‘li?
+A) meatus acusticus externus
+B) foramen rotundum
+C) processus styloideus
+D) foramen ovale
+E) canalis caroticus
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ichki eshituv yo‘li, piramidaning orqa yuzasida?
+A) meatus acusticus internus
+B) processus styloideus
+C) processus pterygoideus
+D) os temporale
+E) canalis caroticus
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: uyqu arteriyasi kanali, chakka suyagi piramidasida?
+A) foramen ovale
+B) canalis caroticus
+C) processus mastoideus
+D) meatus acusticus externus
+E) sella turcica
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yuz nervi kanali, chakka suyagi piramidasida?
+A) canalis opticus
+B) os temporale
+C) os sphenoidale
+D) canalis facialis
+E) processus mastoideus
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bigiz-so‘rg‘ichsimon teshik, yuz nervi kanalining chiqish joyi.
+A) processus pterygoideus
+B) processus mastoideus
+C) os sphenoidale
+D) foramen stylomastoideum
+E) fossa hypophysialis
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yuqori ko‘z kosasi yorig‘i, katta va kichik qanotlar orasida.
+A) processus pterygoideus
+B) fissura orbitalis superior
+C) canalis caroticus
+D) canalis opticus
+E) sella turcica
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: oval teshik, katta qanotda.
+A) canalis opticus
+B) processus pterygoideus
+C) sella turcica
+D) canalis facialis
+E) foramen ovale
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: chakka suyagi, kalla asosi va yon devorining juft suyagi.
+A) processus mastoideus
+B) fossa hypophysialis
+C) os temporale
+D) canalis opticus
+E) canalis caroticus
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: so‘rg‘ichsimon o‘simta, chakka suyagida.
+A) processus mastoideus
+B) processus pterygoideus
+C) meatus acusticus externus
+D) canalis caroticus
+E) fissura orbitalis superior
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bigizsimon o‘simta, chakka suyagida.
+A) os temporale
+B) os sphenoidale
+C) fissura orbitalis superior
+D) processus styloideus
+E) sella turcica
+javob: C
+
+Ko‘rsating: bigiz-so‘rg‘ichsimon teshik, yuz nervi kanalining chiqish joyi.
+A) canalis facialis
+B) canalis caroticus
+C) foramen stylomastoideum
+D) os temporale
+E) foramen ovale
+javob: B
+
+Ko‘rsating: ponasimon suyak, kalla asosida.
+A) sella turcica
+B) os sphenoidale
+C) canalis facialis
+D) fossa hypophysialis
+E) foramen rotundum
+javob: D
+
+Ko‘rsating: turk egari, ponasimon suyak tanasida.
+A) canalis caroticus
+B) foramen rotundum
+C) canalis facialis
+D) sella turcica
+E) processus mastoideus
+javob: D
+
+Ko‘rsating: gipofiz chuqurchasi, turk egari ichida.
+A) processus styloideus
+B) foramen rotundum
+C) sella turcica
+D) fossa hypophysialis
+E) processus pterygoideus
+javob: C
+
+Ko‘rsating: qanotsimon o‘simta, ponasimon suyakda.
+A) os sphenoidale
+B) processus mastoideus
+C) processus pterygoideus
+D) fissura orbitalis superior
+E) processus styloideus
+javob: C
+
+Sinus maxillarisni saqlaydi — bu:
+A) sinus maxillaris
+B) corpus mandibulae
+C) corpus maxillae
+D) processus alveolaris maxillae
+E) foramen infraorbitale
+javob: B
+
+Tish alveolalariga ega — bu:
+A) corpus maxillae
+B) processus alveolaris maxillae
+C) foramen mentale
+D) corpus mandibulae
+E) sinus maxillaris
+javob: C
+
+Tuzilmani ko‘rsating: yuqori jag‘ bo‘shlig‘i.
+A) foramen mentale
+B) ramus mandibulae
+C) sinus maxillaris
+D) maxilla
+E) corpus maxillae
+javob: D
+
+Yuz skeletining toq va harakatchan suyagi — bu:
+A) corpus maxillae
+B) processus palatinus maxillae
+C) processus alveolaris maxillae
+D) mandibula
+E) maxilla
+javob: C
+
+Tuzilmani ko‘rsating: pastki jag‘ tanasi.
+A) maxilla
+B) processus alveolaris maxillae
+C) corpus mandibulae
+D) foramen mandibulae
+E) ramus mandibulae
+javob: D
+
+Tuzilmani ko‘rsating: pastki jag‘ shoxi.
+A) processus palatinus maxillae
+B) maxilla
+C) corpus mandibulae
+D) ramus mandibulae
+E) foramen mentale
+javob: A
+
+Pastki jag‘ shoxidagi toj o‘simta — bu:
+A) processus coronoideus
+B) mandibula
+C) corpus mandibulae
+D) foramen mentale
+E) foramen infraorbitale
+javob: A
+
+Mandibula tanasining tashqi yuzasidagi teshik — bu:
+A) foramen mentale
+B) canalis mandibulae
+C) processus condylaris
+D) maxilla
+E) processus alveolaris maxillae
+javob: C
+
+Quyidagilardan qaysi biri yuqori jag‘ tarkibiga kiradi?
+A) canalis mandibulae
+B) processus coronoideus
+C) processus palatinus
+D) ramus mandibulae
+E) foramen mentale
+javob: B
+
+Quyidagilardan qaysi biri pastki jag‘ tarkibiga kiradi?
+A) processus palatinus
+B) ramus mandibulae
+C) os zygomaticum
+D) lamina horizontalis ossis palatini
+E) sinus maxillaris
+javob: D
+
+Quyidagilardan qaysi biri mandibula shoxi tarkibiga kiradi?
+A) corpus maxillae
+B) mandibula
+C) os zygomaticum
+D) processus condylaris
+E) maxilla
+javob: B
+
+Quyidagilardan qaysi biri suyakli qattiq tanglay tarkibiga kiradi?
+A) processus coronoideus
+B) sutura palatina mediana
+C) ramus mandibulae
+D) canalis mandibulae
+E) foramen mentale
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yuqori jag‘, yuz skeletining juft suyagi?
+A) sinus maxillaris
+B) corpus mandibulae
+C) maxilla
+D) os palatinum
+E) corpus maxillae
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yuqori jag‘ tanasi, sinus maxillarisni saqlaydi?
+A) os palatinum
+B) processus palatinus maxillae
+C) ramus mandibulae
+D) mandibula
+E) corpus maxillae
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: tanglay o‘simtasi, qattiq tanglayning oldingi 3/4 qismini hosil qiladi?
+A) foramen mandibulae
+B) maxilla
+C) foramen mentale
+D) sinus maxillaris
+E) processus palatinus maxillae
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: pastki jag‘, yuz skeletining toq va harakatchan suyagi?
+A) mandibula
+B) foramen infraorbitale
+C) canalis mandibulae
+D) processus alveolaris maxillae
+E) maxilla
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: pastki jag‘ shoxi?
+A) os palatinum
+B) processus condylaris
+C) processus palatinus maxillae
+D) ramus mandibulae
+E) os zygomaticum
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: bo‘g‘im o‘simtasi, pastki jag‘da?
+A) ramus mandibulae
+B) corpus maxillae
+C) processus coronoideus
+D) processus condylaris
+E) os zygomaticum
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: toj o‘simtasi, pastki jag‘da?
+A) processus condylaris
+B) processus coronoideus
+C) foramen mandibulae
+D) processus alveolaris maxillae
+E) sinus maxillaris
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: pastki jag‘ teshigi, shoxning medial yuzasida?
+A) corpus maxillae
+B) os palatinum
+C) foramen mandibulae
+D) ramus mandibulae
+E) processus coronoideus
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: iyak teshigi, mandibula tanasining tashqi yuzasida?
+A) processus condylaris
+B) os palatinum
+C) processus palatinus maxillae
+D) maxilla
+E) foramen mentale
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yuqori jag‘, yuz skeletining juft suyagi.
+A) processus palatinus maxillae
+B) processus alveolaris maxillae
+C) canalis mandibulae
+D) corpus maxillae
+E) maxilla
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yuqori jag‘ning alveolyar o‘simtasi, tish alveolalariga ega.
+A) processus alveolaris maxillae
+B) os palatinum
+C) ramus mandibulae
+D) processus palatinus maxillae
+E) canalis mandibulae
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: ko‘z osti teshigi, maxilla oldingi yuzasida.
+A) processus palatinus maxillae
+B) ramus mandibulae
+C) corpus maxillae
+D) foramen infraorbitale
+E) processus alveolaris maxillae
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yuqori jag‘ bo‘shlig‘i.
+A) os palatinum
+B) foramen infraorbitale
+C) foramen mandibulae
+D) sinus maxillaris
+E) canalis mandibulae
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: pastki jag‘ tanasi.
+A) processus alveolaris maxillae
+B) sinus maxillaris
+C) foramen infraorbitale
+D) corpus maxillae
+E) corpus mandibulae
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: pastki jag‘ shoxi.
+A) canalis mandibulae
+B) processus palatinus maxillae
+C) ramus mandibulae
+D) os zygomaticum
+E) processus coronoideus
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: pastki jag‘ teshigi, shoxning medial yuzasida.
+A) processus alveolaris maxillae
+B) foramen mandibulae
+C) foramen mentale
+D) processus palatinus maxillae
+E) os zygomaticum
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: pastki jag‘ kanali, uning tanasi ichida.
+A) processus coronoideus
+B) corpus mandibulae
+C) foramen mentale
+D) canalis mandibulae
+E) os zygomaticum
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: iyak teshigi, mandibula tanasining tashqi yuzasida.
+A) processus coronoideus
+B) foramen mentale
+C) processus alveolaris maxillae
+D) os palatinum
+E) mandibula
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yonoq suyagi, yonoq bo‘rtig‘ini hosil qiladi.
+A) os zygomaticum
+B) corpus mandibulae
+C) foramen infraorbitale
+D) foramen mentale
+E) ramus mandibulae
+javob: E
+
+Ko‘rsating: tanglay suyagi, qattiq tanglay hosil bo‘lishida qatnashadi.
+A) foramen infraorbitale
+B) os zygomaticum
+C) processus palatinus maxillae
+D) canalis mandibulae
+E) os palatinum
+javob: E
+
+Ko‘rsating: yuqori jag‘, yuz skeletining juft suyagi.
+A) canalis mandibulae
+B) processus alveolaris maxillae
+C) processus palatinus maxillae
+D) os palatinum
+E) maxilla
+javob: A
+
+Ko‘rsating: yuqori jag‘ tanasi, sinus maxillarisni saqlaydi.
+A) corpus maxillae
+B) processus palatinus maxillae
+C) foramen infraorbitale
+D) canalis mandibulae
+E) ramus mandibulae
+javob: D
+
+Ko‘rsating: pastki jag‘, yuz skeletining toq va harakatchan suyagi.
+A) os zygomaticum
+B) foramen mentale
+C) processus condylaris
+D) mandibula
+E) corpus mandibulae
+javob: A
+
+Ko‘rsating: pastki jag‘ tanasi.
+A) corpus mandibulae
+B) processus alveolaris maxillae
+C) canalis mandibulae
+D) processus coronoideus
+E) mandibula
+javob: E
+
+Ko‘rsating: bo‘g‘im o‘simtasi, pastki jag‘da.
+A) ramus mandibulae
+B) sinus maxillaris
+C) processus alveolaris maxillae
+D) corpus maxillae
+E) processus condylaris
+javob: C
+
+Chakka bo‘laklari va sella turcicani saqlaydi — bu:
+A) septum nasi osseum
+B) fossa pterygopalatina
+C) fossa cranii media
+D) canalis opticus
+E) cavitas nasi
+javob: C
+
+Miyacha va miya ustunini saqlaydi — bu:
+A) fissura orbitalis superior
+B) canalis opticus
+C) fossa cranii posterior
+D) fossa infratemporalis
+E) fossa temporalis
+javob: A
+
+Ko‘ruv a’zosi uchun suyak bo‘shliq — bu:
+A) orbita
+B) fossa pterygopalatina
+C) fissura orbitalis inferior
+D) fossa infratemporalis
+E) canalis pterygoideus
+javob: C
+
+Tuzilmani ko‘rsating: kalla bo‘shlig‘idan ko‘z kosasiga o‘tuvchi kanal.
+A) fossa cranii media
+B) fissura orbitalis inferior
+C) canalis opticus
+D) fossa infratemporalis
+E) fissura orbitalis superior
+javob: B
+
+Suyak to‘sig‘i bilan ikkiga bo‘linadi — bu:
+A) canalis opticus
+B) cavitas nasi
+C) orbita
+D) canalis pterygoideus
+E) foramen sphenopalatinum
+javob: A
+
+Lamina perpendicularis va vomerdan tuzilgan — bu:
+A) septum nasi osseum
+B) fossa cranii posterior
+C) fossa cranii media
+D) orbita
+E) fissura orbitalis superior
+javob: E
+
+Kalla asosidan pastda va mandibula shoxidan medialda — bu:
+A) fossa pterygopalatina
+B) septum nasi osseum
+C) foramen sphenopalatinum
+D) fissura orbitalis inferior
+E) fossa infratemporalis
+javob: E
+
+Tuzilmani ko‘rsating: fossa pterygopalatinani burun bo‘shlig‘i bilan tutashtiradi.
+A) fossa cranii media
+B) orbita
+C) canalis pterygoideus
+D) fossa temporalis
+E) foramen sphenopalatinum
+javob: C
+
+Tuzilmani ko‘rsating: fossa pterygopalatinaga ochiluvchi kanal.
+A) foramen sphenopalatinum
+B) fissura orbitalis inferior
+C) canalis pterygoideus
+D) fossa pterygopalatina
+E) fossa temporalis
+javob: B
+
+Quyidagilardan qaysi biri oldingi kalla chuqurchasi tarkibiga kiradi?
+A) fissura orbitalis superior
+B) lamina cribrosa
+C) canalis nervi hypoglossi
+D) fossa cranii media
+E) foramen spinosum
+javob: E
+
+Quyidagilardan qaysi biri o‘rta kalla chuqurchasi tarkibiga kiradi?
+A) lamina cribrosa
+B) foramen magnum
+C) crista galli
+D) septum nasi osseum
+E) foramen spinosum
+javob: A
+
+Quyidagilardan qaysi biri orqa kalla chuqurchasi tarkibiga kiradi?
+A) meatus acusticus internus
+B) canalis opticus
+C) lamina cribrosa
+D) fossa cranii media
+E) fissura orbitalis inferior
+javob: B
+
+Quyidagilardan qaysi biri qanot-tanglay chuqurchasi tarkibiga kiradi?
+A) cavitas nasi
+B) fissura orbitalis inferior
+C) fossa cranii media
+D) fossa temporalis
+E) foramen magnum
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: oldingi kalla chuqurchasi, peshona bo‘laklarini tutib turadi?
+A) septum nasi osseum
+B) fossa cranii anterior
+C) orbita
+D) canalis pterygoideus
+E) fissura orbitalis inferior
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: orqa kalla chuqurchasi, miyacha va miya ustunini saqlaydi?
+A) foramen sphenopalatinum
+B) fossa cranii posterior
+C) fossa infratemporalis
+D) fissura orbitalis superior
+E) fossa pterygopalatina
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ko‘z kosasi, ko‘ruv a’zosi uchun suyak bo‘shliq?
+A) cavitas nasi
+B) foramen sphenopalatinum
+C) orbita
+D) canalis opticus
+E) fossa cranii posterior
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: o‘rta kalla chuqurchasini ko‘z kosasi bilan tutashtiradi?
+A) orbita
+B) fissura orbitalis superior
+C) fossa cranii posterior
+D) cavitas nasi
+E) fossa cranii anterior
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: burun bo‘shlig‘i, suyak to‘sig‘i bilan ikkiga bo‘linadi?
+A) canalis opticus
+B) fossa cranii media
+C) septum nasi osseum
+D) cavitas nasi
+E) orbita
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: chakka osti chuqurchasi, kalla asosidan pastda va mandibula shoxidan medialda?
+A) fossa infratemporalis
+B) foramen sphenopalatinum
+C) fossa temporalis
+D) fossa cranii media
+E) fossa cranii posterior
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: qanot-tanglay chuqurchasi, maxilla va processus pterygoideus orasida?
+A) canalis pterygoideus
+B) fissura orbitalis inferior
+C) fossa pterygopalatina
+D) orbita
+E) fossa cranii media
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: ko‘z kosasi, ko‘ruv a’zosi uchun suyak bo‘shliq.
+A) fissura orbitalis inferior
+B) fossa cranii posterior
+C) fossa pterygopalatina
+D) fissura orbitalis superior
+E) orbita
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: kalla bo‘shlig‘idan ko‘z kosasiga o‘tuvchi kanal.
+A) canalis pterygoideus
+B) cavitas nasi
+C) fossa pterygopalatina
+D) canalis opticus
+E) fossa infratemporalis
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: o‘rta kalla chuqurchasini ko‘z kosasi bilan tutashtiradi.
+A) foramen sphenopalatinum
+B) fissura orbitalis superior
+C) canalis pterygoideus
+D) fossa cranii media
+E) septum nasi osseum
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: burun bo‘shlig‘i, suyak to‘sig‘i bilan ikkiga bo‘linadi.
+A) fossa infratemporalis
+B) foramen sphenopalatinum
+C) canalis opticus
+D) cavitas nasi
+E) orbita
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: chakka chuqurchasi, kallaning lateral yuzasida.
+A) canalis opticus
+B) fossa pterygopalatina
+C) fossa temporalis
+D) fossa cranii anterior
+E) canalis pterygoideus
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: fossa pterygopalatinani burun bo‘shlig‘i bilan tutashtiradi.
+A) canalis pterygoideus
+B) fissura orbitalis superior
+C) fossa pterygopalatina
+D) foramen sphenopalatinum
+E) fossa temporalis
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: ko‘z kosasini qanot-tanglay va chakka osti chuqurchalari bilan tutashtiradi.
+A) fossa pterygopalatina
+B) septum nasi osseum
+C) cavitas nasi
+D) canalis opticus
+E) fissura orbitalis inferior
+javob: B
+
+Ko‘rsating: fossa pterygopalatinaga ochiluvchi kanal.
+A) fossa infratemporalis
+B) canalis pterygoideus
+C) orbita
+D) septum nasi osseum
+E) canalis opticus
+javob: B
+
+Ko‘rsating: oldingi kalla chuqurchasi, peshona bo‘laklarini tutib turadi.
+A) cavitas nasi
+B) fossa cranii anterior
+C) foramen sphenopalatinum
+D) fissura orbitalis inferior
+E) fossa infratemporalis
+javob: A
+
+Ko‘rsating: ko‘z kosasi, ko‘ruv a’zosi uchun suyak bo‘shliq.
+A) orbita
+B) foramen sphenopalatinum
+C) canalis pterygoideus
+D) canalis opticus
+E) fossa temporalis
+javob: C
+
+Ko‘rsating: o‘rta kalla chuqurchasini ko‘z kosasi bilan tutashtiradi.
+A) foramen sphenopalatinum
+B) fossa cranii media
+C) fissura orbitalis superior
+D) fossa cranii posterior
+E) orbita
+javob: A
+
+Ko‘rsating: burun bo‘shlig‘i, suyak to‘sig‘i bilan ikkiga bo‘linadi.
+A) cavitas nasi
+B) fissura orbitalis inferior
+C) fossa infratemporalis
+D) fossa cranii anterior
+E) foramen sphenopalatinum
+javob: E
+
+Ko‘rsating: burunning suyak to‘sig‘i, lamina perpendicularis va vomerdan tuzilgan.
+A) orbita
+B) fissura orbitalis superior
+C) fossa cranii posterior
+D) canalis opticus
+E) septum nasi osseum
+javob: C
+
+Ko‘rsating: chakka osti chuqurchasi, kalla asosidan pastda va mandibula shoxidan medialda.
+A) septum nasi osseum
+B) fissura orbitalis inferior
+C) fossa infratemporalis
+D) orbita
+E) fossa cranii anterior
+javob: D
+
+Ko‘rsating: qanot-tanglay chuqurchasi, maxilla va processus pterygoideus orasida.
+A) fossa cranii posterior
+B) fossa infratemporalis
+C) foramen sphenopalatinum
+D) fossa pterygopalatina
+E) septum nasi osseum
+javob: E
+
+Ko‘rsating: fossa pterygopalatinani burun bo‘shlig‘i bilan tutashtiradi.
+A) fossa pterygopalatina
+B) fossa cranii posterior
+C) cavitas nasi
+D) canalis opticus
+E) foramen sphenopalatinum
+javob: A
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: fossa pterygopalatinaga ochiluvchi kanal.
+A) canalis pterygoideus
+B) cavitas nasi
+C) fissura orbitalis inferior
+D) fossa infratemporalis
+E) septum nasi osseum
+javob: A
+
+Tuzilmani ko‘rsating: suyaklarning biriktiruvchi to‘qima orqali uzluksiz birikishi.
+A) syndesmosis
+B) ligamentum laterale
+C) articulatio synovialis
+D) symphysis
+E) tuberculum articulare
+javob: B
+
+Tuzilmani ko‘rsating: suyaklarning tog‘ay to‘qimasi orqali birikishi.
+A) articulatio temporomandibularis
+B) synchondrosis
+C) anulus fibrosus
+D) ligamentum laterale
+E) discus articularis TMJ
+javob: C
+
+Fibroz-tog‘ay qatlamli yarim bo‘g‘im — bu:
+A) discus articularis TMJ
+B) tuberculum articulare
+C) symphysis
+D) caput mandibulae
+E) nucleus pulposus
+javob: B
+
+Tuzilmani ko‘rsating: bo‘g‘im bo‘shlig‘iga ega uzlukli birikma.
+A) tuberculum articulare
+B) articulatio synovialis
+C) caput mandibulae
+D) articulatio atlantooccipitalis
+E) nucleus pulposus
+javob: B
+
+Tuzilmani ko‘rsating: umurtqalararo diskning liqildoq yadrosi.
+A) articulatio temporomandibularis
+B) nucleus pulposus
+C) discus articularis TMJ
+D) syndesmosis
+E) symphysis
+javob: D
+
+Condyli occipitales va atlas orasida — bu:
+A) synchondrosis
+B) ligamentum laterale
+C) discus intervertebralis
+D) articulatio atlantooccipitalis
+E) articulatio synovialis
+javob: E
+
+Tuzilmani ko‘rsating: chakka-pastki jag‘ bo‘g‘imi.
+A) caput mandibulae
+B) tuberculum articulare
+C) articulatio synovialis
+D) synchondrosis
+E) articulatio temporomandibularis
+javob: B
+
+TMJ bo‘shlig‘ini ikki qavatga ajratadi — bu:
+A) nucleus pulposus
+B) discus articularis TMJ
+C) anulus fibrosus
+D) fossa mandibularis
+E) caput mandibulae
+javob: A
+
+Tuzilmani ko‘rsating: TMJning lateral boylami.
+A) ligamentum laterale
+B) symphysis
+C) articulatio synovialis
+D) articulatio temporomandibularis
+E) tuberculum articulare
+javob: D
+
+Quyidagilardan qaysi biri umurtqalararo disk tarkibiga kiradi?
+A) ligamenta flava
+B) articulatio temporomandibularis
+C) fossa mandibularis
+D) lamellae fibrocartilagineae
+E) articulatio atlantoaxialis mediana
+javob: D
+
+Quyidagilardan qaysi biri chakka-pastki jag‘ bo‘g‘imi tarkibiga kiradi?
+A) ligamentum longitudinale anterius
+B) symphysis
+C) ligamenta flava
+D) caput mandibulae
+E) lamellae fibrocartilagineae
+javob: E
+
+Quyidagilardan qaysi biri umurtqa pog‘onasi bo‘g‘imlari tarkibiga kiradi?
+A) articulatio synovialis
+B) anulus fibrosus
+C) fossa mandibularis
+D) synchondrosis
+E) articulatio atlantoaxialis mediana
+javob: E
+
+Quyidagilardan qaysi biri umurtqa boylamlari tarkibiga kiradi?
+A) articulatio temporomandibularis
+B) articulationes zygapophysiales
+C) discus articularis TMJ
+D) nucleus pulposus
+E) ligamentum longitudinale anterius
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: suyaklarning biriktiruvchi to‘qima orqali uzluksiz birikishi?
+A) nucleus pulposus
+B) discus articularis TMJ
+C) articulatio temporomandibularis
+D) syndesmosis
+E) discus intervertebralis
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yarim bo‘g‘im, fibroz-tog‘ay qatlam bilan?
+A) tuberculum articulare
+B) syndesmosis
+C) articulatio temporomandibularis
+D) discus articularis TMJ
+E) symphysis
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: umurtqalararo disk, umurtqa tanalari orasida?
+A) articulatio synovialis
+B) articulatio atlantooccipitalis
+C) discus intervertebralis
+D) nucleus pulposus
+E) fossa mandibularis
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: atlas-ensa bo‘g‘imi, condyli occipitales va atlas orasida?
+A) symphysis
+B) anulus fibrosus
+C) syndesmosis
+D) tuberculum articulare
+E) articulatio atlantooccipitalis
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: chakka-pastki jag‘ bo‘g‘imi?
+A) articulatio temporomandibularis
+B) articulatio atlantooccipitalis
+C) syndesmosis
+D) discus intervertebralis
+E) ligamentum laterale
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: pastki jag‘ boshi, TMJ bo‘g‘im yuzasi?
+A) discus intervertebralis
+B) caput mandibulae
+C) articulatio atlantooccipitalis
+D) symphysis
+E) discus articularis TMJ
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: pastki jag‘ chuqurchasi, chakka suyagida?
+A) tuberculum articulare
+B) discus intervertebralis
+C) synchondrosis
+D) caput mandibulae
+E) fossa mandibularis
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: bo‘g‘im bo‘rtig‘i, chakka suyagida?
+A) discus intervertebralis
+B) tuberculum articulare
+C) ligamentum laterale
+D) discus articularis TMJ
+E) caput mandibulae
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: TMJning lateral boylami.
+A) articulatio synovialis
+B) ligamentum laterale
+C) nucleus pulposus
+D) synchondrosis
+E) discus intervertebralis
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: suyaklarning biriktiruvchi to‘qima orqali uzluksiz birikishi.
+A) syndesmosis
+B) articulatio temporomandibularis
+C) articulatio atlantooccipitalis
+D) tuberculum articulare
+E) fossa mandibularis
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: suyaklarning tog‘ay to‘qimasi orqali birikishi.
+A) symphysis
+B) fossa mandibularis
+C) discus articularis TMJ
+D) synchondrosis
+E) articulatio temporomandibularis
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bo‘g‘im bo‘shlig‘iga ega uzlukli birikma.
+A) tuberculum articulare
+B) articulatio synovialis
+C) articulatio atlantooccipitalis
+D) synchondrosis
+E) caput mandibulae
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: umurtqalararo diskning liqildoq yadrosi.
+A) discus intervertebralis
+B) nucleus pulposus
+C) articulatio atlantooccipitalis
+D) discus articularis TMJ
+E) articulatio temporomandibularis
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: atlas-ensa bo‘g‘imi, condyli occipitales va atlas orasida.
+A) tuberculum articulare
+B) discus intervertebralis
+C) articulatio atlantooccipitalis
+D) articulatio synovialis
+E) caput mandibulae
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bo‘g‘im bo‘rtig‘i, chakka suyagida.
+A) articulatio atlantooccipitalis
+B) articulatio temporomandibularis
+C) synchondrosis
+D) anulus fibrosus
+E) tuberculum articulare
+javob: C
+
+Ko‘rsating: suyaklarning biriktiruvchi to‘qima orqali uzluksiz birikishi.
+A) articulatio synovialis
+B) discus articularis TMJ
+C) syndesmosis
+D) caput mandibulae
+E) discus intervertebralis
+javob: E
+
+Ko‘rsating: suyaklarning tog‘ay to‘qimasi orqali birikishi.
+A) ligamentum laterale
+B) discus intervertebralis
+C) nucleus pulposus
+D) caput mandibulae
+E) synchondrosis
+javob: A
+
+Ko‘rsating: yarim bo‘g‘im, fibroz-tog‘ay qatlam bilan.
+A) symphysis
+B) synchondrosis
+C) discus intervertebralis
+D) fossa mandibularis
+E) ligamentum laterale
+javob: C
+
+Ko‘rsating: bo‘g‘im bo‘shlig‘iga ega uzlukli birikma.
+A) synchondrosis
+B) discus articularis TMJ
+C) articulatio synovialis
+D) tuberculum articulare
+E) anulus fibrosus
+javob: E
+
+Ko‘rsating: umurtqalararo diskning fibroz halqasi.
+A) articulatio temporomandibularis
+B) symphysis
+C) articulatio atlantooccipitalis
+D) ligamentum laterale
+E) anulus fibrosus
+javob: C
+
+Ko‘rsating: umurtqalararo diskning liqildoq yadrosi.
+A) discus articularis TMJ
+B) discus intervertebralis
+C) nucleus pulposus
+D) articulatio synovialis
+E) syndesmosis
+javob: B
+
+Ko‘rsating: chakka-pastki jag‘ bo‘g‘imi.
+A) tuberculum articulare
+B) articulatio temporomandibularis
+C) syndesmosis
+D) discus articularis TMJ
+E) ligamentum laterale
+javob: B
+
+Ko‘rsating: pastki jag‘ boshi, TMJ bo‘g‘im yuzasi.
+A) ligamentum laterale
+B) caput mandibulae
+C) articulatio temporomandibularis
+D) articulatio synovialis
+E) anulus fibrosus
+javob: B
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: suyaklarning tog‘ay to‘qimasi orqali birikishi.
+A) anulus fibrosus
+B) synchondrosis
+C) articulatio synovialis
+D) caput mandibulae
+E) symphysis
+javob: D
+
+Cavitas glenoidalisni chuqurlashtiradi — bu:
+A) articulatio humeri
+B) ligamentum cruciatum anterius
+C) ligamentum deltoideum
+D) labrum glenoidale
+E) ligamentum cruciatum posterius
+javob: A
+
+Uchta birikmadan iborat murakkab bo‘g‘im — bu:
+A) articulatio cubiti
+B) ligamentum deltoideum
+C) articulatio talocruralis
+D) articulatio radioulnaris proximalis
+E) meniscus medialis
+javob: A
+
+Tuzilmani ko‘rsating: bilak-kaft usti bo‘g‘imi.
+A) articulatio radiocarpea
+B) ligamentum cruciatum anterius
+C) articulatio cubiti
+D) ligamentum deltoideum
+E) labrum acetabulare
+javob: D
+
+Caput femoris va acetabulum orasida — bu:
+A) ligamentum deltoideum
+B) articulatio talocruralis
+C) labrum acetabulare
+D) articulatio coxae
+E) ligamentum capitis femoris
+javob: A
+
+Acetabulumni chuqurlashtiradi — bu:
+A) labrum acetabulare
+B) ligamentum cruciatum posterius
+C) articulatio talocruralis
+D) articulatio genus
+E) ligamentum capitis femoris
+javob: E
+
+Tuzilmani ko‘rsating: son suyagi boshi boylami.
+A) ligamentum deltoideum
+B) labrum glenoidale
+C) ligamentum cruciatum anterius
+D) ligamentum cruciatum posterius
+E) ligamentum capitis femoris
+javob: D
+
+Tuzilmani ko‘rsating: tizza bo‘g‘imining medial meniski.
+A) ligamentum cruciatum posterius
+B) articulatio talocruralis
+C) ligamentum cruciatum anterius
+D) meniscus medialis
+E) ligamentum capitis femoris
+javob: A
+
+Tuzilmani ko‘rsating: tizzaning oldingi xochsimon boylami.
+A) ligamentum cruciatum anterius
+B) labrum glenoidale
+C) ligamentum capitis femoris
+D) articulatio talocruralis
+E) articulatio cubiti
+javob: D
+
+Tuzilmani ko‘rsating: boldir-oyoq panjasi bo‘g‘imining medial deltasimon boylami.
+A) ligamentum cruciatum posterius
+B) articulatio coxae
+C) ligamentum capitis femoris
+D) ligamentum deltoideum
+E) ligamentum cruciatum anterius
+javob: E
+
+Quyidagilardan qaysi biri yelka bo‘g‘imi tarkibiga kiradi?
+A) articulatio humeroulnaris
+B) labrum acetabulare
+C) caput femoris
+D) meniscus lateralis
+E) cavitas glenoidalis
+javob: C
+
+Quyidagilardan qaysi biri tirsak bo‘g‘imi tarkibiga kiradi?
+A) ligamentum deltoideum
+B) articulatio coxae
+C) articulatio humeroradialis
+D) ligamentum cruciatum anterius
+E) caput femoris
+javob: A
+
+Quyidagilardan qaysi biri chanoq-son bo‘g‘imi tarkibiga kiradi?
+A) caput femoris
+B) meniscus lateralis
+C) articulatio talocruralis
+D) cavitas glenoidalis
+E) articulatio humeroulnaris
+javob: D
+
+Quyidagilardan qaysi biri tizza bo‘g‘imi tarkibiga kiradi?
+A) caput humeri
+B) articulatio humeroradialis
+C) labrum glenoidale
+D) meniscus medialis
+E) acetabulum
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: bo‘g‘im labi, cavitas glenoidalisni chuqurlashtiradi?
+A) articulatio talocruralis
+B) labrum acetabulare
+C) ligamentum capitis femoris
+D) labrum glenoidale
+E) articulatio radioulnaris proximalis
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: tirsak bo‘g‘imi, uchta birikmadan iborat murakkab bo‘g‘im?
+A) ligamentum capitis femoris
+B) articulatio talocruralis
+C) articulatio cubiti
+D) ligamentum cruciatum anterius
+E) articulatio humeri
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: proksimal bilak-tirsak bo‘g‘imi?
+A) articulatio radioulnaris proximalis
+B) articulatio talocruralis
+C) articulatio humeri
+D) articulatio genus
+E) ligamentum cruciatum anterius
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: chanoq-son bo‘g‘imi, caput femoris va acetabulum orasida?
+A) articulatio genus
+B) articulatio cubiti
+C) ligamentum cruciatum posterius
+D) meniscus medialis
+E) articulatio coxae
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: quymich kosasi labi, acetabulumni chuqurlashtiradi?
+A) articulatio talocruralis
+B) articulatio cubiti
+C) articulatio radiocarpea
+D) articulatio humeri
+E) labrum acetabulare
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: son suyagi boshi boylami?
+A) ligamentum cruciatum anterius
+B) ligamentum capitis femoris
+C) articulatio humeri
+D) articulatio genus
+E) articulatio cubiti
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: tizza bo‘g‘imi, femur, tibia va patella orasida?
+A) ligamentum cruciatum anterius
+B) articulatio genus
+C) ligamentum capitis femoris
+D) articulatio cubiti
+E) ligamentum cruciatum posterius
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: tizzaning oldingi xochsimon boylami?
+A) labrum glenoidale
+B) labrum acetabulare
+C) ligamentum cruciatum anterius
+D) articulatio cubiti
+E) articulatio humeri
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: boldir-oyoq panjasi bo‘g‘imi, tibia, fibula va talus orasida?
+A) articulatio cubiti
+B) ligamentum capitis femoris
+C) labrum acetabulare
+D) articulatio talocruralis
+E) articulatio radioulnaris proximalis
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yelka bo‘g‘imi, caput humeri va cavitas glenoidalis orasida.
+A) articulatio radioulnaris proximalis
+B) articulatio humeri
+C) meniscus medialis
+D) articulatio genus
+E) articulatio radiocarpea
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: tirsak bo‘g‘imi, uchta birikmadan iborat murakkab bo‘g‘im.
+A) articulatio talocruralis
+B) articulatio radiocarpea
+C) labrum acetabulare
+D) articulatio cubiti
+E) meniscus medialis
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: son suyagi boshi boylami.
+A) articulatio talocruralis
+B) ligamentum capitis femoris
+C) ligamentum cruciatum anterius
+D) articulatio humeri
+E) articulatio radioulnaris proximalis
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: tizza bo‘g‘imi, femur, tibia va patella orasida.
+A) articulatio radiocarpea
+B) articulatio coxae
+C) articulatio cubiti
+D) ligamentum deltoideum
+E) articulatio genus
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: tizzaning oldingi xochsimon boylami.
+A) articulatio coxae
+B) articulatio cubiti
+C) ligamentum cruciatum anterius
+D) articulatio radioulnaris proximalis
+E) articulatio radiocarpea
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: tizzaning orqa xochsimon boylami.
+A) ligamentum cruciatum posterius
+B) articulatio humeri
+C) articulatio radioulnaris proximalis
+D) ligamentum capitis femoris
+E) meniscus medialis
+javob: A
+
+Ko‘rsating: boldir-oyoq panjasi bo‘g‘imining medial deltasimon boylami.
+A) ligamentum deltoideum
+B) labrum glenoidale
+C) meniscus medialis
+D) articulatio talocruralis
+E) articulatio genus
+javob: A
+
+Ko‘rsating: bo‘g‘im labi, cavitas glenoidalisni chuqurlashtiradi.
+A) labrum glenoidale
+B) articulatio talocruralis
+C) ligamentum capitis femoris
+D) articulatio humeri
+E) articulatio coxae
+javob: D
+
+Ko‘rsating: tirsak bo‘g‘imi, uchta birikmadan iborat murakkab bo‘g‘im.
+A) ligamentum capitis femoris
+B) articulatio talocruralis
+C) articulatio radiocarpea
+D) articulatio cubiti
+E) articulatio coxae
+javob: D
+
+Ko‘rsating: proksimal bilak-tirsak bo‘g‘imi.
+A) labrum acetabulare
+B) meniscus medialis
+C) articulatio humeri
+D) articulatio radioulnaris proximalis
+E) ligamentum cruciatum posterius
+javob: E
+
+Ko‘rsating: bilak-kaft usti bo‘g‘imi.
+A) articulatio humeri
+B) labrum acetabulare
+C) articulatio cubiti
+D) ligamentum deltoideum
+E) articulatio radiocarpea
+javob: E
+
+Ko‘rsating: quymich kosasi labi, acetabulumni chuqurlashtiradi.
+A) articulatio humeri
+B) ligamentum cruciatum posterius
+C) articulatio cubiti
+D) ligamentum cruciatum anterius
+E) labrum acetabulare
+javob: D
+
+Ko‘rsating: tizzaning oldingi xochsimon boylami.
+A) meniscus medialis
+B) articulatio talocruralis
+C) labrum acetabulare
+D) ligamentum cruciatum anterius
+E) articulatio coxae
+javob: E
+
+Ko‘rsating: boldir-oyoq panjasi bo‘g‘imi, tibia, fibula va talus orasida.
+A) ligamentum cruciatum posterius
+B) articulatio genus
+C) articulatio cubiti
+D) articulatio radioulnaris proximalis
+E) articulatio talocruralis
+javob: C
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: boldir-oyoq panjasi bo‘g‘imining medial deltasimon boylami.
+A) labrum glenoidale
+B) articulatio coxae
+C) ligamentum deltoideum
+D) ligamentum capitis femoris
+E) articulatio humeri
+javob: A
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: yelka bo‘g‘imi, caput humeri va cavitas glenoidalis orasida.
+A) articulatio humeri
+B) ligamentum cruciatum anterius
+C) articulatio cubiti
+D) articulatio coxae
+E) ligamentum capitis femoris
+javob: A
+
+Kurakni harakatlantiradi — bu:
+A) m. trapezius
+B) m. serratus posterior inferior
+C) m. serratus posterior superior
+D) m. longissimus
+E) m. iliocostalis
+javob: E
+
+Kurakni umurtqa pog‘onasiga yaqinlashtiradi — bu:
+A) mm. rotatores
+B) m. latissimus dorsi
+C) m. spinalis
+D) m. longissimus
+E) m. rhomboideus major
+javob: B
+
+Tuzilmani ko‘rsating: kichik rombsimon mushak.
+A) mm. rotatores
+B) m. rhomboideus minor
+C) m. levator scapulae
+D) m. serratus posterior superior
+E) mm. multifidi
+javob: A
+
+Tuzilmani ko‘rsating: yuqori orqa tishsimon mushak.
+A) m. serratus posterior superior
+B) m. rhomboideus minor
+C) m. trapezius
+D) m. longissimus
+E) m. iliocostalis
+javob: C
+
+Tuzilmani ko‘rsating: pastki orqa tishsimon mushak.
+A) m. trapezius
+B) m. latissimus dorsi
+C) m. serratus posterior inferior
+D) mm. rotatores
+E) m. levator scapulae
+javob: A
+
+Tuzilmani ko‘rsating: umurtqa pog‘onasini tiklovchi mushak.
+A) m. erector spinae
+B) m. serratus posterior superior
+C) m. iliocostalis
+D) mm. multifidi
+E) m. trapezius
+javob: D
+
+Tuzilmani ko‘rsating: m. erector spinaening o‘rta qismi.
+A) m. rhomboideus minor
+B) m. levator scapulae
+C) m. trapezius
+D) m. longissimus
+E) m. spinalis
+javob: E
+
+Tuzilmani ko‘rsating: m. erector spinaening medial qismi.
+A) mm. multifidi
+B) m. erector spinae
+C) m. rhomboideus major
+D) mm. rotatores
+E) m. spinalis
+javob: A
+
+Orqaning chuqur guruhi — bu:
+A) mm. multifidi
+B) m. latissimus dorsi
+C) m. levator scapulae
+D) m. trapezius
+E) m. rhomboideus major
+javob: C
+
+Quyidagilardan qaysi biri orqaning yuza mushaklari tarkibiga kiradi?
+A) mm. rotatores
+B) m. spinalis
+C) m. latissimus dorsi
+D) mm. multifidi
+E) m. longissimus
+javob: B
+
+Quyidagilardan qaysi biri m. erector spinae tarkibiga kiradi?
+A) m. trapezius
+B) m. spinalis
+C) mm. rotatores
+D) m. semispinalis
+E) m. levator scapulae
+javob: A
+
+Quyidagilardan qaysi biri ko‘ndalang-qirrali guruh tarkibiga kiradi?
+A) m. semispinalis
+B) m. iliocostalis
+C) m. latissimus dorsi
+D) m. spinalis
+E) m. serratus posterior superior
+javob: D
+
+Quyidagilardan qaysi biri kurakka ta’sir qiluvchi mushaklar tarkibiga kiradi?
+A) mm. rotatores
+B) m. longissimus
+C) m. serratus posterior superior
+D) m. trapezius
+E) m. iliocostalis
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: orqaning eng keng mushagi, yelkani yozadi, yaqinlashtiradi va pronatsiya qiladi?
+A) m. erector spinae
+B) m. spinalis
+C) m. longissimus
+D) m. latissimus dorsi
+E) mm. multifidi
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: kurakni ko‘taruvchi mushak?
+A) m. trapezius
+B) mm. multifidi
+C) m. iliocostalis
+D) m. levator scapulae
+E) mm. rotatores
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: katta rombsimon mushak, kurakni umurtqa pog‘onasiga yaqinlashtiradi?
+A) m. serratus posterior inferior
+B) m. iliocostalis
+C) m. latissimus dorsi
+D) m. spinalis
+E) m. rhomboideus major
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: m. erector spinaening lateral qismi?
+A) m. iliocostalis
+B) m. latissimus dorsi
+C) mm. rotatores
+D) m. longissimus
+E) m. rhomboideus major
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: m. erector spinaening o‘rta qismi?
+A) m. serratus posterior superior
+B) m. rhomboideus minor
+C) m. longissimus
+D) m. spinalis
+E) m. trapezius
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: m. erector spinaening medial qismi?
+A) m. erector spinae
+B) m. levator scapulae
+C) mm. rotatores
+D) m. spinalis
+E) mm. multifidi
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ko‘p bo‘lakli mushaklar, orqaning chuqur guruhi?
+A) m. longissimus
+B) mm. multifidi
+C) m. spinalis
+D) m. serratus posterior superior
+E) m. rhomboideus major
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: aylantiruvchi mushaklar, chuqur guruh.
+A) mm. rotatores
+B) m. trapezius
+C) mm. multifidi
+D) m. iliocostalis
+E) m. spinalis
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: orqaning eng keng mushagi, yelkani yozadi, yaqinlashtiradi va pronatsiya qiladi.
+A) m. levator scapulae
+B) mm. rotatores
+C) m. latissimus dorsi
+D) m. iliocostalis
+E) m. spinalis
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: kichik rombsimon mushak.
+A) m. serratus posterior superior
+B) m. longissimus
+C) m. levator scapulae
+D) m. rhomboideus minor
+E) m. spinalis
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: umurtqa pog‘onasini tiklovchi mushak.
+A) m. erector spinae
+B) mm. rotatores
+C) m. spinalis
+D) mm. multifidi
+E) m. trapezius
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: m. erector spinaening lateral qismi.
+A) m. iliocostalis
+B) mm. rotatores
+C) m. trapezius
+D) mm. multifidi
+E) m. rhomboideus minor
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: m. erector spinaening o‘rta qismi.
+A) m. serratus posterior inferior
+B) m. levator scapulae
+C) m. longissimus
+D) m. iliocostalis
+E) m. erector spinae
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: ko‘p bo‘lakli mushaklar, orqaning chuqur guruhi.
+A) m. iliocostalis
+B) m. levator scapulae
+C) m. serratus posterior inferior
+D) mm. multifidi
+E) m. latissimus dorsi
+javob: C
+
+Ko‘rsating: aylantiruvchi mushaklar, chuqur guruh.
+A) mm. multifidi
+B) m. serratus posterior inferior
+C) mm. rotatores
+D) m. levator scapulae
+E) m. serratus posterior superior
+javob: C
+
+Ko‘rsating: orqaning yuza mushagi, kurakni harakatlantiradi.
+A) mm. multifidi
+B) m. latissimus dorsi
+C) m. trapezius
+D) m. serratus posterior superior
+E) m. erector spinae
+javob: E
+
+Ko‘rsating: orqaning eng keng mushagi, yelkani yozadi, yaqinlashtiradi va pronatsiya qiladi.
+A) m. spinalis
+B) mm. rotatores
+C) m. iliocostalis
+D) m. erector spinae
+E) m. latissimus dorsi
+javob: D
+
+Ko‘rsating: katta rombsimon mushak, kurakni umurtqa pog‘onasiga yaqinlashtiradi.
+A) m. iliocostalis
+B) m. serratus posterior superior
+C) m. erector spinae
+D) m. rhomboideus major
+E) m. rhomboideus minor
+javob: B
+
+Ko‘rsating: pastki orqa tishsimon mushak.
+A) m. erector spinae
+B) m. serratus posterior inferior
+C) mm. multifidi
+D) m. levator scapulae
+E) m. serratus posterior superior
+javob: B
+
+Ko‘rsating: umurtqa pog‘onasini tiklovchi mushak.
+A) mm. multifidi
+B) m. erector spinae
+C) m. rhomboideus major
+D) m. iliocostalis
+E) m. serratus posterior superior
+javob: D
+
+Ko‘rsating: ko‘p bo‘lakli mushaklar, orqaning chuqur guruhi.
+A) m. spinalis
+B) m. trapezius
+C) m. iliocostalis
+D) mm. multifidi
+E) m. serratus posterior inferior
+javob: C
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: aylantiruvchi mushaklar, chuqur guruh.
+A) m. erector spinae
+B) m. spinalis
+C) mm. rotatores
+D) m. rhomboideus major
+E) m. serratus posterior superior
+javob: D
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: orqaning yuza mushagi, kurakni harakatlantiradi.
+A) mm. rotatores
+B) m. serratus posterior superior
+C) m. longissimus
+D) m. trapezius
+E) m. iliocostalis
+javob: E
+
+Quyidagi belgi bilan to‘g‘ri mos keladigan anatomik tuzilmani ko‘rsating: yuqori orqa tishsimon mushak.
+A) m. rhomboideus minor
+B) m. longissimus
+C) m. levator scapulae
+D) m. rhomboideus major
+E) m. serratus posterior superior
+javob: C
+
+Yelkani yaqinlashtiradi va medial aylantiradi — bu:
+A) anulus inguinalis superficialis
+B) diaphragma
+C) m. pectoralis major
+D) m. pectoralis minor
+E) m. rectus abdominis
+javob: E
+
+Kurakni oldinga va pastga tortadi — bu:
+A) m. pectoralis major
+B) foramen venae cavae
+C) diaphragma
+D) mm. intercostales externi
+E) m. pectoralis minor
+javob: B
+
+Tuzilmani ko‘rsating: ichki qovurg‘alararo mushaklar.
+A) m. obliquus externus abdominis
+B) mm. intercostales interni
+C) diaphragma
+D) hiatus oesophageus
+E) m. serratus anterior
+javob: A
+
+Asosiy nafas mushagi — bu:
+A) diaphragma
+B) mm. intercostales interni
+C) anulus inguinalis profundus
+D) canalis inguinalis
+E) mm. intercostales externi
+javob: D
+
+Tuzilmani ko‘rsating: diafragmaning pay markazi.
+A) hiatus oesophageus
+B) m. obliquus internus abdominis
+C) diaphragma
+D) centrum tendineum
+E) mm. intercostales interni
+javob: D
+
+Diafragmaning T12 darajasidagi teshigi — bu:
+A) m. rectus abdominis
+B) m. pectoralis major
+C) centrum tendineum
+D) hiatus aorticus
+E) foramen venae cavae
+javob: B
+
+Tuzilmani ko‘rsating: qorin to‘g‘ri mushagi.
+A) m. serratus anterior
+B) m. rectus abdominis
+C) canalis inguinalis
+D) m. pectoralis minor
+E) anulus inguinalis superficialis
+javob: A
+
+Tuzilmani ko‘rsating: qorinning ichki qiyshiq mushagi.
+A) m. obliquus internus abdominis
+B) centrum tendineum
+C) canalis inguinalis
+D) foramen venae cavae
+E) mm. intercostales interni
+javob: B
+
+Tuzilmani ko‘rsating: qorinning ko‘ndalang mushagi.
+A) anulus inguinalis superficialis
+B) m. transversus abdominis
+C) m. obliquus internus abdominis
+D) m. obliquus externus abdominis
+E) m. pectoralis major
+javob: E
+
+Qorin old devorining pastki qismidagi kanal — bu:
+A) m. transversus abdominis
+B) hiatus aorticus
+C) foramen venae cavae
+D) m. pectoralis minor
+E) canalis inguinalis
+javob: B
+
+Fascia transversalisdagi chov halqasi — bu:
+A) m. pectoralis major
+B) anulus inguinalis profundus
+C) mm. intercostales interni
+D) m. obliquus externus abdominis
+E) anulus inguinalis superficialis
+javob: D
+
+M. obliquus externus aponevrozidagi chov halqasi — bu:
+A) m. rectus abdominis
+B) centrum tendineum
+C) m. pectoralis major
+D) anulus inguinalis superficialis
+E) m. pectoralis minor
+javob: E
+
+Quyidagilardan qaysi biri qorin old devori mushaklari tarkibiga kiradi?
+A) aponeurosis m. obliqui externi
+B) m. pectoralis major
+C) foramen venae cavae
+D) hiatus oesophageus
+E) m. obliquus externus abdominis
+javob: E
+
+Quyidagilardan qaysi biri diafragma teshiklari tarkibiga kiradi?
+A) mm. intercostales interni
+B) anulus inguinalis profundus
+C) diaphragma
+D) canalis inguinalis
+E) hiatus oesophageus
+javob: A
+
+Quyidagilardan qaysi biri chov kanali devorlari tarkibiga kiradi?
+A) aponeurosis m. obliqui externi
+B) centrum tendineum
+C) m. pectoralis major
+D) mm. intercostales interni
+E) mm. intercostales externi
+javob: C
+
+Quyidagilardan qaysi biri ko‘krak mushaklari tarkibiga kiradi?
+A) m. rectus abdominis
+B) ligamentum inguinale
+C) m. pectoralis minor
+D) aponeurosis m. obliqui externi
+E) foramen venae cavae
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: katta ko‘krak mushagi, yelkani yaqinlashtiradi va medial aylantiradi?
+A) mm. intercostales externi
+B) diaphragma
+C) mm. intercostales interni
+D) hiatus aorticus
+E) m. pectoralis major
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: kichik ko‘krak mushagi, kurakni oldinga va pastga tortadi?
+A) centrum tendineum
+B) m. obliquus internus abdominis
+C) m. pectoralis minor
+D) m. pectoralis major
+E) hiatus aorticus
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: oldingi tishsimon mushak, kurakni ko‘krak qafasiga mahkamlaydi?
+A) m. serratus anterior
+B) m. transversus abdominis
+C) m. obliquus internus abdominis
+D) m. pectoralis minor
+E) m. rectus abdominis
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: tashqi qovurg‘alararo mushaklar, asosan qovurg‘alarni ko‘taradi?
+A) m. obliquus internus abdominis
+B) mm. intercostales externi
+C) anulus inguinalis superficialis
+D) hiatus oesophageus
+E) centrum tendineum
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ichki qovurg‘alararo mushaklar?
+A) mm. intercostales interni
+B) m. rectus abdominis
+C) anulus inguinalis profundus
+D) anulus inguinalis superficialis
+E) m. obliquus externus abdominis
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: diafragmaning qizilo‘ngach teshigi, T10 darajasida?
+A) m. rectus abdominis
+B) anulus inguinalis superficialis
+C) centrum tendineum
+D) m. transversus abdominis
+E) hiatus oesophageus
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: qorin to‘g‘ri mushagi?
+A) m. rectus abdominis
+B) foramen venae cavae
+C) diaphragma
+D) anulus inguinalis profundus
+E) m. transversus abdominis
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: qorinning tashqi qiyshiq mushagi?
+A) m. obliquus externus abdominis
+B) m. obliquus internus abdominis
+C) m. transversus abdominis
+D) m. serratus anterior
+E) anulus inguinalis superficialis
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: chov kanali, qorin old devorining pastki qismida?
+A) m. obliquus externus abdominis
+B) mm. intercostales externi
+C) canalis inguinalis
+D) anulus inguinalis profundus
+E) m. transversus abdominis
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: chuqur chov halqasi, fascia transversalisda?
+A) anulus inguinalis profundus
+B) mm. intercostales interni
+C) hiatus aorticus
+D) canalis inguinalis
+E) m. rectus abdominis
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: kichik ko‘krak mushagi, kurakni oldinga va pastga tortadi.
+A) m. transversus abdominis
+B) m. obliquus internus abdominis
+C) mm. intercostales externi
+D) m. pectoralis minor
+E) hiatus oesophageus
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: oldingi tishsimon mushak, kurakni ko‘krak qafasiga mahkamlaydi.
+A) diaphragma
+B) hiatus oesophageus
+C) m. transversus abdominis
+D) foramen venae cavae
+E) m. serratus anterior
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: tashqi qovurg‘alararo mushaklar, asosan qovurg‘alarni ko‘taradi.
+A) anulus inguinalis profundus
+B) m. obliquus externus abdominis
+C) m. obliquus internus abdominis
+D) mm. intercostales externi
+E) canalis inguinalis
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: pastki kovak vena teshigi, T8 darajasida.
+A) m. serratus anterior
+B) anulus inguinalis profundus
+C) canalis inguinalis
+D) foramen venae cavae
+E) anulus inguinalis superficialis
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: qorin to‘g‘ri mushagi.
+A) hiatus aorticus
+B) m. rectus abdominis
+C) m. pectoralis major
+D) foramen venae cavae
+E) hiatus oesophageus
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: qorinning ko‘ndalang mushagi.
+A) m. pectoralis major
+B) m. transversus abdominis
+C) foramen venae cavae
+D) mm. intercostales externi
+E) m. pectoralis minor
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: chov kanali, qorin old devorining pastki qismida.
+A) m. transversus abdominis
+B) canalis inguinalis
+C) m. rectus abdominis
+D) centrum tendineum
+E) hiatus aorticus
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: chuqur chov halqasi, fascia transversalisda.
+A) m. transversus abdominis
+B) m. pectoralis major
+C) foramen venae cavae
+D) anulus inguinalis profundus
+E) diaphragma
+javob: B
+
+Ko‘rsating: katta ko‘krak mushagi, yelkani yaqinlashtiradi va medial aylantiradi.
+A) diaphragma
+B) m. pectoralis major
+C) hiatus aorticus
+D) anulus inguinalis profundus
+E) hiatus oesophageus
+javob: C
+
+Ko‘rsating: kichik ko‘krak mushagi, kurakni oldinga va pastga tortadi.
+A) m. obliquus internus abdominis
+B) anulus inguinalis superficialis
+C) m. pectoralis minor
+D) m. obliquus externus abdominis
+E) mm. intercostales interni
+javob: A
+
+Ko‘rsating: tashqi qovurg‘alararo mushaklar, asosan qovurg‘alarni ko‘taradi.
+A) mm. intercostales externi
+B) centrum tendineum
+C) diaphragma
+D) m. serratus anterior
+E) anulus inguinalis profundus
+javob: D
+
+Ko‘rsating: diafragmaning pay markazi.
+A) diaphragma
+B) anulus inguinalis superficialis
+C) hiatus oesophageus
+D) centrum tendineum
+E) m. obliquus externus abdominis
+javob: E
+
+Yelkani dastlabki 15° dan keyin uzoqlashtiradi — bu:
+A) m. infraspinatus
+B) m. flexor carpi radialis
+C) m. teres minor
+D) mm. interossei palmares
+E) m. deltoideus
+javob: C
+
+Yelkani uzoqlashtirishni boshlaydi — bu:
+A) m. subscapularis
+B) m. triceps brachii
+C) m. supraspinatus
+D) mm. interossei palmares
+E) mm. interossei dorsales manus
+javob: A
+
+Yelkani lateral aylantiradi — bu:
+A) m. teres minor
+B) m. flexor digitorum superficialis
+C) mm. interossei palmares
+D) m. triceps brachii
+E) m. coracobrachialis
+javob: D
+
+Yelkani medial aylantiradi — bu:
+A) m. supinator
+B) mm. interossei palmares
+C) m. biceps brachii
+D) m. subscapularis
+E) m. teres minor
+javob: E
+
+Bilakning asosiy bukuvchisi — bu:
+A) m. pronator teres
+B) m. extensor digitorum
+C) m. supraspinatus
+D) m. coracobrachialis
+E) m. brachialis
+javob: B
+
+Yelkani bukadi va yaqinlashtiradi — bu:
+A) m. extensor digitorum
+B) m. coracobrachialis
+C) m. subscapularis
+D) m. supinator
+E) m. supraspinatus
+javob: C
+
+Bilakni yozadi — bu:
+A) m. coracobrachialis
+B) m. brachialis
+C) m. triceps brachii
+D) m. extensor digitorum
+E) m. flexor carpi radialis
+javob: A
+
+Bilakni pronatsiya qiladi — bu:
+A) m. pronator teres
+B) m. deltoideus
+C) m. supraspinatus
+D) m. brachialis
+E) mm. interossei palmares
+javob: E
+
+Tuzilmani ko‘rsating: barmoqlarning yuza bukuvchisi.
+A) m. teres minor
+B) m. subscapularis
+C) mm. interossei dorsales manus
+D) m. biceps brachii
+E) m. flexor digitorum superficialis
+javob: C
+
+Barmoqlarni uzoqlashtiradi — bu:
+A) m. deltoideus
+B) m. extensor digitorum
+C) mm. interossei dorsales manus
+D) mm. interossei palmares
+E) m. supraspinatus
+javob: C
+
+Barmoqlarni yaqinlashtiradi — bu:
+A) m. triceps brachii
+B) m. flexor carpi radialis
+C) mm. interossei palmares
+D) m. teres minor
+E) mm. interossei dorsales manus
+javob: A
+
+Quyidagilardan qaysi biri yelka rotator manjetasi tarkibiga kiradi?
+A) m. infraspinatus
+B) m. extensor digitorum
+C) m. flexor digitorum superficialis
+D) m. biceps brachii
+E) m. coracobrachialis
+javob: D
+
+Quyidagilardan qaysi biri yelkaning oldingi guruhi tarkibiga kiradi?
+A) m. supraspinatus
+B) m. flexor digitorum superficialis
+C) m. anconeus
+D) m. brachialis
+E) m. deltoideus
+javob: D
+
+Quyidagilardan qaysi biri yelkaning orqa guruhi tarkibiga kiradi?
+A) m. infraspinatus
+B) m. brachialis
+C) m. pronator teres
+D) caput longum m. tricipitis brachii
+E) m. supraspinatus
+javob: D
+
+Quyidagilardan qaysi biri bilakning oldingi guruhi tarkibiga kiradi?
+A) m. coracobrachialis
+B) m. supinator
+C) m. biceps brachii
+D) m. flexor carpi radialis
+E) m. extensor digitorum
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: kichik yumaloq mushak, yelkani lateral aylantiradi?
+A) m. biceps brachii
+B) m. teres minor
+C) mm. interossei palmares
+D) m. triceps brachii
+E) m. supraspinatus
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: kurak osti mushagi, yelkani medial aylantiradi?
+A) m. coracobrachialis
+B) m. brachialis
+C) m. subscapularis
+D) m. pronator teres
+E) mm. interossei palmares
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yelkaning ikki boshli mushagi, bilakni bukadi va supinatsiya qiladi?
+A) m. biceps brachii
+B) m. subscapularis
+C) m. infraspinatus
+D) m. deltoideus
+E) m. pronator teres
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yelkaning uch boshli mushagi, bilakni yozadi?
+A) m. triceps brachii
+B) m. coracobrachialis
+C) m. pronator teres
+D) m. subscapularis
+E) m. deltoideus
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yumaloq pronator, bilakni pronatsiya qiladi?
+A) m. pronator teres
+B) m. deltoideus
+C) mm. interossei palmares
+D) m. subscapularis
+E) m. biceps brachii
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: barmoqlarning yuza bukuvchisi?
+A) m. extensor digitorum
+B) m. biceps brachii
+C) m. brachialis
+D) m. teres minor
+E) m. flexor digitorum superficialis
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: bilak supinatori?
+A) m. subscapularis
+B) m. supinator
+C) m. triceps brachii
+D) m. brachialis
+E) m. coracobrachialis
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: qo‘l kaftining dorsal suyaklararo mushaklari, barmoqlarni uzoqlashtiradi?
+A) mm. interossei dorsales manus
+B) mm. interossei palmares
+C) m. coracobrachialis
+D) m. pronator teres
+E) m. flexor carpi radialis
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: kaft suyaklararo mushaklari, barmoqlarni yaqinlashtiradi.
+A) m. subscapularis
+B) m. flexor carpi radialis
+C) m. infraspinatus
+D) mm. interossei palmares
+E) m. flexor digitorum superficialis
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: deltasimon mushak, yelkani dastlabki 15° dan keyin uzoqlashtiradi.
+A) m. triceps brachii
+B) m. supraspinatus
+C) m. subscapularis
+D) m. deltoideus
+E) m. biceps brachii
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: kurak osti mushagi, yelkani medial aylantiradi.
+A) m. infraspinatus
+B) m. brachialis
+C) m. flexor digitorum superficialis
+D) m. pronator teres
+E) m. subscapularis
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yelkaning ikki boshli mushagi, bilakni bukadi va supinatsiya qiladi.
+A) m. flexor digitorum superficialis
+B) m. supinator
+C) m. infraspinatus
+D) m. biceps brachii
+E) mm. interossei palmares
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yelka mushagi, bilakning asosiy bukuvchisi.
+A) m. subscapularis
+B) m. supraspinatus
+C) mm. interossei palmares
+D) m. brachialis
+E) m. deltoideus
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yelkaning uch boshli mushagi, bilakni yozadi.
+A) m. flexor digitorum superficialis
+B) m. triceps brachii
+C) m. flexor carpi radialis
+D) m. subscapularis
+E) mm. interossei palmares
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yumaloq pronator, bilakni pronatsiya qiladi.
+A) m. flexor carpi radialis
+B) m. coracobrachialis
+C) m. infraspinatus
+D) m. supinator
+E) m. pronator teres
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: barmoqlarni yozuvchi mushak.
+A) m. flexor digitorum superficialis
+B) mm. interossei dorsales manus
+C) m. extensor digitorum
+D) m. coracobrachialis
+E) m. brachialis
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bilak supinatori.
+A) m. supinator
+B) m. teres minor
+C) m. coracobrachialis
+D) m. biceps brachii
+E) m. brachialis
+javob: E
+
+Ko‘rsating: kaft suyaklararo mushaklari, barmoqlarni yaqinlashtiradi.
+A) m. deltoideus
+B) mm. interossei dorsales manus
+C) m. extensor digitorum
+D) m. flexor carpi radialis
+E) mm. interossei palmares
+javob: A
+
+Ko‘rsating: deltasimon mushak, yelkani dastlabki 15° dan keyin uzoqlashtiradi.
+A) m. deltoideus
+B) m. triceps brachii
+C) m. supraspinatus
+D) m. infraspinatus
+E) m. teres minor
+javob: D
+
+Ko‘rsating: qirra usti mushagi, yelkani uzoqlashtirishni boshlaydi.
+A) m. triceps brachii
+B) m. teres minor
+C) m. flexor carpi radialis
+D) m. supraspinatus
+E) m. flexor digitorum superficialis
+javob: A
+
+Ko‘rsating: tumshuq-yelka mushagi, yelkani bukadi va yaqinlashtiradi.
+A) m. coracobrachialis
+B) m. infraspinatus
+C) m. subscapularis
+D) mm. interossei dorsales manus
+E) m. deltoideus
+javob: E
+
+Ko‘rsating: yelkaning uch boshli mushagi, bilakni yozadi.
+A) m. pronator teres
+B) m. flexor carpi radialis
+C) m. deltoideus
+D) mm. interossei palmares
+E) m. triceps brachii
+javob: E
+
+Sonning kuchli bukuvchisi — bu:
+A) m. tibialis anterior
+B) m. tensor fasciae latae
+C) m. gastrocnemius
+D) m. vastus medialis
+E) m. iliopsoas
+javob: A
+
+Tuzilmani ko‘rsating: keng fastsiyani taranglovchi mushak.
+A) m. tensor fasciae latae
+B) m. adductor longus
+C) m. rectus femoris
+D) m. soleus
+E) m. gluteus maximus
+javob: B
+
+Tuzilmani ko‘rsating: sonning medial keng mushagi.
+A) m. gluteus maximus
+B) m. vastus medialis
+C) m. soleus
+D) m. gluteus medius
+E) m. adductor magnus
+javob: E
+
+Son orqa guruhi — bu:
+A) m. rectus femoris
+B) m. gastrocnemius
+C) m. fibularis longus
+D) m. triceps surae
+E) m. semitendinosus
+javob: E
+
+Oyoq panjasini dorsal bukadi — bu:
+A) m. tensor fasciae latae
+B) m. gluteus maximus
+C) m. semitendinosus
+D) m. vastus medialis
+E) m. tibialis anterior
+javob: B
+
+Oyoq panjasini plantar bukadi — bu:
+A) m. sartorius
+B) m. triceps surae
+C) m. iliopsoas
+D) m. fibularis longus
+E) m. tensor fasciae latae
+javob: D
+
+M. triceps surae qismi — bu:
+A) m. biceps femoris
+B) m. rectus femoris
+C) m. sartorius
+D) m. gastrocnemius
+E) m. semitendinosus
+javob: B
+
+Oyoq panjasini tashqariga buradi — bu:
+A) m. quadriceps femoris
+B) m. fibularis longus
+C) m. tibialis anterior
+D) m. biceps femoris
+E) m. adductor magnus
+javob: C
+
+Quyidagilardan qaysi biri sonning oldingi guruhi tarkibiga kiradi?
+A) m. tensor fasciae latae
+B) m. semitendinosus
+C) m. quadriceps femoris
+D) m. extensor digitorum longus
+E) m. gastrocnemius
+javob: B
+
+Quyidagilardan qaysi biri sonning medial guruhi tarkibiga kiradi?
+A) m. soleus
+B) m. adductor brevis
+C) m. vastus medialis
+D) m. quadriceps femoris
+E) m. triceps surae
+javob: B
+
+Quyidagilardan qaysi biri sonning orqa guruhi tarkibiga kiradi?
+A) m. adductor brevis
+B) m. semimembranosus
+C) m. gastrocnemius
+D) m. sartorius
+E) m. vastus medialis
+javob: B
+
+Quyidagilardan qaysi biri boldirning oldingi guruhi tarkibiga kiradi?
+A) m. quadriceps femoris
+B) m. tibialis anterior
+C) m. gluteus medius
+D) m. adductor brevis
+E) m. gastrocnemius
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: katta dumba mushagi, sonni yozadi?
+A) m. gluteus maximus
+B) m. sartorius
+C) m. gluteus medius
+D) m. triceps surae
+E) m. soleus
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: sonning uzun yaqinlashtiruvchi mushagi?
+A) m. fibularis longus
+B) m. triceps surae
+C) m. tensor fasciae latae
+D) m. iliopsoas
+E) m. adductor longus
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: sonning ikki boshli mushagi, orqa guruh?
+A) m. tibialis anterior
+B) m. biceps femoris
+C) m. gluteus medius
+D) m. triceps surae
+E) m. fibularis longus
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: yarim pardali mushak, son orqa guruhi?
+A) m. semimembranosus
+B) m. gastrocnemius
+C) m. triceps surae
+D) m. adductor magnus
+E) m. tensor fasciae latae
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: oldingi katta boldir mushagi, oyoq panjasini dorsal bukadi?
+A) m. gluteus medius
+B) m. semitendinosus
+C) m. iliopsoas
+D) m. gastrocnemius
+E) m. tibialis anterior
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: boldir mushagi, m. triceps surae qismi?
+A) m. semitendinosus
+B) m. sartorius
+C) m. semimembranosus
+D) m. fibularis longus
+E) m. gastrocnemius
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: kambalasimon mushak, m. triceps surae qismi?
+A) m. soleus
+B) m. triceps surae
+C) m. quadriceps femoris
+D) m. adductor longus
+E) m. sartorius
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: uzun kichik boldir mushagi, oyoq panjasini tashqariga buradi.
+A) m. fibularis longus
+B) m. soleus
+C) m. rectus femoris
+D) m. sartorius
+E) m. biceps femoris
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yonbosh-bel mushagi, sonning kuchli bukuvchisi.
+A) m. iliopsoas
+B) m. soleus
+C) m. adductor longus
+D) m. vastus medialis
+E) m. tensor fasciae latae
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: katta dumba mushagi, sonni yozadi.
+A) m. vastus medialis
+B) m. biceps femoris
+C) m. adductor longus
+D) m. semimembranosus
+E) m. gluteus maximus
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: o‘rta dumba mushagi, sonni uzoqlashtiradi va chanoqni barqarorlashtiradi.
+A) m. gluteus medius
+B) m. gastrocnemius
+C) m. quadriceps femoris
+D) m. biceps femoris
+E) m. gluteus maximus
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: tikuvchi mushak, tanadagi eng uzun mushak.
+A) m. sartorius
+B) m. quadriceps femoris
+C) m. semitendinosus
+D) m. vastus medialis
+E) m. soleus
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: sonning to‘rt boshli mushagi, boldirning asosiy yozuvchisi.
+A) m. quadriceps femoris
+B) m. fibularis longus
+C) m. gluteus medius
+D) m. triceps surae
+E) m. semitendinosus
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: son to‘g‘ri mushagi, quadriceps femoris qismi.
+A) m. tensor fasciae latae
+B) m. soleus
+C) m. rectus femoris
+D) m. semitendinosus
+E) m. iliopsoas
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: sonning medial keng mushagi.
+A) m. biceps femoris
+B) m. soleus
+C) m. tensor fasciae latae
+D) m. semitendinosus
+E) m. vastus medialis
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: sonning uzun yaqinlashtiruvchi mushagi.
+A) m. biceps femoris
+B) m. quadriceps femoris
+C) m. tibialis anterior
+D) m. fibularis longus
+E) m. adductor longus
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: sonning katta yaqinlashtiruvchi mushagi.
+A) m. adductor magnus
+B) m. gastrocnemius
+C) m. semitendinosus
+D) m. vastus medialis
+E) m. biceps femoris
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: sonning ikki boshli mushagi, orqa guruh.
+A) m. soleus
+B) m. semimembranosus
+C) m. biceps femoris
+D) m. tibialis anterior
+E) m. semitendinosus
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: yarim pardali mushak, son orqa guruhi.
+A) m. semimembranosus
+B) m. tibialis anterior
+C) m. soleus
+D) m. rectus femoris
+E) m. gastrocnemius
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: boldirning uch boshli mushagi, oyoq panjasini plantar bukadi.
+A) m. vastus medialis
+B) m. rectus femoris
+C) m. fibularis longus
+D) m. tensor fasciae latae
+E) m. triceps surae
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: boldir mushagi, m. triceps surae qismi.
+A) m. triceps surae
+B) m. sartorius
+C) m. adductor longus
+D) m. gastrocnemius
+E) m. vastus medialis
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: kambalasimon mushak, m. triceps surae qismi.
+A) m. soleus
+B) m. rectus femoris
+C) m. biceps femoris
+D) m. adductor magnus
+E) m. triceps surae
+javob: E
+
+Ko‘rsating: uzun kichik boldir mushagi, oyoq panjasini tashqariga buradi.
+A) m. vastus medialis
+B) m. rectus femoris
+C) m. soleus
+D) m. triceps surae
+E) m. fibularis longus
+javob: A
+
+Ko‘rsating: yonbosh-bel mushagi, sonning kuchli bukuvchisi.
+A) m. iliopsoas
+B) m. quadriceps femoris
+C) m. adductor magnus
+D) m. tensor fasciae latae
+E) m. triceps surae
+javob: D
+
+Ko‘rsating: o‘rta dumba mushagi, sonni uzoqlashtiradi va chanoqni barqarorlashtiradi.
+A) m. soleus
+B) m. rectus femoris
+C) m. triceps surae
+D) m. gluteus medius
+E) m. biceps femoris
+javob: C
+
+Ko‘rsating: keng fastsiyani taranglovchi mushak.
+A) m. tibialis anterior
+B) m. fibularis longus
+C) m. tensor fasciae latae
+D) m. adductor magnus
+E) m. quadriceps femoris
+javob: D
+
+Boshni qarama-qarshi tomonga buradi — bu:
+A) m. zygomaticus major
+B) m. digastricus
+C) m. stylohyoideus
+D) m. sternocleidomastoideus
+E) m. orbicularis oris
+javob: A
+
+Oldingi va orqa qorinchalarga ega — bu:
+A) m. digastricus
+B) m. omohyoideus
+C) m. zygomaticus major
+D) m. pterygoideus lateralis
+E) m. orbicularis oculi
+javob: A
+
+Tilosti suyagidan pastda — bu:
+A) m. sternohyoideus
+B) m. masseter
+C) m. temporalis
+D) m. mentalis
+E) m. stylohyoideus
+javob: E
+
+Tuzilmani ko‘rsating: kurak-tilosti mushagi.
+A) m. pterygoideus medialis
+B) m. sternocleidomastoideus
+C) m. pterygoideus lateralis
+D) m. digastricus
+E) m. omohyoideus
+javob: D
+
+Mandibulani ko‘taradi — bu:
+A) m. stylohyoideus
+B) m. mentalis
+C) m. sternohyoideus
+D) m. pterygoideus medialis
+E) m. platysma
+javob: B
+
+Tuzilmani ko‘rsating: og‘izning aylana mushagi.
+A) m. omohyoideus
+B) m. orbicularis oris
+C) m. mylohyoideus
+D) m. digastricus
+E) m. buccinator
+javob: E
+
+Lunjni tishlarga bosadi — bu:
+A) m. zygomaticus major
+B) m. mentalis
+C) m. stylohyoideus
+D) m. pterygoideus lateralis
+E) m. buccinator
+javob: B
+
+Og‘iz burchagini ko‘taradi — bu:
+A) m. temporalis
+B) m. zygomaticus major
+C) m. masseter
+D) m. orbicularis oculi
+E) m. pterygoideus medialis
+javob: A
+
+Quyidagilardan qaysi biri chaynov mushaklari tarkibiga kiradi?
+A) m. masseter
+B) m. mentalis
+C) m. sternothyroideus
+D) m. sternocleidomastoideus
+E) m. zygomaticus major
+javob: E
+
+Quyidagilardan qaysi biri tilosti usti mushaklari tarkibiga kiradi?
+A) m. orbicularis oculi
+B) m. masseter
+C) m. sternocleidomastoideus
+D) m. platysma
+E) m. stylohyoideus
+javob: A
+
+Quyidagilardan qaysi biri tilosti osti mushaklari tarkibiga kiradi?
+A) m. sternothyroideus
+B) m. digastricus
+C) m. sternocleidomastoideus
+D) m. orbicularis oris
+E) m. mentalis
+javob: E
+
+Quyidagilardan qaysi biri og‘iz atrofidagi mimika mushaklari tarkibiga kiradi?
+A) m. sternohyoideus
+B) m. temporalis
+C) m. orbicularis oculi
+D) m. digastricus
+E) m. buccinator
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: to‘sh-o‘mrov-so‘rg‘ichsimon mushak, boshni qarama-qarshi tomonga buradi?
+A) m. platysma
+B) m. sternocleidomastoideus
+C) m. omohyoideus
+D) m. buccinator
+E) m. mylohyoideus
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: jag‘-tilosti mushagi, og‘iz bo‘shlig‘i tubini hosil qiladi?
+A) m. mylohyoideus
+B) m. temporalis
+C) m. zygomaticus major
+D) m. stylohyoideus
+E) m. pterygoideus lateralis
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ikki qorinli mushak, oldingi va orqa qorinchalarga ega?
+A) m. buccinator
+B) m. masseter
+C) m. pterygoideus lateralis
+D) m. orbicularis oris
+E) m. digastricus
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: bigiz-tilosti mushagi?
+A) m. sternohyoideus
+B) m. sternocleidomastoideus
+C) m. platysma
+D) m. stylohyoideus
+E) m. orbicularis oculi
+javob: B
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: kurak-tilosti mushagi?
+A) m. pterygoideus lateralis
+B) m. omohyoideus
+C) m. masseter
+D) m. temporalis
+E) m. orbicularis oris
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: chaynov mushagi, mandibulani ko‘taradi?
+A) m. digastricus
+B) m. temporalis
+C) m. orbicularis oris
+D) m. masseter
+E) m. omohyoideus
+javob: C
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: og‘izning aylana mushagi?
+A) m. pterygoideus lateralis
+B) m. mylohyoideus
+C) m. orbicularis oris
+D) m. sternocleidomastoideus
+E) m. platysma
+javob: A
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: lunj mushagi, lunjni tishlarga bosadi?
+A) m. buccinator
+B) m. pterygoideus lateralis
+C) m. masseter
+D) m. mylohyoideus
+E) m. omohyoideus
+javob: E
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: ko‘zning aylana mushagi?
+A) m. mylohyoideus
+B) m. masseter
+C) m. buccinator
+D) m. stylohyoideus
+E) m. orbicularis oculi
+javob: D
+
+Quyidagi belgi qaysi anatomik tuzilma uchun eng xos: katta yonoq mushagi, og‘iz burchagini ko‘taradi?
+A) m. buccinator
+B) m. temporalis
+C) m. masseter
+D) m. zygomaticus major
+E) m. stylohyoideus
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: iyak mushagi.
+A) m. orbicularis oris
+B) m. mylohyoideus
+C) m. mentalis
+D) m. sternocleidomastoideus
+E) m. stylohyoideus
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: to‘sh-o‘mrov-so‘rg‘ichsimon mushak, boshni qarama-qarshi tomonga buradi.
+A) m. stylohyoideus
+B) m. masseter
+C) m. temporalis
+D) m. pterygoideus lateralis
+E) m. sternocleidomastoideus
+javob: A
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bo‘yinning teri osti mushagi.
+A) m. platysma
+B) m. temporalis
+C) m. zygomaticus major
+D) m. buccinator
+E) m. orbicularis oris
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: jag‘-tilosti mushagi, og‘iz bo‘shlig‘i tubini hosil qiladi.
+A) m. mentalis
+B) m. mylohyoideus
+C) m. stylohyoideus
+D) m. platysma
+E) m. temporalis
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: bigiz-tilosti mushagi.
+A) m. pterygoideus lateralis
+B) m. pterygoideus medialis
+C) m. mylohyoideus
+D) m. sternohyoideus
+E) m. stylohyoideus
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: chaynov mushagi, mandibulani ko‘taradi.
+A) m. sternohyoideus
+B) m. temporalis
+C) m. mylohyoideus
+D) m. masseter
+E) m. digastricus
+javob: C
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: medial qanotsimon mushak, mandibulani ko‘taradi.
+A) m. buccinator
+B) m. orbicularis oculi
+C) m. pterygoideus medialis
+D) m. mentalis
+E) m. sternohyoideus
+javob: D
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: lateral qanotsimon mushak, mandibulani oldinga suradi.
+A) m. temporalis
+B) m. stylohyoideus
+C) m. sternocleidomastoideus
+D) m. pterygoideus lateralis
+E) m. mylohyoideus
+javob: B
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: ko‘zning aylana mushagi.
+A) m. temporalis
+B) m. orbicularis oculi
+C) m. sternocleidomastoideus
+D) m. sternohyoideus
+E) m. mylohyoideus
+javob: E
+
+Quyidagi anatomik belgiga ega tuzilmani ko‘rsating: katta yonoq mushagi, og‘iz burchagini ko‘taradi.
+A) m. buccinator
+B) m. masseter
+C) m. sternohyoideus
+D) m. sternocleidomastoideus
+E) m. zygomaticus major
+javob: D
+
+Ko‘rsating: iyak mushagi.
+A) m. stylohyoideus
+B) m. zygomaticus major
+C) m. orbicularis oris
+D) m. mentalis
+E) m. digastricus
+javob: E
+
+Ko‘rsating: to‘sh-o‘mrov-so‘rg‘ichsimon mushak, boshni qarama-qarshi tomonga buradi.
+A) m. orbicularis oris
+B) m. masseter
+C) m. temporalis
+D) m. digastricus
+E) m. sternocleidomastoideus
+javob: A
+
+Ko‘rsating: kurak-tilosti mushagi.
+A) m. omohyoideus
+B) m. orbicularis oris
+C) m. masseter
+D) m. stylohyoideus
+E) m. digastricus
+javob: A
+
+Ko‘rsating: chakka mushagi, mandibulani ko‘taradi va orqaga tortadi.
+A) m. temporalis
+B) m. mentalis
+C) m. sternocleidomastoideus
+D) m. masseter
+E) m. orbicularis oculi
+javob: B
+
+Ko‘rsating: medial qanotsimon mushak, mandibulani ko‘taradi.
+A) m. masseter
+B) m. pterygoideus medialis
+C) m. mentalis
+D) m. temporalis
+E) m. sternocleidomastoideus
+javob: A
+
+Ko‘krak umurtqalari tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) processus spinosus longus
+B) fovea costalis processus transversi
+C) axis (C2)
+D) foveae costales corporis
+E) foramen vertebrale
+F) processus mamillaris
+javob: B
+
+Dumg‘aza suyagi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) axis (C2)
+B) foramina sacralia anteriora
+C) corpus vertebrae magnum
+D) crista sacralis mediana
+E) os sacrum
+F) promontorium
+javob: C
+
+Bo‘yin umurtqalarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) processus transversus
+B) foramen vertebrale magnum triangulare
+C) atlas (C1)
+D) processus spinosus bifidus
+E) foramen transversarium
+F) axis (C2)
+javob: C,E,F
+
+Bel umurtqalari uchun xos uchta tuzilmani tanlang.
+A) atlas (C1)
+B) corpus vertebrae magnum
+C) processus spinosus brevis et latus
+D) axis (C2)
+E) vertebrae lumbales
+F) processus mamillaris
+javob: A,B,D
+
+Ko‘krak umurtqalari uchun xos uchta tuzilmani tanlang.
+A) fovea costalis processus transversi
+B) processus spinosus longus
+C) processus spinosus bifidus
+D) foveae costales corporis
+E) processus spinosus brevis et latus
+F) foramen transversarium
+javob: C,D,F
+
+Bel umurtqalarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) axis (C2)
+B) corpus vertebrae magnum
+C) corpus vertebrae
+D) processus spinosus brevis et latus
+E) vertebrae lumbales
+F) processus mamillaris
+javob: B,C,E
+
+Qaysi uchta anatomik tuzilma dumg‘aza suyagiga to‘g‘ri kiradi?
+A) corpus vertebrae magnum
+B) foramina sacralia anteriora
+C) promontorium
+D) fovea costalis
+E) crista sacralis mediana
+F) processus mamillaris
+javob: A,B,D
+
+Bo‘yin umurtqalari uchun xos uchta tuzilmani tanlang.
+A) processus spinosus bifidus
+B) foramen transversarium
+C) vertebrae lumbales
+D) corpus vertebrae
+E) foramen vertebrale magnum triangulare
+F) crista sacralis mediana
+javob: A,C,D
+
+Qaysi uchta anatomik tuzilma bel umurtqalariga to‘g‘ri kiradi?
+A) processus mamillaris
+B) corpus vertebrae magnum
+C) vertebrae lumbales
+D) processus spinosus brevis et latus
+E) axis (C2)
+F) foramen transversarium
+javob: A,D,F
+
+Dumg‘aza suyagini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) foramina sacralia anteriora
+B) foramen vertebrale
+C) fovea costalis
+D) promontorium
+E) corpus vertebrae
+F) crista sacralis mediana
+javob: A,D,E
+
+Tipik qovurg‘a tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) caput costae
+B) incisura jugularis
+C) costa XI
+D) collum costae
+E) tuberculum costae
+F) processus xiphoideus
+javob: B,E,F
+
+To‘sh suyagi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) caput costae
+B) corpus sterni
+C) costa XII
+D) extremitas anterior libera
+E) processus xiphoideus
+F) manubrium sterni
+javob: A,B,E
+
+Tipik qovurg‘ani tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) tuberculum costae
+B) collum costae
+C) costa I
+D) costa vera
+E) caput costae
+F) manubrium sterni
+javob: B,C,D
+
+Haqiqiy qovurg‘alar uchun xos uchta tuzilmani tanlang.
+A) costa spuria
+B) costa I
+C) costa II
+D) costa VII
+E) tuberculum costae
+F) costa fluctuans
+javob: B,D,F
+
+Erkin qovurg‘alarni tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) caput costae
+B) costa XII
+C) tuberculum costae
+D) extremitas anterior libera
+E) costa spuria
+F) costa XI
+javob: B,E,F
+
+To‘sh suyagi uchun xos uchta tuzilmani tanlang.
+A) costa XI
+B) manubrium sterni
+C) angulus costae
+D) costa fluctuans
+E) corpus sterni
+F) processus xiphoideus
+javob: C,E,F
+
+Haqiqiy qovurg‘alarni tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) costa XI
+B) incisura jugularis
+C) costa VII
+D) incisura clavicularis
+E) costa I
+F) costa II
+javob: A,B,C
+
+Qaysi uchta anatomik tuzilma erkin qovurg‘alarga to‘g‘ri kiradi?
+A) costa XII
+B) extremitas anterior libera
+C) costa XI
+D) costa VII
+E) incisura clavicularis
+F) sulcus costae
+javob: A,D,F
+
+To‘sh suyagini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) processus xiphoideus
+B) costa vera
+C) tuberculum costae
+D) manubrium sterni
+E) caput costae
+F) corpus sterni
+javob: A,B,D
+
+Erkin qovurg‘alar uchun xos uchta tuzilmani tanlang.
+A) costa XII
+B) costa XI
+C) collum costae
+D) extremitas anterior libera
+E) costa VII
+F) incisura jugularis
+javob: A,C,E
+
+Kurak suyagi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) acromion
+B) collum radii
+C) spina scapulae
+D) olecranon
+E) cavitas glenoidalis
+F) caput humeri
+javob: A,D,E
+
+Yelka suyagining proksimal qismi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) collum anatomicum
+B) cavitas glenoidalis
+C) radius
+D) tuberculum majus
+E) caput humeri
+F) tuberositas radii
+javob: A,B,E
+
+Bilak suyagi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) collum radii
+B) caput radii
+C) acromion
+D) cavitas glenoidalis
+E) tuberositas radii
+F) ossa metacarpi
+javob: B,D,E
+
+Tirsak suyagi uchun xos uchta tuzilmani tanlang.
+A) caput humeri
+B) incisura trochlearis
+C) fossa infraspinata
+D) processus coronoideus
+E) olecranon
+F) tuberositas radii
+javob: B,E,F
+
+Qaysi uchta anatomik tuzilma kurak suyagiga to‘g‘ri kiradi?
+A) clavicula
+B) cavitas glenoidalis
+C) collum anatomicum
+D) tuberositas deltoidea
+E) acromion
+F) spina scapulae
+javob: A,B,E
+
+Yelka suyagining proksimal qismi uchun xos uchta tuzilmani tanlang.
+A) collum anatomicum
+B) caput humeri
+C) scapula
+D) ossa carpi
+E) tuberculum majus
+F) tuberositas radii
+javob: A,D,E
+
+Tirsak suyagini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) processus coronoideus
+B) humerus
+C) processus coracoideus
+D) incisura trochlearis
+E) olecranon
+F) fossa supraspinata
+javob: A,B,C
+
+Kurak suyagi uchun xos uchta tuzilmani tanlang.
+A) cavitas glenoidalis
+B) spina scapulae
+C) acromion
+D) ossa metacarpi
+E) processus coronoideus
+F) tuberculum majus
+javob: B,C,E
+
+Qaysi uchta anatomik tuzilma yelka suyagining proksimal qismiga to‘g‘ri kiradi?
+A) cavitas glenoidalis
+B) collum anatomicum
+C) tuberculum majus
+D) tuberositas radii
+E) caput humeri
+F) processus coracoideus
+javob: B,D,E
+
+Bilak suyagini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) ossa carpi
+B) collum radii
+C) tuberositas deltoidea
+D) tuberositas radii
+E) caput radii
+F) processus coronoideus
+javob: A,B,C
+
+Chanoq suyagi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) os ilium
+B) os pubis
+C) os ischii
+D) os coxae
+E) os naviculare
+F) tibia
+javob: D,E,F
+
+Katta boldir suyagi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) linea aspera
+B) foramen obturatum
+C) tuber ischiadicum
+D) tuberositas tibiae
+E) malleolus medialis
+F) condylus medialis
+javob: A,D,E
+
+Oyoq kafti oldi suyaklari tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) talus
+B) caput femoris
+C) os ilium
+D) calcaneus
+E) os naviculare
+F) tibia
+javob: B,D,F
+
+Chanoq suyagini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) fibula
+B) os ilium
+C) calcaneus
+D) os ischii
+E) caput femoris
+F) os pubis
+javob: A,D,E
+
+Qaysi uchta anatomik tuzilma son suyagining proksimal qismiga to‘g‘ri kiradi?
+A) caput femoris
+B) foramen obturatum
+C) malleolus medialis
+D) collum femoris
+E) trochanter major
+F) calcaneus
+javob: C,D,F
+
+Oyoq kafti oldi suyaklarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) condylus medialis
+B) crista iliaca
+C) talus
+D) os naviculare
+E) os pubis
+F) calcaneus
+javob: B,C,F
+
+Qaysi uchta anatomik tuzilma chanoq suyagiga to‘g‘ri kiradi?
+A) talus
+B) os ischii
+C) os pubis
+D) os coxae
+E) fibula
+F) os ilium
+javob: B,D,E
+
+Son suyagining proksimal qismi uchun xos uchta tuzilmani tanlang.
+A) calcaneus
+B) caput femoris
+C) crista iliaca
+D) collum femoris
+E) trochanter major
+F) os pubis
+javob: C,D,E
+
+Chanoq suyagi uchun xos uchta tuzilmani tanlang.
+A) malleolus lateralis
+B) patella
+C) os pubis
+D) os ilium
+E) os ischii
+F) calcaneus
+javob: D,E,F
+
+Qaysi uchta anatomik tuzilma katta boldir suyagiga to‘g‘ri kiradi?
+A) tuber ischiadicum
+B) femur
+C) os naviculare
+D) condylus medialis
+E) tuberositas tibiae
+F) malleolus medialis
+javob: B,C,D
+
+Katta boldir suyagi uchun xos uchta tuzilmani tanlang.
+A) os pubis
+B) malleolus medialis
+C) tuberositas tibiae
+D) condylus medialis
+E) trochanter major
+F) os coxae
+javob: A,B,F
+
+Peshona suyagi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) sinus frontalis
+B) margo supraorbitalis
+C) sulcus arteriae meningeae mediae
+D) condylus occipitalis
+E) os frontale
+F) glabella
+javob: B,D,F
+
+G‘alvir suyagi uchun xos uchta tuzilmani tanlang.
+A) tuber parietale
+B) lamina cribrosa
+C) os frontale
+D) lamina perpendicularis
+E) margo supraorbitalis
+F) crista galli
+javob: A,B,F
+
+Qaysi uchta anatomik tuzilma ensa suyagiga to‘g‘ri kiradi?
+A) protuberantia occipitalis externa
+B) condylus occipitalis
+C) lamina perpendicularis
+D) os ethmoidale
+E) margo sagittalis
+F) foramen magnum
+javob: C,D,F
+
+Peshona suyagi uchun xos uchta tuzilmani tanlang.
+A) foramen magnum
+B) os occipitale
+C) os frontale
+D) margo supraorbitalis
+E) glabella
+F) sinus frontalis
+javob: A,B,C
+
+Qaysi uchta anatomik tuzilma tepa suyagiga to‘g‘ri kiradi?
+A) margo sagittalis
+B) tuber parietale
+C) sulcus arteriae meningeae mediae
+D) os ethmoidale
+E) os occipitale
+F) sinus frontalis
+javob: B,C,E
+
+Ensa suyagi uchun xos uchta tuzilmani tanlang.
+A) os frontale
+B) protuberantia occipitalis externa
+C) condylus occipitalis
+D) margo sagittalis
+E) foramen magnum
+F) glabella
+javob: A,D,F
+
+Peshona suyagini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) margo supraorbitalis
+B) concha nasalis superior
+C) foramen magnum
+D) glabella
+E) os occipitale
+F) sinus frontalis
+javob: B,D,F
+
+Ensa suyagini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) os occipitale
+B) condylus occipitalis
+C) margo sagittalis
+D) protuberantia occipitalis externa
+E) concha nasalis superior
+F) foramen magnum
+javob: A,D,F
+
+Qaysi uchta anatomik tuzilma peshona suyagiga to‘g‘ri kiradi?
+A) margo supraorbitalis
+B) margo sagittalis
+C) lamina perpendicularis
+D) sinus frontalis
+E) os frontale
+F) glabella
+javob: A,B,F
+
+Tepa suyagini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) tuber parietale
+B) margo sagittalis
+C) os ethmoidale
+D) lamina cribrosa
+E) os occipitale
+F) sulcus arteriae meningeae mediae
+javob: B,D,F
+
+Ponasimon suyak katta qanoti tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) canalis facialis
+B) foramen rotundum
+C) sella turcica
+D) foramen spinosum
+E) canalis opticus
+F) foramen ovale
+javob: B,C,E
+
+Chakka suyagi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) processus pterygoideus
+B) processus mastoideus
+C) processus styloideus
+D) fossa hypophysialis
+E) meatus acusticus externus
+F) foramen spinosum
+javob: B,C,D
+
+Chakka suyagi kanallari tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) fossa hypophysialis
+B) canalis caroticus
+C) canaliculus tympanicus
+D) canalis facialis
+E) processus styloideus
+F) meatus acusticus externus
+javob: B,C,D
+
+Qaysi uchta anatomik tuzilma ponasimon suyak katta qanotiga to‘g‘ri kiradi?
+A) processus mastoideus
+B) foramen ovale
+C) foramen rotundum
+D) foramen spinosum
+E) ala major
+F) canalis opticus
+javob: B,E,F
+
+Qaysi uchta anatomik tuzilma chakka suyagi kanallariga to‘g‘ri kiradi?
+A) processus styloideus
+B) canaliculus tympanicus
+C) fissura orbitalis superior
+D) processus mastoideus
+E) canalis caroticus
+F) canalis facialis
+javob: B,E,F
+
+Ponasimon suyak uchun xos uchta tuzilmani tanlang.
+A) processus styloideus
+B) processus pterygoideus
+C) processus mastoideus
+D) meatus acusticus externus
+E) ala major
+F) sella turcica
+javob: A,C,F
+
+Ponasimon suyak katta qanotini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) foramen rotundum
+B) sella turcica
+C) foramen ovale
+D) ala major
+E) fossa hypophysialis
+F) foramen spinosum
+javob: B,C,E
+
+Chakka suyagi kanallari uchun xos uchta tuzilmani tanlang.
+A) fissura orbitalis superior
+B) canalis caroticus
+C) canaliculus tympanicus
+D) foramen ovale
+E) canalis facialis
+F) processus pterygoideus
+javob: A,C,E
+
+Ponasimon suyakni tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) ala major
+B) processus mastoideus
+C) sella turcica
+D) canalis facialis
+E) processus pterygoideus
+F) canalis caroticus
+javob: B,C,F
+
+Chakka suyagi uchun xos uchta tuzilmani tanlang.
+A) sella turcica
+B) processus styloideus
+C) meatus acusticus externus
+D) processus pterygoideus
+E) foramen spinosum
+F) processus mastoideus
+javob: A,C,E
+
+Chakka suyagi kanallarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) canalis caroticus
+B) processus styloideus
+C) canalis facialis
+D) processus pterygoideus
+E) canaliculus tympanicus
+F) canalis opticus
+javob: B,E,F
+
+Yuqori jag‘ tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) os palatinum
+B) processus alveolaris
+C) ramus mandibulae
+D) canalis mandibulae
+E) processus palatinus
+F) corpus maxillae
+javob: C,D,F
+
+Pastki jag‘ tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) os palatinum
+B) processus alveolaris maxillae
+C) ramus mandibulae
+D) processus condylaris
+E) foramen infraorbitale
+F) corpus mandibulae
+javob: B,E,F
+
+Mandibula shoxi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) foramen infraorbitale
+B) processus condylaris
+C) os zygomaticum
+D) corpus maxillae
+E) processus coronoideus
+F) foramen mandibulae
+javob: A,D,F
+
+Suyakli qattiq tanglay tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) processus palatinus maxillae
+B) sinus maxillaris
+C) mandibula
+D) sutura palatina mediana
+E) corpus mandibulae
+F) lamina horizontalis ossis palatini
+javob: A,B,E
+
+Qaysi uchta anatomik tuzilma pastki jag‘ga to‘g‘ri kiradi?
+A) corpus mandibulae
+B) ramus mandibulae
+C) sinus maxillaris
+D) processus alveolaris
+E) processus condylaris
+F) os zygomaticum
+javob: A,C,E
+
+Suyakli qattiq tanglayni tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) processus palatinus maxillae
+B) ramus mandibulae
+C) sutura palatina mediana
+D) corpus maxillae
+E) lamina horizontalis ossis palatini
+F) foramen infraorbitale
+javob: A,C,D
+
+Mandibula shoxini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) processus condylaris
+B) processus alveolaris maxillae
+C) processus coronoideus
+D) foramen mandibulae
+E) mandibula
+F) sinus maxillaris
+javob: C,D,F
+
+Yuqori jag‘ uchun xos uchta tuzilmani tanlang.
+A) os palatinum
+B) processus coronoideus
+C) processus palatinus
+D) corpus maxillae
+E) foramen mentale
+F) processus alveolaris
+javob: B,C,F
+
+Pastki jag‘ni tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) processus alveolaris maxillae
+B) processus condylaris
+C) ramus mandibulae
+D) processus alveolaris
+E) os zygomaticum
+F) corpus mandibulae
+javob: C,E,F
+
+Suyakli qattiq tanglay uchun xos uchta tuzilmani tanlang.
+A) foramen mentale
+B) ramus mandibulae
+C) lamina horizontalis ossis palatini
+D) corpus mandibulae
+E) sutura palatina mediana
+F) processus palatinus maxillae
+javob: A,C,F
+
+Yuqori jag‘ni tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) processus palatinus
+B) foramen mentale
+C) processus alveolaris
+D) processus condylaris
+E) corpus mandibulae
+F) corpus maxillae
+javob: B,D,E
+
+Oldingi kalla chuqurchasi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) fossa cranii media
+B) lamina cribrosa
+C) fissura orbitalis superior
+D) pars orbitalis ossis frontalis
+E) crista galli
+F) orbita
+javob: A,D,F
+
+O‘rta kalla chuqurchasi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) foramen ovale
+B) fossa cranii anterior
+C) lamina cribrosa
+D) sella turcica
+E) canalis nervi hypoglossi
+F) foramen spinosum
+javob: A,B,C
+
+Oldingi kalla chuqurchasini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) lamina cribrosa
+B) crista galli
+C) pars orbitalis ossis frontalis
+D) meatus acusticus internus
+E) cavitas nasi
+F) fossa cranii media
+javob: C,D,F
+
+Qaysi uchta anatomik tuzilma oldingi kalla chuqurchasiga to‘g‘ri kiradi?
+A) foramen magnum
+B) fossa infratemporalis
+C) pars orbitalis ossis frontalis
+D) crista galli
+E) foramen ovale
+F) lamina cribrosa
+javob: B,C,F
+
+O‘rta kalla chuqurchasi uchun xos uchta tuzilmani tanlang.
+A) cavitas nasi
+B) sella turcica
+C) foramen spinosum
+D) crista galli
+E) fossa infratemporalis
+F) foramen ovale
+javob: B,E,F
+
+Qaysi uchta anatomik tuzilma qanot-tanglay chuqurchasiga to‘g‘ri kiradi?
+A) sella turcica
+B) canalis pterygoideus
+C) fissura orbitalis superior
+D) meatus acusticus internus
+E) fissura orbitalis inferior
+F) foramen sphenopalatinum
+javob: A,B,F
+
+O‘rta kalla chuqurchasini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) foramen spinosum
+B) sella turcica
+C) septum nasi osseum
+D) lamina cribrosa
+E) orbita
+F) foramen ovale
+javob: B,D,E
+
+Qaysi uchta anatomik tuzilma orqa kalla chuqurchasiga to‘g‘ri kiradi?
+A) pars orbitalis ossis frontalis
+B) canalis nervi hypoglossi
+C) crista galli
+D) meatus acusticus internus
+E) foramen magnum
+F) cavitas nasi
+javob: A,C,D
+
+Qaysi uchta anatomik tuzilma o‘rta kalla chuqurchasiga to‘g‘ri kiradi?
+A) foramen ovale
+B) lamina cribrosa
+C) foramen spinosum
+D) sella turcica
+E) foramen magnum
+F) cavitas nasi
+javob: A,C,E
+
+Orqa kalla chuqurchasi uchun xos uchta tuzilmani tanlang.
+A) canalis nervi hypoglossi
+B) fossa temporalis
+C) meatus acusticus internus
+D) foramen sphenopalatinum
+E) foramen magnum
+F) fissura orbitalis superior
+javob: A,C,D
+
+Qanot-tanglay chuqurchasini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) canalis pterygoideus
+B) pars orbitalis ossis frontalis
+C) foramen sphenopalatinum
+D) fissura orbitalis inferior
+E) fossa infratemporalis
+F) fossa cranii posterior
+javob: A,C,F
+
+Chakka-pastki jag‘ bo‘g‘imi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) caput mandibulae
+B) articulationes zygapophysiales
+C) fossa mandibularis
+D) ligamentum longitudinale posterius
+E) articulatio atlantoaxialis mediana
+F) discus articularis
+javob: A,E,F
+
+Umurtqa pog‘onasi bo‘g‘imlari tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) articulatio atlantooccipitalis
+B) ligamentum longitudinale posterius
+C) lamellae fibrocartilagineae
+D) nucleus pulposus
+E) articulationes zygapophysiales
+F) articulatio atlantoaxialis mediana
+javob: A,B,E
+
+Umurtqa boylamlari tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) ligamentum longitudinale anterius
+B) ligamenta flava
+C) syndesmosis
+D) discus intervertebralis
+E) ligamentum longitudinale posterius
+F) lamellae fibrocartilagineae
+javob: A,C,D
+
+Qaysi uchta anatomik tuzilma umurtqalararo diskga to‘g‘ri kiradi?
+A) lamellae fibrocartilagineae
+B) articulationes zygapophysiales
+C) nucleus pulposus
+D) anulus fibrosus
+E) discus articularis TMJ
+F) caput mandibulae
+javob: A,E,F
+
+Umurtqa pog‘onasi bo‘g‘imlarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) articulationes zygapophysiales
+B) lamellae fibrocartilagineae
+C) tuberculum articulare
+D) caput mandibulae
+E) articulatio atlantooccipitalis
+F) articulatio atlantoaxialis mediana
+javob: A,D,F
+
+Umurtqalararo disk uchun xos uchta tuzilmani tanlang.
+A) anulus fibrosus
+B) ligamenta flava
+C) ligamentum longitudinale posterius
+D) lamellae fibrocartilagineae
+E) ligamentum laterale
+F) nucleus pulposus
+javob: B,C,D
+
+Chakka-pastki jag‘ bo‘g‘imini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) ligamenta flava
+B) caput mandibulae
+C) articulatio synovialis
+D) discus articularis
+E) nucleus pulposus
+F) fossa mandibularis
+javob: B,D,F
+
+Umurtqa boylamlari uchun xos uchta tuzilmani tanlang.
+A) articulatio atlantoaxialis mediana
+B) ligamentum longitudinale anterius
+C) discus intervertebralis
+D) ligamentum longitudinale posterius
+E) articulatio temporomandibularis
+F) ligamenta flava
+javob: B,C,F
+
+Umurtqalararo diskni tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) discus intervertebralis
+B) nucleus pulposus
+C) anulus fibrosus
+D) synchondrosis
+E) discus articularis TMJ
+F) lamellae fibrocartilagineae
+javob: B,E,F
+
+Qaysi uchta anatomik tuzilma chakka-pastki jag‘ bo‘g‘imiga to‘g‘ri kiradi?
+A) lamellae fibrocartilagineae
+B) discus articularis
+C) ligamentum longitudinale anterius
+D) symphysis
+E) caput mandibulae
+F) fossa mandibularis
+javob: C,D,E
+
+Umurtqa pog‘onasi bo‘g‘imlari uchun xos uchta tuzilmani tanlang.
+A) articulatio synovialis
+B) tuberculum articulare
+C) articulationes zygapophysiales
+D) articulatio atlantooccipitalis
+E) articulatio atlantoaxialis mediana
+F) nucleus pulposus
+javob: A,C,D
+
+Yelka bo‘g‘imi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) cavitas glenoidalis
+B) meniscus medialis
+C) labrum glenoidale
+D) caput humeri
+E) articulatio radioulnaris proximalis
+F) labrum acetabulare
+javob: C,D,F
+
+Chanoq-son bo‘g‘imi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) cavitas glenoidalis
+B) articulatio cubiti
+C) acetabulum
+D) labrum acetabulare
+E) articulatio humeroradialis
+F) caput femoris
+javob: C,D,E
+
+Yelka bo‘g‘imini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) articulatio radioulnaris proximalis
+B) articulatio humeroradialis
+C) caput humeri
+D) labrum glenoidale
+E) cavitas glenoidalis
+F) caput femoris
+javob: C,D,F
+
+Qaysi uchta anatomik tuzilma tirsak bo‘g‘imiga to‘g‘ri kiradi?
+A) articulatio cubiti
+B) cavitas glenoidalis
+C) articulatio radioulnaris proximalis
+D) articulatio humeroulnaris
+E) articulatio radiocarpea
+F) articulatio humeroradialis
+javob: A,B,D
+
+Tizza bo‘g‘imini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) meniscus lateralis
+B) meniscus medialis
+C) articulatio humeroulnaris
+D) ligamentum cruciatum anterius
+E) caput humeri
+F) articulatio talocruralis
+javob: C,D,E
+
+Qaysi uchta anatomik tuzilma yelka bo‘g‘imiga to‘g‘ri kiradi?
+A) articulatio humeri
+B) articulatio radioulnaris proximalis
+C) labrum glenoidale
+D) cavitas glenoidalis
+E) caput humeri
+F) articulatio coxae
+javob: A,E,F
+
+Qaysi uchta anatomik tuzilma tizza bo‘g‘imiga to‘g‘ri kiradi?
+A) meniscus medialis
+B) articulatio talocruralis
+C) labrum acetabulare
+D) acetabulum
+E) ligamentum cruciatum anterius
+F) meniscus lateralis
+javob: A,E,F
+
+Yelka bo‘g‘imi uchun xos uchta tuzilmani tanlang.
+A) labrum glenoidale
+B) labrum acetabulare
+C) articulatio radiocarpea
+D) articulatio humeroulnaris
+E) caput humeri
+F) cavitas glenoidalis
+javob: B,C,F
+
+Qaysi uchta anatomik tuzilma chanoq-son bo‘g‘imiga to‘g‘ri kiradi?
+A) meniscus medialis
+B) labrum acetabulare
+C) caput femoris
+D) articulatio humeri
+E) articulatio humeroradialis
+F) acetabulum
+javob: C,D,F
+
+Tizza bo‘g‘imi uchun xos uchta tuzilmani tanlang.
+A) ligamentum capitis femoris
+B) articulatio humeroradialis
+C) articulatio genus
+D) ligamentum cruciatum anterius
+E) meniscus lateralis
+F) meniscus medialis
+javob: A,B,D
+
+Chanoq-son bo‘g‘imi uchun xos uchta tuzilmani tanlang.
+A) caput femoris
+B) labrum acetabulare
+C) ligamentum cruciatum anterius
+D) acetabulum
+E) articulatio radiocarpea
+F) meniscus lateralis
+javob: A,B,C
+
+M. erector spinae tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) m. longissimus
+B) m. spinalis
+C) m. iliocostalis
+D) m. erector spinae
+E) m. serratus posterior inferior
+F) m. serratus posterior superior
+javob: A,D,E
+
+Ko‘ndalang-qirrali guruh tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) mm. rotatores
+B) m. rhomboideus major
+C) m. serratus posterior superior
+D) m. semispinalis
+E) mm. multifidi
+F) m. longissimus
+javob: B,D,F
+
+Kurakka ta’sir qiluvchi mushaklar tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) m. latissimus dorsi
+B) m. rhomboideus major
+C) m. spinalis
+D) m. levator scapulae
+E) m. serratus posterior superior
+F) m. trapezius
+javob: B,C,E
+
+Orqaning yuza mushaklarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) mm. rotatores
+B) m. trapezius
+C) m. rhomboideus major
+D) m. semispinalis
+E) m. latissimus dorsi
+F) m. longissimus
+javob: B,C,F
+
+Ko‘ndalang-qirrali guruhni tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. spinalis
+B) mm. multifidi
+C) mm. rotatores
+D) m. serratus posterior superior
+E) m. iliocostalis
+F) m. semispinalis
+javob: A,C,E
+
+Qaysi uchta anatomik tuzilma ko‘ndalang-qirrali guruhga to‘g‘ri kiradi?
+A) mm. multifidi
+B) m. longissimus
+C) m. semispinalis
+D) m. spinalis
+E) mm. rotatores
+F) m. iliocostalis
+javob: A,C,D
+
+Kurakka ta’sir qiluvchi mushaklar uchun xos uchta tuzilmani tanlang.
+A) m. rhomboideus major
+B) m. semispinalis
+C) m. levator scapulae
+D) m. trapezius
+E) m. latissimus dorsi
+F) m. longissimus
+javob: A,C,E
+
+Qaysi uchta anatomik tuzilma m. erector spinaega to‘g‘ri kiradi?
+A) m. iliocostalis
+B) m. rhomboideus minor
+C) m. spinalis
+D) m. latissimus dorsi
+E) m. longissimus
+F) m. rhomboideus major
+javob: D,E,F
+
+Ko‘ndalang-qirrali guruh uchun xos uchta tuzilmani tanlang.
+A) m. serratus posterior superior
+B) m. serratus posterior inferior
+C) m. erector spinae
+D) mm. rotatores
+E) m. semispinalis
+F) mm. multifidi
+javob: A,B,F
+
+Kurakka ta’sir qiluvchi mushaklarni tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. trapezius
+B) m. levator scapulae
+C) m. iliocostalis
+D) m. serratus posterior inferior
+E) m. spinalis
+F) m. rhomboideus major
+javob: B,C,F
+
+Chov kanali devorlari tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) m. serratus anterior
+B) fascia transversalis
+C) ligamentum inguinale
+D) anulus inguinalis profundus
+E) hiatus aorticus
+F) aponeurosis m. obliqui externi
+javob: A,C,E
+
+Ko‘krak mushaklari tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) m. pectoralis major
+B) m. transversus abdominis
+C) m. serratus anterior
+D) hiatus oesophageus
+E) m. pectoralis minor
+F) canalis inguinalis
+javob: A,D,F
+
+Qorin old devori mushaklarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. rectus abdominis
+B) mm. intercostales externi
+C) mm. intercostales interni
+D) m. transversus abdominis
+E) anulus inguinalis profundus
+F) m. obliquus externus abdominis
+javob: C,E,F
+
+Qaysi uchta anatomik tuzilma diafragma teshiklariga to‘g‘ri kiradi?
+A) centrum tendineum
+B) diaphragma
+C) hiatus aorticus
+D) mm. intercostales interni
+E) hiatus oesophageus
+F) foramen venae cavae
+javob: B,C,D
+
+Ko‘krak mushaklarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) fascia transversalis
+B) m. serratus anterior
+C) m. pectoralis minor
+D) m. pectoralis major
+E) m. obliquus internus abdominis
+F) m. rectus abdominis
+javob: B,E,F
+
+Diafragma teshiklari uchun xos uchta tuzilmani tanlang.
+A) m. serratus anterior
+B) hiatus oesophageus
+C) diaphragma
+D) m. pectoralis major
+E) foramen venae cavae
+F) hiatus aorticus
+javob: A,C,D
+
+Chov kanali devorlarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) fascia transversalis
+B) m. pectoralis minor
+C) aponeurosis m. obliqui externi
+D) ligamentum inguinale
+E) hiatus oesophageus
+F) foramen venae cavae
+javob: B,C,D
+
+Qorin old devori mushaklari uchun xos uchta tuzilmani tanlang.
+A) anulus inguinalis superficialis
+B) m. rectus abdominis
+C) m. obliquus externus abdominis
+D) m. transversus abdominis
+E) diaphragma
+F) m. pectoralis minor
+javob: B,D,F
+
+Qaysi uchta anatomik tuzilma chov kanali devorlariga to‘g‘ri kiradi?
+A) anulus inguinalis superficialis
+B) fascia transversalis
+C) m. rectus abdominis
+D) aponeurosis m. obliqui externi
+E) foramen venae cavae
+F) ligamentum inguinale
+javob: D,E,F
+
+Ko‘krak mushaklari uchun xos uchta tuzilmani tanlang.
+A) ligamentum inguinale
+B) anulus inguinalis superficialis
+C) anulus inguinalis profundus
+D) m. pectoralis minor
+E) m. serratus anterior
+F) m. pectoralis major
+javob: A,C,F
+
+Chov kanali devorlari uchun xos uchta tuzilmani tanlang.
+A) aponeurosis m. obliqui externi
+B) foramen venae cavae
+C) ligamentum inguinale
+D) diaphragma
+E) centrum tendineum
+F) fascia transversalis
+javob: A,C,F
+
+Yelkaning oldingi guruhi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) m. coracobrachialis
+B) m. triceps brachii
+C) m. biceps brachii
+D) m. anconeus
+E) m. supraspinatus
+F) m. brachialis
+javob: B,E,F
+
+Bilakning oldingi guruhini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. subscapularis
+B) m. flexor carpi radialis
+C) caput longum m. tricipitis brachii
+D) mm. interossei dorsales manus
+E) m. pronator teres
+F) m. flexor digitorum superficialis
+javob: A,C,F
+
+Qaysi uchta anatomik tuzilma yelka rotator manjetasiga to‘g‘ri kiradi?
+A) m. infraspinatus
+B) m. triceps brachii
+C) m. supraspinatus
+D) m. brachialis
+E) m. extensor digitorum
+F) m. subscapularis
+javob: C,D,F
+
+Qaysi uchta anatomik tuzilma bilakning oldingi guruhiga to‘g‘ri kiradi?
+A) mm. interossei dorsales manus
+B) m. coracobrachialis
+C) m. pronator teres
+D) m. flexor digitorum superficialis
+E) m. biceps brachii
+F) m. flexor carpi radialis
+javob: A,D,F
+
+Yelka rotator manjetasi uchun xos uchta tuzilmani tanlang.
+A) m. supraspinatus
+B) m. extensor digitorum
+C) m. biceps brachii
+D) m. infraspinatus
+E) m. brachialis
+F) m. subscapularis
+javob: B,C,F
+
+Yelkaning oldingi guruhini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. pronator teres
+B) m. brachialis
+C) m. coracobrachialis
+D) mm. interossei palmares
+E) m. deltoideus
+F) m. biceps brachii
+javob: A,D,F
+
+Qaysi uchta anatomik tuzilma yelkaning orqa guruhiga to‘g‘ri kiradi?
+A) caput longum m. tricipitis brachii
+B) m. extensor digitorum
+C) m. flexor digitorum superficialis
+D) m. anconeus
+E) mm. interossei palmares
+F) m. triceps brachii
+javob: A,E,F
+
+Bilakning oldingi guruhi uchun xos uchta tuzilmani tanlang.
+A) m. flexor carpi radialis
+B) m. subscapularis
+C) m. deltoideus
+D) m. infraspinatus
+E) m. pronator teres
+F) m. flexor digitorum superficialis
+javob: A,B,D
+
+Yelka rotator manjetasini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. supraspinatus
+B) m. infraspinatus
+C) m. deltoideus
+D) m. subscapularis
+E) mm. interossei palmares
+F) mm. interossei dorsales manus
+javob: A,C,D
+
+Qaysi uchta anatomik tuzilma yelkaning oldingi guruhiga to‘g‘ri kiradi?
+A) m. biceps brachii
+B) m. flexor digitorum superficialis
+C) m. coracobrachialis
+D) m. brachialis
+E) m. infraspinatus
+F) caput longum m. tricipitis brachii
+javob: C,D,F
+
+Yelkaning orqa guruhi uchun xos uchta tuzilmani tanlang.
+A) m. infraspinatus
+B) m. coracobrachialis
+C) m. triceps brachii
+D) m. anconeus
+E) m. subscapularis
+F) caput longum m. tricipitis brachii
+javob: B,C,D
+
+Sonning oldingi guruhi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) m. iliopsoas
+B) m. quadriceps femoris
+C) m. articularis genus
+D) m. sartorius
+E) m. adductor magnus
+F) m. tibialis anterior
+javob: A,C,D
+
+Sonning medial guruhi tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) m. vastus medialis
+B) m. semimembranosus
+C) m. adductor brevis
+D) m. adductor longus
+E) m. adductor magnus
+F) m. extensor hallucis longus
+javob: B,E,F
+
+Qaysi uchta anatomik tuzilma sonning oldingi guruhiga to‘g‘ri kiradi?
+A) m. gastrocnemius
+B) m. articularis genus
+C) m. soleus
+D) m. adductor magnus
+E) m. sartorius
+F) m. quadriceps femoris
+javob: B,D,E
+
+Sonning medial guruhi uchun xos uchta tuzilmani tanlang.
+A) m. sartorius
+B) m. adductor magnus
+C) m. fibularis longus
+D) m. adductor brevis
+E) m. adductor longus
+F) m. tibialis anterior
+javob: A,B,C
+
+Sonning orqa guruhini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. semitendinosus
+B) m. semimembranosus
+C) m. biceps femoris
+D) m. gastrocnemius
+E) m. sartorius
+F) m. triceps surae
+javob: A,B,E
+
+Sonning oldingi guruhi uchun xos uchta tuzilmani tanlang.
+A) m. articularis genus
+B) m. quadriceps femoris
+C) m. extensor hallucis longus
+D) m. gluteus medius
+E) m. sartorius
+F) m. adductor magnus
+javob: B,C,F
+
+Sonning medial guruhini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. extensor digitorum longus
+B) m. adductor longus
+C) m. adductor magnus
+D) m. triceps surae
+E) m. gluteus medius
+F) m. adductor brevis
+javob: C,D,E
+
+Boldirning oldingi guruhi uchun xos uchta tuzilmani tanlang.
+A) m. quadriceps femoris
+B) m. fibularis longus
+C) m. extensor digitorum longus
+D) m. tibialis anterior
+E) m. extensor hallucis longus
+F) m. adductor longus
+javob: A,B,E
+
+Qaysi uchta anatomik tuzilma sonning medial guruhiga to‘g‘ri kiradi?
+A) m. adductor longus
+B) m. adductor magnus
+C) m. sartorius
+D) m. gluteus medius
+E) m. adductor brevis
+F) m. soleus
+javob: B,C,F
+
+Sonning orqa guruhi uchun xos uchta tuzilmani tanlang.
+A) m. quadriceps femoris
+B) m. semimembranosus
+C) m. semitendinosus
+D) m. articularis genus
+E) m. fibularis longus
+F) m. biceps femoris
+javob: C,E,F
+
+Boldirning oldingi guruhini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. semimembranosus
+B) m. iliopsoas
+C) m. extensor digitorum longus
+D) m. tensor fasciae latae
+E) m. tibialis anterior
+F) m. extensor hallucis longus
+javob: C,E,F
+
+Chaynov mushaklari tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) m. omohyoideus
+B) m. digastricus
+C) m. pterygoideus medialis
+D) m. platysma
+E) m. temporalis
+F) m. masseter
+javob: C,D,E
+
+Tilosti osti mushaklari tarkibiga kiradigan uchta tuzilmani ko‘rsating.
+A) m. pterygoideus lateralis
+B) m. digastricus
+C) m. omohyoideus
+D) m. sternohyoideus
+E) m. sternothyroideus
+F) m. masseter
+javob: A,B,F
+
+Qaysi uchta anatomik tuzilma tilosti usti mushaklariga to‘g‘ri kiradi?
+A) m. digastricus
+B) m. mylohyoideus
+C) m. platysma
+D) m. zygomaticus major
+E) m. pterygoideus medialis
+F) m. stylohyoideus
+javob: B,E,F
+
+Og‘iz atrofidagi mimika mushaklarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. pterygoideus lateralis
+B) m. buccinator
+C) m. mylohyoideus
+D) m. sternothyroideus
+E) m. orbicularis oris
+F) m. zygomaticus major
+javob: B,C,F
+
+Qaysi uchta anatomik tuzilma chaynov mushaklariga to‘g‘ri kiradi?
+A) m. stylohyoideus
+B) m. temporalis
+C) m. pterygoideus medialis
+D) m. buccinator
+E) m. zygomaticus major
+F) m. masseter
+javob: A,E,F
+
+Tilosti usti mushaklari uchun xos uchta tuzilmani tanlang.
+A) m. mylohyoideus
+B) m. orbicularis oculi
+C) m. orbicularis oris
+D) m. sternothyroideus
+E) m. digastricus
+F) m. stylohyoideus
+javob: C,D,E
+
+Tilosti osti mushaklarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. temporalis
+B) m. mentalis
+C) m. digastricus
+D) m. sternohyoideus
+E) m. omohyoideus
+F) m. sternothyroideus
+javob: A,C,F
+
+Chaynov mushaklari uchun xos uchta tuzilmani tanlang.
+A) m. pterygoideus medialis
+B) m. omohyoideus
+C) m. masseter
+D) m. buccinator
+E) m. zygomaticus major
+F) m. temporalis
+javob: A,D,E
+
+Tilosti usti mushaklarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. mylohyoideus
+B) m. sternocleidomastoideus
+C) m. pterygoideus medialis
+D) m. digastricus
+E) m. stylohyoideus
+F) m. temporalis
+javob: A,E,F
+
+Chaynov mushaklarini tavsiflashda qaysi uchta tuzilma ko‘rsatiladi?
+A) m. pterygoideus medialis
+B) m. platysma
+C) m. stylohyoideus
+D) m. zygomaticus major
+E) m. temporalis
+F) m. masseter
+javob: B,C,D
+
+Tilosti osti mushaklari uchun xos uchta tuzilmani tanlang.
+A) m. buccinator
+B) m. omohyoideus
+C) m. sternohyoideus
+D) m. sternothyroideus
+E) m. zygomaticus major
+F) m. digastricus
+javob: A,B,D
+
+Rentgenogrammada ko‘ndalang o‘simtalarida teshiklari bor umurtqa aniqlandi. 3 javobni tanlang.
+A) foramen transversarium
+B) processus spinosus bifidus
+C) fovea costalis
+D) foramen vertebrale
+E) foramen vertebrale magnum triangulare
+F) os sacrum
+javob: A,C,F
+
+C2 tekshirilganda bosh aylanishini ta’minlovchi tuzilmalarni aniqlash kerak. Qaysi tuzilmalar baholanadi?
+A) dens axis
+B) processus transversus
+C) facies articularis posterior dentis
+D) promontorium
+E) os sacrum
+F) facies articularis anterior dentis
+javob: C,D,F
+
+Nazorat so‘rovida o‘qituvchi preparatda ko‘krak umurtqalariga tegishli uchta tuzilmani ko‘rsatishni so‘radi. 3 javobni tanlang.
+A) arcus vertebrae
+B) processus spinosus
+C) fovea costalis processus transversi
+D) processus spinosus longus
+E) vertebrae lumbales
+F) foveae costales corporis
+javob: A,B,E
+
+Sxemani tahlil qilishda talaba bel umurtqalariga tegishli uchta anatomik elementni belgilashi kerak. Qaysilari to‘g‘ri?
+A) processus mamillaris
+B) processus spinosus brevis et latus
+C) dens axis
+D) foveae costales corporis
+E) corpus vertebrae magnum
+F) crista sacralis mediana
+javob: A,C,D
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha dumg‘aza suyagini aniqlang: 3 tuzilmani tanlang.
+A) foramina sacralia anteriora
+B) fovea costalis
+C) promontorium
+D) crista sacralis mediana
+E) os sacrum
+F) vertebrae lumbales
+javob: A,C,E
+
+Bemorda tipik qovurg‘a burchagi sohasida sinish bor. Tasvirda qaysi qismlar baholanishi kerak?
+A) tuberculum costae
+B) sulcus costae
+C) corpus costae
+D) angulus sterni
+E) angulus costae
+F) costa XI
+javob: B,C,F
+
+Nazorat so‘rovida o‘qituvchi preparatda to‘sh suyagiga tegishli uchta tuzilmani ko‘rsatishni so‘radi. 3 javobni tanlang.
+A) caput costae
+B) processus xiphoideus
+C) corpus sterni
+D) costa VII
+E) costa XI
+F) manubrium sterni
+javob: A,E,F
+
+Nazorat ishida erkin qovurg‘alarga tegishli tuzilmalarni aniqlash talab qilindi. 3 javobni tanlang.
+A) costa XI
+B) costa II
+C) manubrium sterni
+D) tuberculum costae
+E) extremitas anterior libera
+F) costa XII
+javob: C,D,E
+
+Preparat namoyishida talaba tipik qovurg‘aning asosiy tuzilmalarini ketma-ket ko‘rsatishi kerak. 3 javobni tanlang.
+A) manubrium sterni
+B) corpus sterni
+C) collum costae
+D) caput costae
+E) tuberculum costae
+F) processus xiphoideus
+javob: A,C,E
+
+Sxemani tahlil qilishda talaba haqiqiy qovurg‘alarga tegishli uchta anatomik elementni belgilashi kerak. 3 javobni tanlang.
+A) costa I
+B) angulus sterni
+C) costa VII
+D) collum costae
+E) costa II
+F) corpus sterni
+javob: B,C,D
+
+Preparatda kurak suyagi aniqlanmoqda. Unga eng xos belgilar qaysilar?
+A) collum anatomicum
+B) cavitas glenoidalis
+C) spina scapulae
+D) acromion
+E) ossa metacarpi
+F) tuberositas radii
+javob: A,C,E
+
+Yelka suyagining xirurgik bo‘yni singanda qo‘shni tuzilmalarga orientir olinadi. 3 javobni tanlang.
+A) caput humeri
+B) fossa infraspinata
+C) tuberculum minus
+D) caput radii
+E) tuberculum majus
+F) tuberositas radii
+javob: A,C,E
+
+Anatomik preparatni tahlil qilishda tirsak suyagini qo‘shni tuzilmalardan farqlash kerak. Uchta xos elementni tanlang.
+A) incisura trochlearis
+B) caput radii
+C) processus coronoideus
+D) fossa supraspinata
+E) olecranon
+F) ulna
+javob: B,C,D
+
+Amaliy imtihonda yelka suyagining proksimal qismini identifikatsiya qilish kerak. 3 javobni tanlang.
+A) fossa supraspinata
+B) collum anatomicum
+C) caput humeri
+D) tuberculum majus
+E) ossa metacarpi
+F) spina scapulae
+javob: C,D,E
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha bilak suyagini aniqlang: 3 tuzilmani tanlang.
+A) processus coronoideus
+B) humerus
+C) caput radii
+D) collum radii
+E) tuberositas radii
+F) fossa infraspinata
+javob: A,D,F
+
+Amaliy mashg‘ulotda talaba chanoq suyagini hosil qiluvchi suyaklarni tavsiflamoqda. 3 javobni tanlang.
+A) os ilium
+B) tuberositas tibiae
+C) malleolus medialis
+D) os pubis
+E) talus
+F) os ischii
+javob: D,E,F
+
+Nazorat ishida oyoq kafti oldi suyaklariga tegishli tuzilmalarni aniqlash talab qilindi. 3 javobni tanlang.
+A) foramen obturatum
+B) tibia
+C) patella
+D) talus
+E) calcaneus
+F) os naviculare
+javob: B,D,E
+
+Preparat namoyishida talaba chanoq suyagining asosiy qismlarini ketma-ket ko‘rsatishi kerak. 3 javobni tanlang.
+A) malleolus lateralis
+B) os ischii
+C) linea aspera
+D) os pubis
+E) os ilium
+F) talus
+javob: A,E,F
+
+Amaliy imtihonda son suyagining proksimal qismini identifikatsiya qilish kerak. 3 javobni tanlang.
+A) caput femoris
+B) spina iliaca anterior superior
+C) fibula
+D) os ischii
+E) collum femoris
+F) trochanter major
+javob: A,C,E
+
+Sxemani tahlil qilishda talaba katta boldir suyagiga tegishli uchta anatomik elementni belgilashi kerak. 3 javobni tanlang.
+A) malleolus medialis
+B) collum femoris
+C) tuberositas tibiae
+D) crista iliaca
+E) condylus medialis
+F) os ilium
+javob: B,D,F
+
+Oldingi kalla chuqurchasi jarohatida g‘alvirsimon plastinka shikastlangan. 3 javobni tanlang.
+A) sinus frontalis
+B) lamina perpendicularis
+C) margo sagittalis
+D) lamina cribrosa
+E) os frontale
+F) crista galli
+javob: D,E,F
+
+KTda foramen magnum atrofida sinish chizig‘i aniqlandi. Os occipitalening qaysi tuzilmalari yaqin joylashadi?
+A) os parietale
+B) glabella
+C) margo supraorbitalis
+D) pars basilaris
+E) condylus occipitalis
+F) squama occipitalis
+javob: C,E,F
+
+Amaliy mashg‘ulotda talaba ensa suyagini tavsiflamoqda. 3 javobni tanlang.
+A) os ethmoidale
+B) lamina perpendicularis
+C) condylus occipitalis
+D) glabella
+E) foramen magnum
+F) protuberantia occipitalis externa
+javob: C,D,E
+
+Amaliy imtihonda peshona suyagini identifikatsiya qilish kerak. 3 javobni tanlang.
+A) condylus occipitalis
+B) tuber parietale
+C) glabella
+D) margo supraorbitalis
+E) sinus frontalis
+F) protuberantia occipitalis externa
+javob: A,C,D
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha tepa suyagini aniqlang: 3 tuzilmani tanlang.
+A) margo sagittalis
+B) os occipitale
+C) sulcus arteriae meningeae mediae
+D) tuber parietale
+E) os frontale
+F) condylus occipitalis
+javob: C,D,F
+
+Chakka suyagi piramidasida operatsiyada uning ichidan o‘tuvchi kanallarni aniqlash kerak. 3 javobni tanlang.
+A) foramen stylomastoideum
+B) os temporale
+C) canalis caroticus
+D) canalis facialis
+E) fossa hypophysialis
+F) canaliculus tympanicus
+javob: C,E,F
+
+Kalla asosida foramen rotundum, ovale va spinosum topildi. Ular os sphenoidale ning qaysi qismiga tegishli?
+A) fissura orbitalis superior
+B) fossa cranii media
+C) facies cerebralis alae majoris
+D) fossa hypophysialis
+E) ala major
+F) foramen ovale
+javob: B,C,F
+
+Amaliy mashg‘ulotda talaba ponasimon suyakni tavsiflamoqda. 3 javobni tanlang.
+A) processus styloideus
+B) ala major
+C) sella turcica
+D) canalis caroticus
+E) processus mastoideus
+F) processus pterygoideus
+javob: A,B,D
+
+Nazorat so‘rovida o‘qituvchi preparatda ponasimon suyak katta qanotiga tegishli uchta tuzilmani ko‘rsatishni so‘radi. 3 javobni tanlang.
+A) foramen spinosum
+B) foramen ovale
+C) canalis opticus
+D) foramen rotundum
+E) sella turcica
+F) meatus acusticus externus
+javob: B,C,D
+
+Anatomik preparatni tahlil qilishda chakka suyagini qo‘shni tuzilmalardan farqlash kerak. Uchta xos elementni tanlang.
+A) ala major
+B) processus styloideus
+C) meatus acusticus externus
+D) processus mastoideus
+E) processus pterygoideus
+F) sella turcica
+javob: B,C,F
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha chakka suyagi kanallarini aniqlang: 3 tuzilmani tanlang.
+A) os sphenoidale
+B) canaliculus tympanicus
+C) canalis caroticus
+D) foramen ovale
+E) canalis opticus
+F) canalis facialis
+javob: B,C,D
+
+Burun yondosh bo‘shliqlari KTda maxilla baholanadi. 3 javobni tanlang.
+A) corpus mandibulae
+B) processus palatinus
+C) alveoli dentales
+D) processus alveolaris
+E) lamina horizontalis ossis palatini
+F) foramen mentale
+javob: A,B,C
+
+Preparat namoyishida talaba yuqori jag‘ning asosiy tuzilmalarini ketma-ket ko‘rsatishi kerak. 3 javobni tanlang.
+A) corpus maxillae
+B) processus alveolaris
+C) processus palatinus
+D) mandibula
+E) os zygomaticum
+F) ramus mandibulae
+javob: A,D,F
+
+Amaliy imtihonda pastki jag‘ni identifikatsiya qilish kerak. Qaysi uchta tuzilma to‘g‘ri identifikatsiyani tasdiqlaydi?
+A) corpus mandibulae
+B) sinus maxillaris
+C) processus palatinus
+D) processus condylaris
+E) os palatinum
+F) ramus mandibulae
+javob: A,C,E
+
+Sxemani tahlil qilishda talaba mandibula shoxiga tegishli uchta anatomik elementni belgilashi kerak. Qaysilari to‘g‘ri?
+A) foramen mandibulae
+B) os palatinum
+C) processus coronoideus
+D) processus alveolaris
+E) processus condylaris
+F) sinus maxillaris
+javob: A,C,E
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha suyakli qattiq tanglayni aniqlang: 3 tuzilmani tanlang.
+A) processus palatinus maxillae
+B) mandibula
+C) lamina horizontalis ossis palatini
+D) processus alveolaris maxillae
+E) sutura palatina mediana
+F) corpus mandibulae
+javob: D,E,F
+
+Kalla asosi singanda o‘rta kalla chuqurchasi shikastlangan. Qaysi teshiklar shu soha uchun xos?
+A) canalis nervi hypoglossi
+B) lamina cribrosa
+C) foramen sphenopalatinum
+D) foramen ovale
+E) foramen spinosum
+F) foramen rotundum
+javob: A,C,F
+
+Amaliy mashg‘ulotda talaba oldingi kalla chuqurchasini tavsiflamoqda. 3 javobni tanlang.
+A) crista galli
+B) canalis pterygoideus
+C) pars orbitalis ossis frontalis
+D) orbita
+E) meatus acusticus internus
+F) lamina cribrosa
+javob: A,D,F
+
+Nazorat so‘rovida o‘qituvchi preparatda o‘rta kalla chuqurchasiga tegishli uchta tuzilmani ko‘rsatishni so‘radi. 3 javobni tanlang.
+A) foramen spinosum
+B) lamina cribrosa
+C) septum nasi osseum
+D) sella turcica
+E) fissura orbitalis inferior
+F) foramen ovale
+javob: B,E,F
+
+Anatomik preparatni tahlil qilishda orqa kalla chuqurchasini qo‘shni tuzilmalardan farqlash kerak. 3 javobni tanlang.
+A) fissura orbitalis inferior
+B) foramen magnum
+C) fossa cranii media
+D) sella turcica
+E) meatus acusticus internus
+F) canalis nervi hypoglossi
+javob: A,B,F
+
+Sxemani tahlil qilishda talaba orqa kalla chuqurchasiga tegishli uchta anatomik elementni belgilashi kerak. 3 javobni tanlang.
+A) foramen magnum
+B) canalis nervi hypoglossi
+C) fossa infratemporalis
+D) cavitas nasi
+E) lamina cribrosa
+F) meatus acusticus internus
+javob: B,C,E
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha qanot-tanglay chuqurchasini aniqlang: 3 tuzilmani tanlang.
+A) fissura orbitalis inferior
+B) foramen sphenopalatinum
+C) fossa pterygopalatina
+D) lamina cribrosa
+E) canalis pterygoideus
+F) pars orbitalis ossis frontalis
+javob: D,E,F
+
+Og‘iz ochilganda mandibula boshi disk bilan birga oldinga siljiydi. 3 javobni tanlang.
+A) symphysis
+B) ligamentum longitudinale posterius
+C) synchondrosis
+D) tuberculum articulare
+E) caput mandibulae
+F) discus articularis
+javob: B,C,E
+
+MRTda umurtqalararo disk churrasi aniqlangan. Disk va qo‘shni segmentning qaysi tuzilmalari baholanadi?
+A) articulatio temporomandibularis
+B) foramen intervertebrale
+C) nucleus pulposus
+D) symphysis
+E) anulus fibrosus
+F) ligamentum laterale
+javob: A,E,F
+
+Amaliy mashg‘ulotda talaba umurtqalararo diskni tavsiflamoqda. 3 javobni tanlang.
+A) nucleus pulposus
+B) articulationes zygapophysiales
+C) articulatio synovialis
+D) syndesmosis
+E) lamellae fibrocartilagineae
+F) anulus fibrosus
+javob: A,B,D
+
+Amaliy imtihonda chakka-pastki jag‘ bo‘g‘imini identifikatsiya qilish kerak. 3 javobni tanlang.
+A) discus articularis
+B) caput mandibulae
+C) ligamenta flava
+D) fossa mandibularis
+E) anulus fibrosus
+F) syndesmosis
+javob: A,B,D
+
+Sxemani tahlil qilishda talaba umurtqa pog‘onasi bo‘g‘imlariga tegishli uchta anatomik elementni belgilashi kerak. 3 javobni tanlang.
+A) articulatio atlantoaxialis mediana
+B) articulationes zygapophysiales
+C) anulus fibrosus
+D) articulatio atlantooccipitalis
+E) caput mandibulae
+F) discus articularis TMJ
+javob: B,C,D
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha umurtqa boylamlarini aniqlang: 3 tuzilmani tanlang.
+A) articulatio temporomandibularis
+B) ligamentum longitudinale anterius
+C) ligamenta flava
+D) ligamentum longitudinale posterius
+E) ligamentum laterale
+F) articulatio atlantooccipitalis
+javob: B,D,E
+
+Amaliy mashg‘ulotda talaba yelka bo‘g‘imini tavsiflamoqda. 3 javobni tanlang.
+A) ligamentum cruciatum anterius
+B) labrum glenoidale
+C) meniscus medialis
+D) cavitas glenoidalis
+E) caput humeri
+F) ligamentum cruciatum posterius
+javob: A,B,C
+
+Anatomik preparatni tahlil qilishda chanoq-son bo‘g‘imini qo‘shni tuzilmalardan farqlash kerak. 3 javobni tanlang.
+A) acetabulum
+B) caput femoris
+C) labrum acetabulare
+D) meniscus lateralis
+E) articulatio genus
+F) articulatio humeri
+javob: C,E,F
+
+Nazorat ishida tizza bo‘g‘imiga tegishli tuzilmalarni aniqlash talab qilindi. 3 javobni tanlang.
+A) articulatio talocruralis
+B) articulatio humeroulnaris
+C) meniscus medialis
+D) acetabulum
+E) ligamentum cruciatum anterius
+F) meniscus lateralis
+javob: A,B,E
+
+Amaliy imtihonda tirsak bo‘g‘imini identifikatsiya qilish kerak. 3 javobni tanlang.
+A) articulatio humeroradialis
+B) articulatio radioulnaris proximalis
+C) labrum glenoidale
+D) articulatio coxae
+E) articulatio humeroulnaris
+F) ligamentum capitis femoris
+javob: A,D,F
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha tizza bo‘g‘imini aniqlang: 3 tuzilmani tanlang.
+A) meniscus medialis
+B) articulatio radioulnaris proximalis
+C) ligamentum capitis femoris
+D) meniscus lateralis
+E) caput femoris
+F) ligamentum cruciatum anterius
+javob: A,B,D
+
+Bemorda kurakni umurtqa pog‘onasiga yaqinlashtirish qiyinlashgan. Bu harakatda qaysi orqa mushaklari qatnashadi?
+A) m. rhomboideus minor
+B) m. trapezius pars transversa
+C) mm. multifidi
+D) m. rhomboideus major
+E) m. levator scapulae
+F) m. semispinalis
+javob: D,E,F
+
+Nazorat so‘rovida o‘qituvchi preparatda m. erector spinae tarkibiga kiruvchi uchta mushakni ko‘rsatishni so‘radi. 3 javobni tanlang.
+A) mm. rotatores
+B) m. erector spinae
+C) m. rhomboideus major
+D) m. longissimus
+E) m. spinalis
+F) m. iliocostalis
+javob: B,C,E
+
+Anatomik preparatni tahlil qilishda ko‘ndalang-qirrali guruhni qo‘shni tuzilmalardan farqlash kerak. 3 javobni tanlang.
+A) m. serratus posterior inferior
+B) mm. rotatores
+C) mm. multifidi
+D) m. longissimus
+E) m. semispinalis
+F) m. rhomboideus minor
+javob: A,B,F
+
+Nazorat ishida kurakka ta’sir qiluvchi mushaklarni aniqlash talab qilindi. 3 javobni tanlang.
+A) m. levator scapulae
+B) m. rhomboideus major
+C) m. latissimus dorsi
+D) m. semispinalis
+E) mm. rotatores
+F) m. trapezius
+javob: A,C,F
+
+Preparat namoyishida talaba orqaning yuza mushaklarini ketma-ket ko‘rsatishi kerak. 3 javobni tanlang.
+A) m. rhomboideus major
+B) mm. multifidi
+C) m. trapezius
+D) m. iliocostalis
+E) m. semispinalis
+F) m. latissimus dorsi
+javob: A,D,F
+
+Amaliy imtihonda m. erector spinae qismlarini identifikatsiya qilish kerak. 3 javobni tanlang.
+A) m. longissimus
+B) mm. multifidi
+C) m. levator scapulae
+D) m. spinalis
+E) m. rhomboideus major
+F) m. iliocostalis
+javob: C,D,E
+
+Chov churrasiga gumonda canalis inguinalis devorlari va teshiklari baholanadi. Qaysi tuzilmalar asosiy ahamiyatga ega?
+A) m. rectus abdominis
+B) hiatus aorticus
+C) anulus inguinalis superficialis
+D) ligamentum inguinale
+E) anulus inguinalis profundus
+F) m. transversus abdominis
+javob: C,D,E
+
+Amaliy mashg‘ulotda talaba qorin old devori mushaklarini tavsiflamoqda. 3 javobni tanlang.
+A) hiatus oesophageus
+B) anulus inguinalis superficialis
+C) m. rectus abdominis
+D) m. obliquus externus abdominis
+E) m. transversus abdominis
+F) m. pectoralis major
+javob: A,D,E
+
+Anatomik preparatni tahlil qilishda chov kanali devorlarini qo‘shni tuzilmalardan farqlash kerak. 3 javobni tanlang.
+A) ligamentum inguinale
+B) m. pectoralis major
+C) hiatus aorticus
+D) fascia transversalis
+E) aponeurosis m. obliqui externi
+F) foramen venae cavae
+javob: B,D,E
+
+Nazorat ishida ko‘krak mushaklariga tegishli tuzilmalarni aniqlash talab qilindi. 3 javobni tanlang.
+A) foramen venae cavae
+B) m. serratus anterior
+C) m. transversus abdominis
+D) m. pectoralis minor
+E) m. pectoralis major
+F) anulus inguinalis profundus
+javob: C,D,F
+
+Amaliy imtihonda diafragma teshiklarini identifikatsiya qilish kerak. 3 javobni tanlang.
+A) m. pectoralis minor
+B) m. transversus abdominis
+C) hiatus oesophageus
+D) foramen venae cavae
+E) canalis inguinalis
+F) hiatus aorticus
+javob: A,C,E
+
+Bemorda rotator cuff shikastlangan. Uning tarkibiga qaysi mushaklar kiradi?
+A) m. infraspinatus
+B) mm. interossei palmares
+C) m. supraspinatus
+D) m. brachialis
+E) m. subscapularis
+F) m. flexor digitorum superficialis
+javob: A,D,F
+
+Anatomik preparatni tahlil qilishda yelkaning orqa guruhini qo‘shni tuzilmalardan farqlash kerak. 3 javobni tanlang.
+A) caput longum m. tricipitis brachii
+B) mm. interossei palmares
+C) m. subscapularis
+D) m. anconeus
+E) m. supraspinatus
+F) m. triceps brachii
+javob: A,E,F
+
+Nazorat ishida bilakning oldingi guruhiga tegishli mushaklarni aniqlash talab qilindi. 3 javobni tanlang.
+A) m. flexor digitorum superficialis
+B) m. supraspinatus
+C) m. brachialis
+D) mm. interossei dorsales manus
+E) m. pronator teres
+F) m. flexor carpi radialis
+javob: C,D,E
+
+Amaliy imtihonda yelkaning oldingi guruhini identifikatsiya qilish kerak. 3 javobni tanlang.
+A) m. supraspinatus
+B) mm. interossei dorsales manus
+C) m. coracobrachialis
+D) m. biceps brachii
+E) m. brachialis
+F) caput longum m. tricipitis brachii
+javob: B,C,F
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha bilakning oldingi guruhini aniqlang: 3 tuzilmani tanlang.
+A) m. triceps brachii
+B) m. flexor carpi radialis
+C) m. flexor digitorum superficialis
+D) m. teres minor
+E) m. coracobrachialis
+F) m. pronator teres
+javob: B,C,F
+
+Sonning oldingi guruh mushaklari: 3 tuzilmani tanlang.
+A) m. articularis genus
+B) m. quadriceps femoris
+C) m. iliopsoas
+D) m. tibialis anterior
+E) m. fibularis longus
+F) m. sartorius
+javob: C,D,F
+
+Boldirning yuza orqa guruhi: 3 tuzilmani tanlang.
+A) m. extensor digitorum longus
+B) m. adductor brevis
+C) m. soleus
+D) m. gastrocnemius
+E) m. quadriceps femoris
+F) m. plantaris
+javob: A,B,C
+
+Nazorat so‘rovida o‘qituvchi preparatda sonning medial guruhiga tegishli uchta tuzilmani ko‘rsatishni so‘radi. 3 javobni tanlang.
+A) m. vastus medialis
+B) m. adductor magnus
+C) m. adductor longus
+D) m. tensor fasciae latae
+E) m. iliopsoas
+F) m. adductor brevis
+javob: C,D,E
+
+Nazorat ishida boldirning oldingi guruhiga tegishli mushaklarni aniqlash talab qilindi. 3 javobni tanlang.
+A) m. adductor magnus
+B) m. articularis genus
+C) m. tibialis anterior
+D) m. extensor hallucis longus
+E) m. extensor digitorum longus
+F) m. semitendinosus
+javob: A,D,F
+
+Sxemani tahlil qilishda talaba sonning orqa guruhiga tegishli uchta anatomik elementni belgilashi kerak. 3 javobni tanlang.
+A) m. biceps femoris
+B) m. gastrocnemius
+C) m. iliopsoas
+D) m. semimembranosus
+E) m. extensor digitorum longus
+F) m. semitendinosus
+javob: B,C,D
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha boldirning oldingi guruhini aniqlang: 3 tuzilmani tanlang.
+A) m. biceps femoris
+B) m. tibialis anterior
+C) m. extensor digitorum longus
+D) m. extensor hallucis longus
+E) m. gluteus maximus
+F) m. tensor fasciae latae
+javob: B,C,E
+
+Amaliy mashg‘ulotda talaba chaynov mushaklarini tavsiflamoqda. 3 javobni tanlang.
+A) m. buccinator
+B) m. pterygoideus medialis
+C) m. masseter
+D) m. stylohyoideus
+E) m. temporalis
+F) m. orbicularis oris
+javob: A,C,F
+
+Nazorat so‘rovida o‘qituvchi preparatda tilosti usti mushaklariga tegishli uchta tuzilmani ko‘rsatishni so‘radi. 3 javobni tanlang.
+A) m. digastricus
+B) m. pterygoideus medialis
+C) m. stylohyoideus
+D) m. platysma
+E) m. mentalis
+F) m. mylohyoideus
+javob: A,E,F
+
+Preparat namoyishida talaba chaynov mushaklarini ketma-ket ko‘rsatishi kerak. 3 javobni tanlang.
+A) m. masseter
+B) m. orbicularis oris
+C) m. mylohyoideus
+D) m. digastricus
+E) m. temporalis
+F) m. pterygoideus medialis
+javob: A,D,E
+
+Sxemani tahlil qilishda talaba tilosti osti mushaklariga tegishli uchta anatomik elementni belgilashi kerak. 3 javobni tanlang.
+A) m. sternohyoideus
+B) m. temporalis
+C) m. sternocleidomastoideus
+D) m. sternothyroideus
+E) m. omohyoideus
+F) m. orbicularis oculi
+javob: A,B,D
+
+Makropreparatda ayrim orientirlar yopilgan. Saqlangan tuzilmalar bo‘yicha og‘iz atrofidagi mimika mushaklarini aniqlang: 3 tuzilmani tanlang.
+A) m. zygomaticus major
+B) m. buccinator
+C) m. sternocleidomastoideus
+D) m. orbicularis oris
+E) m. pterygoideus lateralis
+F) m. temporalis
+javob: B,C,E

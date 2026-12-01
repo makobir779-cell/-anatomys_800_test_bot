@@ -129,28 +129,66 @@ function renderQuestion() {
   });
 }
 
+function parseCorrectKeys(correct) {
+  if (Array.isArray(correct)) return correct;
+  if (!correct) return [];
+  return String(correct).split(',').map(key => key.trim().toUpperCase()).filter(Boolean);
+}
+
 function selectOption(key, button) {
   const questionId = state.order[state.index];
   const question = state.questions[questionId];
+  const correctKeys = parseCorrectKeys(question.correct);
+
+  if (correctKeys.length > 1) {
+    const selected = state.answers[questionId] ? state.answers[questionId].split(',') : [];
+    const nextSelected = selected.includes(key)
+      ? selected.filter(item => item !== key)
+      : [...selected, key];
+    state.answers[questionId] = nextSelected.sort().join(',');
+    button.classList.toggle('selected', nextSelected.includes(key));
+
+    if (nextSelected.length === correctKeys.length) {
+      const isCorrect = correctKeys.every(correctKey => nextSelected.includes(correctKey));
+      document.querySelectorAll('.option').forEach(option => {
+        option.disabled = true;
+        const optionKey = option.querySelector('.option-key').textContent;
+        if (correctKeys.includes(optionKey)) option.classList.add('correct');
+        else if (nextSelected.includes(optionKey)) option.classList.add('wrong');
+      });
+
+      const feedback = $('answerFeedback');
+      feedback.className = `answer-feedback ${isCorrect ? 'correct-feedback' : 'wrong-feedback'}`;
+      feedback.innerHTML = isCorrect
+        ? '🙆‍♂️ <strong>To‘g‘ri javoblar!</strong>'
+        : `🙅‍♂️ <strong>Noto‘g‘ri javob!</strong><br><span>✅ To‘g‘ri javoblar: ${correctKeys.join(', ')}</span>`;
+      $('nextBtn').classList.remove('hidden');
+    } else {
+      $('nextBtn').classList.add('hidden');
+    }
+    tg?.HapticFeedback?.selectionChanged();
+    return;
+  }
+
   state.answers[questionId] = key;
   document.querySelectorAll('.option').forEach(option => option.classList.remove('selected'));
   button.classList.add('selected');
 
-  if (question.correct) {
+  if (correctKeys.length === 1) {
     document.querySelectorAll('.option').forEach(option => {
       const optionKey = option.querySelector('.option-key').textContent;
-      if (optionKey === question.correct) option.classList.add('correct');
-      if (optionKey === key && key !== question.correct) option.classList.add('wrong');
+      if (optionKey === correctKeys[0]) option.classList.add('correct');
+      if (optionKey === key && key !== correctKeys[0]) option.classList.add('wrong');
       option.disabled = true;
     });
 
     const feedback = $('answerFeedback');
-    const correctOption = question.options.find(option => option.key === question.correct);
-    const isCorrect = key === question.correct;
+    const correctOption = question.options.find(option => correctKeys.includes(option.key));
+    const isCorrect = key === correctKeys[0];
     feedback.className = `answer-feedback ${isCorrect ? 'correct-feedback' : 'wrong-feedback'}`;
     feedback.innerHTML = isCorrect
       ? '🙆‍♂️ <strong>To‘g‘ri javob!</strong>'
-      : `🙅‍♂️ <strong>Noto‘g‘ri javob!</strong><br><span>✅ To‘g‘ri javob: ${question.correct}) ${correctOption?.text || ''}</span>`;
+      : `🙅‍♂️ <strong>Noto‘g‘ri javob!</strong><br><span>✅ To‘g‘ri javob: ${correctKeys[0]} ${correctOption?.text || ''}</span>`;
   }
   $('nextBtn').classList.remove('hidden');
   tg?.HapticFeedback?.selectionChanged();
@@ -168,7 +206,16 @@ function showResult() {
   let correct = 0;
   for (const questionId of state.order) {
     const question = state.questions[questionId];
-    if (question.correct && state.answers[questionId] === question.correct) correct++;
+    const correctKeys = parseCorrectKeys(question.correct);
+    const answerKeys = String(state.answers[questionId] || '').split(',').filter(Boolean);
+
+    if (correctKeys.length > 1) {
+      if (correctKeys.length === answerKeys.length && correctKeys.every(key => answerKeys.includes(key))) {
+        correct++;
+      }
+    } else if (correctKeys.length === 1 && answerKeys[0] === correctKeys[0]) {
+      correct++;
+    }
   }
 
   const total = state.order.length;
